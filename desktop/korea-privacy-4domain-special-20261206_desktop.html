@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>4대 영역 개인정보 유출 심층 분석 — 2026.12.06 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.55;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.55;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center}.title-slide .s-title{font-size:52px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.58;padding-left:17px;margin-bottom:12px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">2026년 대한민국 4대 영역<br>개인정보 유출 심층 분석<br>— 한전·군·금융망까지</h1>
+  <div class="title-date">2026. 12. 06 (SUN)</div>
+  <div class="title-meta">
+    <div><div class="n">상반기 2,980만 건 → 하반기 대형 사고 연쇄</div><div class="l">레진 324만 · 한전 152만 · 금융권 37개사 47.3만 · 공소청 1.4만</div></div>
+    <div><div class="n">핵심망이 아닌 3대 우회로가 뚫렸다</div><div class="l">복지·비회원 포털 / B2B 백업 공급망 / 인적 과실·미파기 데이터</div></div>
+    <div><div class="n">공공 유출 60%는 내부 업무과실</div><div class="l">처분 144건 중 해킹은 25.7% — 징계 권고는 9건에 그쳐</div></div>
+  </div>
+  <div class="title-foot">2026년 한 해 국내 관공서·공공기관·군사·민간 전 분야에서 발생한 주요 개인정보 유출 사고를 침투 경로와 구조적 원인별로 교차 분석했다. 공소청 직원 1만 3,927명 유출(12월 6일 발표)을 포함해 상반기 2,980만 건, 하반기 레진엔터테인먼트 324만 건·한국전력 152만 건·금융권 37개사 약 47만 3,000건·더존비즈온 공급망 53곳 이상이 연쇄적으로 터졌다. 공통 진단은 명백하다. 핵심 망분리 내부를 정면 돌파한 사례는 없고, 분리망 바깥의 복지·비회원 포털, B2B 백업·위탁 공급망, 내부 인적 과실과 미파기 데이터가 에이전틱 AI 자동화 공격과 맞물려 붕괴했다. 누적 과징금 7,042억 원을 넘어선 지금, 2027년 거버넌스의 4대 전환 축까지 짚는다<br>기준 시점 2026년 12월 7일 · 집계 범위 2026년 1월~12월 초 공식 발표·언론 보도·국정감사 공개 자료</div>
+  <div class="notes"><p>2026년 12월 6일 특집. 축: '4대 영역(관공서·공공·군사·민간금융) 개인정보 유출 교차 분석'. 보고서 원문 대조 완료 — 모든 수치는 기관 공식 발표·국정감사 자료·언론 보도 기준이며, 매체 종합치와 공식 발표의 집계 차이가 있는 항목은 notes에 병기했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story 1</div>
+  <h2 class="s-title">공소청 복지징검다리 —<br>전·현직 검사 1만 3,927명,<br>분리망 바깥의 첫 관문</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">12월 4일 비정상 접근 인지 · 6일 공식 발표 — 성명·소속·직급·재직 여부 4개 항목 노출</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공소청이 직원 전용 복지 사이트 '복지징검다리'(연수시설·예식장 예약용 인터넷 사이트)에서 전·현직 검사 및 직원 1만 3,927명의 개인정보가 유출됐다고 12월 6일 발표했다</strong>(법률신문·조선일보) — 유출 항목은 성명, 소속, 직급, 재직·퇴직 여부 등 4개이며 외부 접속 차단과 함께 개인정보보호위원회·KISA에 신고했다</li>
+      <li><strong>형사사법정보시스템(KICS)과는 물리적으로 분리돼 사건 처리 업무에는 지장이 없었지만, 현직 검사와 수사관의 실명·소속·직급이 대량 결합 노출되면서 정교한 기관 사칭 보이스피싱의 2차 악용 위험이 극대화됐다</strong> — 공소청은 '공소청 보이스피싱 찐센터'를 통해 24시간 진위 확인을 당부했다(뉴데일리)</li>
+      <li><strong>같은 해 관공서 연쇄 침해의 지도: 인터넷우체국 비회원 배송 경로 11만 3,855명(11.28), 행안부 행정업무용 이메일 SSO 300여 계정(11.16), 대구시 공공 플랫폼 '대구로' 가맹점주 정산 계좌 2만 5,000여 개(11.08)</strong> — 정부는 인터넷우체국 전면 재구축을 결정했다(연합뉴스)</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>법률신문 · 조선일보 · 보안뉴스 · 경북일보 종합</div>
+  <div class="notes"><p>유출 규모는 공소청 공식 발표 수치다. 복지징검다키는 KICS와 분리된 부가 포털로, 업무망 침해와 별개 사안이다. 2차 위협(보이스피싱) 발생 여부는 현재까지 독립 집계 없이 경고 단계다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Top Story 2</div>
+  <h2 class="s-title">한국전력 152만 건 ·<br>과기공제회 21만 건 —<br>개방형 서비스와 미파기 데이터</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">한전ON 65만 487명 + 전자조달망 86만 9,761명 동시 유출(11.22) · 과기공제회 21만 건(11.27)</div>
+  <div class="blk">
+    <ul>
+      <li><strong>한국전력공사는 10월 임직원·안면인증·CCTV 계정 3만 5,528명 노출에 이어 한 달 만에 '한전ON'(65만 487명: 주민·외국인번호, 계좌·카드번호 등 12종)과 전자조달망(86만 9,761명: 대표자 주민번호 42.7만, 직원 사번 등)이 동시 뚫렸다고 발표했다</strong>(보안뉴스) — 총 152만 248건으로 하반기 공공 단일 최대 유출이다</li>
+      <li><strong>과학기술인공제회(SEMA)는 11월 8일 서버 취약점 해킹(17시간 뒤 인지)으로 탈퇴 회원 포함 21만 건의 암호화 주민번호·자택주소·직장명·부서·직급 등 16종이 유출됐다고 27일 확인했다</strong>(데일리시큐·보안뉴스) — 출연연·기업연구소 핵심 연구인력을 겨냥한 표적 스피어피싱 위험이 높다</li>
+      <li><strong>국회 정무위 자료(2022년~2026년 8월)에 따르면 공공기관 개인정보 유출 처분 144건 중 59.7%(86건)가 내부 업무과실로, 외부 해킹(25.7%, 37건)의 2.3배에 달했지만 징계 권고는 9건(6.3%)에 그쳤다</strong>(머니투데이) — 탈퇴·계약 종료 데이터 미파기가 대형 유출로 직결되는 구조적 패턴이 반복되고 있다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 · 데일리시큐 · 머니투데이 종합</div>
+  <div class="notes"><p>한전 수치는 한전ON과 전자조달망 합산 152만여 건 기준이며 기관별 공식 발표를 따랐다. 국정감사 자료의 처분 144건 집계에는 2026년 하반기 한전·과기공제회 사례가 미포함이다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Top Story 3</div>
+  <h2 class="s-title">육군 엑셀 1,543명 · 국군재정관리단 365명 —<br>폐쇄망 안도감 뒤의 인적 과실</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">합격자 명단 엑셀 시트 잠금 해제 방법 온라인 확산, 개인정보위 정식 조사 착수</div>
+  <div class="blk">
+    <ul>
+      <li><strong>육군은 2026년 10월 국방통합모집포털에 군무원 최종합격증 자동 발급용 엑셀 파일을 게시하면서 파일 내부에 합격자 전원 1,543명의 이름, 생년월일, 수험번호, 응시직렬을 그대로 내장해 배포했다</strong>(MBC 뉴스) — 시트 잠금을 해제해 전체 명단을 열람하는 방법이 온라인 커뮤니티로 급속 확산됐고 개인정보보호위원회가 정식 조사에 착수했다</li>
+      <li><strong>국군재정관리단은 국방급여정보시스템에 '이메일 일괄 전송' 기능을 신규 도입하던 중 앞선 수신자의 첨부파일이 다음 수신자 메일에 누적 첨부되는 오류로 전역자 365명에게 타인의 개인정보가 포함된 메일을 오발송했다</strong>(한겨레) — 국방부는 1,000명 미만·고유식별정보 미포함 등을 이유로 미신고 판단했으나 삭제 여부 확인 미흡 비판이 제기됐다</li>
+      <li><strong>방위사업청 국정감사 공개 자료에 따르면 올해 10월 1일 기준 사이버공격 시도는 6,841건으로 전년(5,343건)을 넘어섰고, 비인가 로그인·내부 파일 접근을 노린 '시스템 접속 시도'는 57건에서 863건으로 약 15배 폭증했다</strong>(한양경제) — 방산 자료 유출 63건 중 75%(47건)가 최근 3년에 집중됐다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>MBC 뉴스 · 한겨레 · 한양경제(국정감사 자료)</div>
+  <div class="notes"><p>육군 사고는 유출 해킹이 아닌 자체 배포 과실이며, 국군재정관리단은 신고 의무 판단 논란 사안이다. 방사청 수치는 국정감사 제출 자료 기준(2021~2026.09)으로, 공격 시도와 실제 유출을 구분해 읽어야 한다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Top Story 4</div>
+  <h2 class="s-title">AI 해킹이 뚫은 금융망과<br>53개사 도미노를 부른<br>B2B 백업 공급망</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">금융권 37개사 약 47.3만 건 · 더존비즈온 피해 우려 53곳+ · 레진 과거 저장소 324만 건</div>
+  <div class="blk">
+    <ul>
+      <li><strong>9월 말 촉발된 에이전틱 AI 해킹 도구 실전 투입 사태가 신한은행 M신한(2만 5,729명, ARTEX 흔적), 예가람저축은행(4만 3,246명), 한국투자저축은행(8만 6,433명, 업권 최대), 삼성증권(1만 2,168명) 등으로 확산되며 금융권 37개사 40건, 약 47만 3,000건 유출로 확대됐다</strong>(IT위키·연합뉴스)</li>
+      <li><strong>더존비즈온 APO 백업·Smart A 10 침해로 피해 우려 조직이 이스트시큐리티·한국전자인증·한화커넥트·공기업 등 53곳 이상으로 번졌고(12월 3일 새빛회계법인 실유출 3건 확인), AI 콜센터 '메타엠'(코인원·번개장터), 클라우드 MSP '솔트웨어'(고객사 AWS 키 유출 우려)도 잇따라 피격됐다</strong>(IT조선·보안뉴스)</li>
+      <li><strong>웹툰 플랫폼 레진엔터테인먼트는 과거 시스템 이전 과정의 방치된 저장소에서 2024년 6월 이전 가입자 약 324만 건(ID·생년월일·이메일)이 유출된 사실을 확인해 12월 3일 자진 신고했다</strong>(보안뉴스) — 생활·의료 영역에서도 굿닥(9만 3,332명), KT스카이라이프(약 7만여 건), 컬리(1만 701명) 연쇄 유출이 발생했다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>IT위키 · 연합뉴스 · IT조선 · 보안뉴스 종합</div>
+  <div class="notes"><p>금융권 37개사 집계는 매체 종합 기준이며 기관별 공식 통과는 편차가 있을 수 있다. 더존비즈온 '53곳+'는 피해 우려 조직 수로, 실유출 확인 건수와는 다른 집계다. ARTEX 흔적 확인은 신한은행 사례에만 보도됐다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Deep Dive 1</div>
+  <h2 class="s-title">격리된 핵심망은 건드리지 않았다 —<br>2026년 유출의 3대 우회로</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>2026년 상반기만 2,980만 건(민간 2,923.5만·공공 56.6만)이 신고됐고, 연도별로는 2025년 1억 354만 건을 넘어 해마다 늘고 있다</strong>(개인정보위 집계) — 대형 유출은 예외적으로 강한 방어를 가진 핵심망이 아니라, 방어가 느슨한 접점에서 반복적으로 발생했다</li>
+      <li><strong>3대 우회로① 분리망 바깥의 부가·비회원 포털 — 공소청 복지징검다리, 인터넷우체국 비회원 배송 API, 한전ON: 국가 핵심 업무망이 아니라 예약·배송·대민 편의 사이트가 첫 관문이 됐다</strong></li>
+      <li><strong>3대 우회로② B2B 백업·위탁 공급망(더존비즈온·메타엠·솔트웨어)과 ③ 내부 인적 과실·미파기 데이터(육군 엑셀, 국군재정관리단 오발송, 레진 과거 저장소, 과기공제회 탈퇴회원)</strong> — 에이전틱 AI 자동화 공격이 이 접점들의 속도를 증폭하며 연쇄 붕괴를 만들었다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보고서 교차 분석 (보안뉴스·연합뉴스·법률신문 종합)</div>
+  <div class="notes"><p>상반기 신고 건수는 개인정보위 공식 집계이며 하반기 한전·레진·금융권·공소청 유출분은 미포함이다. 3대 우회로 분류는 이 보고서의 교차 분석 프레임이다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Deep Dive 2</div>
+  <h2 class="s-title">과징금 7,042억을 넘었다 —<br>2027년 보안 거버넌스의<br>4대 전환</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>2021년부터 2026년 상반기까지 누적 과징금·과태료가 7,042억 원을 넘어섰지만 대형 유출은 오히려 가속됐다</strong>(위즈경제) — ① 책임성 강화: 인사혁신처가 감독자 문책 대상을 개인정보 유출 비위까지 확대하고 최소 징계를 견책에서 감봉으로 상향하며, 과기정통부는 ISMS-P 인증 범위에 인터넷 연결 자산을 의무 포함하는 고시 개정을 추진 중이다</li>
+      <li><strong>② 공급망 투명성: 계약 해지·탈퇴·과거 이관 저장소의 미파기 데이터를 자동 소거하고, 협력사·MSP에 부여한 장기 AWS 액세스 키를 단기 임시 자격증명과 최소 권한 역할로 전환해야 하며 전 부처 네트워크 구성도 전수조사와 SBOM 의무화가 추진된다</strong></li>
+      <li><strong>③ AI 대 AI 방어: 화이트해커 698명이 참여해 장애 없이 202건의 유효 취약점을 사전 패치한 상시 신고조치제가 2027년 법제화를 추진하고, KISA 모의훈련에서는 AI 에이전트 모의침투가 수동 점검 대비 2.1배(기업당 6.9건)의 취약점을 발굴했다</strong>(전자신문·KISA) — ④ 개인정보위는 사상 첫 1,000억 원대(1,099억 원, 50.7% 증액) 예산으로 사전 예방 투자를 늘리지만, 과도한 일일 보고·개인 징벌 위주 규제가 사고 은폐를 부를 수 있다는 현장 우려도 병존한다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 · 전자신문 · KISA · 위즈경제 종합</div>
+  <div class="notes"><p>누적 과징금 7,042억 원은 2021~2026 상반기 합계 기준 보도 수치다. 상시 신고조치제 성과는 정부 시범사업 발표 기준이며 법제화 일정은 확정 전이다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>미파기 데이터 전수 점검,<br>장기 클라우드 키 교체</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · 공공기관·공기업: 탈퇴 회원·계약 종료 데이터와 레거시 백업·이관 저장소 전수 확인 및 파기 증빙 확보 / 엑셀 등 파일 배포 전 내장 개인정보 포함 여부 이중 점검(시트 잠금이 아닌 내용 자체 삭제)</strong></li>
+      <li><strong>지금(NOW) · B2B 수탁·MSP 의존 기업: 협력사 장기 AWS 액세스 키를 단기 임시 자격증명으로 전환, 제3자 접근 로그 독립 모니터링 / 검사·공무원 신원이 노출된 조직: 기관 사칭 보이스피싱 경보 발령 및 공식 확인 채널 안내</strong></li>
+      <li><strong>오늘(TODAY) · CISO·보안팀: 자사 공격면에서 비회원 API·예약·배송 등 부가 포털의 외부 노출 범위 재평가, ISMS-P 개정(인증 심사 6명 이상·연결 자산 포함) 대비 갭 분석</strong></li>
+      <li><strong>이번 주(SOON) · 상시 신고조치제 참여 검토(화이트해커 프로그램 도입 조직), 미신고·축소 보고 리스크 점검 / 지속 감시(MON) · 금융권 37개사 최종 집계, 더존비즈온 실유출 확인 건수, 방사청 추가 공격 시점 공표 여부</strong></li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보고서 제언 종합</div>
+  <div class="notes"><p>우선순위 논리: NOW는 노출 진행 중인 미파기 데이터·장기 키 교체, TODAY는 공격면 재평가와 규제 개정 대비다. 유출 통보를 받은 이용자는 주민등록번호·계좌 결합 명의도용 경계와 스피어피싱 보안을 별도 공지할 것.</p></div>
+</section>
+</div>
+<script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
