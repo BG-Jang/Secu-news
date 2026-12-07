@@ -40,6 +40,19 @@ def strip_tags(s: str) -> str:
     return html_mod.unescape(s).strip()
 
 
+def decode_entities_nokanji(s: str) -> str:
+    """한자(CJK unified) 코드포인트만 숫자 엔티티로 남기고 나머지는 디코딩."""
+    def repl(m):
+        cp = int(m.group(1))
+        if 0x4E00 <= cp <= 0x9FFF:
+            return m.group(0)
+        try:
+            return chr(cp)
+        except ValueError:
+            return m.group(0)
+    return re.sub(r"&#(\d+);", repl, s)
+
+
 def parse_issue(path: Path):
     raw = path.read_text(encoding="utf-8", errors="replace")
 
