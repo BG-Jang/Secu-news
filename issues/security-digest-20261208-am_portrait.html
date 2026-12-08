@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.08 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:40px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest · Morning Edition</div>
+  <h1 class="s-title">아침 정보보안 다이제스트<br>— 국가 AI 인프라가 뚫렸다</h1>
+  <div class="title-date">2026. 12. 08 (TUE)</div>
+  <div class="title-meta">
+    <div><div class="n">광주 AI 데이터센터 해킹</div><div class="l">하이퍼바이저 감염 · 산은 퇴직연금 · 11번가 7,485명</div></div>
+    <div><div class="n">Exchange 제로데이 야생 공격</div><div class="l">CVE-2026-145693 (9.3) · KEV 등재 · EOMT.ps1 완화</div></div>
+    <div><div class="n">TeamViewer 10.0 + AI 해커</div><div class="l">CVE-2026-125690 서버 차단 · CAS 6분 역공학</div></div>
+  </div>
+  <div class="title-foot">광주 국가 AI 데이터센터에서 NVIDIA GPU 드라이버 취약점 악용 침입으로 하이퍼바이저가 감염됐다 — 입주 고객 절반이 공공·금융권. 산업은행 퇴직연금(약 8조 원) 비정상 접근, 11번가 7,485명 유출이 겹쳤다. Exchange 제로데이(145693, 9.3)는 KEV 등재·기한 12.10, TeamViewer는 RCE 체인(125690, 10.0)을 15.84.7로 수정·차단했다. CrowdStrike는 AI 에이전트의 Apereo CAS 침해로 MFA 시크릿 9,000개 탈취를 공개했다<br>2026년 12월 8일 화요일 · 12월 1주차 기록</div>
+  <div class="notes"><p>2026년 12월 8일 화요일 아침 다이제스트. 축: '국가 AI 인프라가 뚫렸다' — GPU 드라이버·호스트 레이어라는 새로운 침투 통로(광주 AI 데이터센터), 레거시 온프레미스 방치(Exchange), 원격지원 툴 선제 방어(TeamViewer), 학습형 AI 해커(Apereo CAS) 4개 사안이 모두 '방어 주체의 속도 열세' 공통 구조를 갖는다. 주차 누적 문서는 2026년 12월 1주차 다이제스트에 기록된다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Top Story 1</div>
+  <h2 class="s-title">광주 국가 AI 데이터센터 해킹 —<br>GPU 드라이버로 뚫린<br>하이퍼바이저</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">11.29~12.5 침입 · 5일 인지 · 하이퍼바이저 감염 + 고객 인스턴스 C2 통신</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NHN클라우드는 과기정통부·광주시 위탁의 광주 국가 AI 데이터센터에서 11월 29일~12월 5일 NVIDIA GPU 드라이버 취약점을 악용한 비인가 접근과 악성코드 설치를 확인했다</strong>(한겨레·보안뉴스) — 6일 KISA 신고, 개인정보 유출은 미확인</li>
+      <li><strong>입주 고객 절반이 공공·금융권인 국가 AI 집적단지 핵심 인프라로, 일부 하이퍼바이저가 악성코드에 감염되고 고객 인스턴스가 외부 C2와 통신한 흔적이 포착됐다</strong> — GPU 드라이버·호스트 레이어가 멀티테넌트 격리를 위협하는 새 침투 통로임을 실증했다</li>
+      <li><strong>같은 시기 한국산업은행이 퇴직연금·뱅킹 시스템 비정상 외부 접근으로 유출 가능성을 금융당국에 신고(적립금 약 8조 원)해 5일 현장점검을 받았고, 11번가는 7,485명 유출을 공지했다</strong>(한겨레) — 지난달 NHN두레이 API 키 유출에 이어 계열사 신인도 재검토 대상이 됐다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>한겨레 · 보안뉴스 (NHN클라우드 공식 발표)</div>
+  <div class="notes"><p>하이퍼바이저 감염 범위와 고객 인스턴스 피해 규모는 NHN클라우드가 추가 수사 중이며 공식 집계는 미공개. GPU 드라이버 취약점 번호(CVE)는 발표문에 명시되지 않았다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Top Story 2</div>
+  <h2 class="s-title">Exchange 무패치 제로데이 —<br>메일만 열면 브라우저가 빼앗긴다</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-145693 (9.3) · KEV 등재 — 기한 12.10, EOMT.ps1 임시 완화</div>
+  <div class="blk">
+    <ul>
+      <li><strong>마이크로소프트가 온프레미스 Exchange Server을 노린 무인증 스푸핑/XSS 제로데이(CVE-2026-145693, 9.3, Proofpoint 제보)의 야생 악용과 미완성 패치를 12월 6일 경고했다</strong>(SecurityWeek) — CISA는 같은 날 KEV 등재·12월 10일 기한·포렌식 트리거 요건을 부과했다</li>
+      <li><strong>조작된 JavaScript 코드를 담은 이메일을 OWA에서 열람·상호작용하면 피해자 브라우저 세션에서 임의 스크립트가 실행되어 메일 열람과 대리 발송을 수행한다</strong>(The Hacker News) — Exchange Online은 무관하나 Subscription Edition과 지원 종료된 2016·2019 전부가 영향권이며, 종료 버전은 영구 취약 상태로 남는다</li>
+      <li><strong>공식 패치 전까지 임시 완화 스크립트(.\EOMT.ps1 -CVE "CVE-2026-42897") 적용이 권고된다</strong> — 인라인 이미지 미표시 등 부작용 감수, IE 모드 비활성화 필수. 지원 종료 Exchange의 클라우드 이관 또는 망분리가 시급하다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek · The Hacker News · CISA KEV (2026.12.07)</div>
+  <div class="notes"><p>NVD 등록 2026-12-07 19:17 UTC, CVSS 3.1 9.3 (AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N) — NVD 메타 데이터 기준. KEV requiredAction는 BOD 26-04(patch prioritization) 및 포렌식 트리거 요건 준수를 명시한다. EOMT 스크립트는 별건 결함용이나 Microsoft가 동일 경로 완화로 지시했다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Top Story 3</div>
+  <h2 class="s-title">TeamViewer CVSS 10.0 —<br>인증 없이 코드 실행, 서버 측 차단막</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-125690 (10.0) · Remote·Tensor·ONE 15.84.7 미만 — 미패치 구버전 신규 연결 서버 측 차단</div>
+  <div class="blk">
+    <ul>
+      <li><strong>TeamViewer가 버그 바운티 제보 기반 취약점 체인(CVE-2026-125690, 10.0)을 수정하고 15.84.7을 긴급 배포했다</strong>(TeamViewer 공지·NVD) — Remote·Tensor·ONE 클라이언트에서 무인증 공격자가 네트워크만으로 무상호작용 RCE에 노출되는 최고 등급 취약점</li>
+      <li><strong>야생 악용은 아직 확인되지 않았으나(NVD·KEV 12.7 카탈로그 기준 미등재), TeamViewer는 기술 세부 공개를 보류함과 동시에 미패치 구버전 기기가 '과거 정상 연결 이력이 있는 파트너' 외의 신규 외부 연결을 수락하지 못하도록 중앙 서버 측 강제 차단막을쳤다</strong>(Aviatrix 분석)</li>
+      <li><strong>N-able·ScreenConnect·Xen Orchestra 등에서 공개 직후 몇 시간 만에 야생 악용이 폭발하는 현실을 반영한 선제 방어다</strong> — 패치 전 중앙 릴레이 통제권을 행사한 모범 사례로, 15.84.7 미만 전 단말 업데이트와 릴레이 로그 점검을 해야 한다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>TeamViewer 공식 공지 · NVD · Aviatrix 분석</div>
+  <div class="notes"><p>NVD 등록 2026-12-07 10:17 UTC. 어제 호(12.07)가 다룬 125686~125689(8.8 이하, 사용자 개입 필요)와 별개의 무상호작용 체인으로, 같은 15.84 계열 패치 라인이나 별개 CVE다. KEV 미등재는 12.7 카탈로그 기준이며 등재 시 본 호 갱신 예정.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Top Story 4</div>
+  <h2 class="s-title">AI 지원 해커의 학습 침투 —<br>Apereo CAS 뚫고 MFA 시크릿<br>9,000개, 6분 역공학</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">CrowdStrike CAO · 에이전틱 공격 · 3개 조직 연쇄 침해</div>
+  <div class="blk">
+    <ul>
+      <li><strong>CrowdStrike CAO는 10월 4~9일 미국 물류사·보험사 3곳의 Apereo CAS를 연쇄 침해해 MFA 시크릿 약 9,000개 탈취한 '에이전틱' 공격 분석을 12월 7일 발표했다</strong>(The Hacker News)</li>
+      <li><strong>공격자는 패치된 SpEL 인젝션으로 진입한 뒤 로컬 LLM 에이전트에 명령 실행을 맡겼다</strong> — 3번째 침입(3노드)에서 호스트 내장 도구만으로 독자 암호화 클래스를 6분 만에 역공학해 전 노드 MFA 시크릿을 수확했다</li>
+      <li><strong>AI가 '표적 고유의 커스텀 암호 역공학'을 수 분 단위로 단축시켰다</strong> — MFA 시크릿 저장소 HSM 키 분리, 비정상 JVM·인메모리 리플렉션 탐지를 강화해야 한다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>CrowdStrike CAO · The Hacker News (2026.12.07)</div>
+  <div class="notes"><p>CrowdStrike 발표 기준이며 표적 조직명은 미공개(물류·보험업 명시). SpEL 인젝션 CVE 번호는 발표문에 명시되지 않았다. '6분 역공학' 수치는 3번째 침입 시점 기준이다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Deep Dive 1</div>
+  <h2 class="s-title">GPU 드라이버·호스트 레이어 —<br>멀티테넌트 격리의<br>새로운 사각지대</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>광주 AI 데이터센터 사고의 본질은 GPU 드라이버 취약점 하나가 아니라, AI 인프라의 보안 경계가 '게스트 OS'를 지나지 않는다는 데 있다</strong> — 하이퍼바이저와 GPU 호스트 레이어는 일반 클라우드 보안 도구(EDR·CWPP)의 사각지대이며, 한 번 뚫리면 같은 물리 머신의 모든 고객 인스턴스가 격리 우정에 노출된다</li>
+      <li><strong>AI 학습 클러스터는 벤더 드라이버·펌웨어 업데이트 주기가클라우드와 달라 패치 지연 창이 생긴다</strong> — 데이터센터 운영자는 GPU 드라이버·vGPU 관리자·하이퍼바이저를 동일 자산 인벤토리로 관리하고, C2 트래픽은 하이퍼바이저 계측이 아닌 네트워크 계층에서 차단해야 한다</li>
+      <li><strong>국내 금융·커머스 연쇄(산업은행·11번가)는 AI 인프라 피격이 단일 기관 이벤트가 아니라 동시기 복수 업종의 동시 점검 사이클을 유발함을 보여준다</strong> — 고객 절반이 공공·금융인 국가 인프라의 특성상, 공급망 연쇄 점검 요청이 수일 내 집중될 것으로 예상된다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>한겨레 · 보안뉴스 종합 분석</div>
+  <div class="notes"><p>GPU 드라이버 CVE 번호·하이퍼바이저 감염 범위는 미공개라 격리 우정 범위 분석은 발표문 기반 추정이다. NHN두레이 사례(11월)와의 계열사 연결은 자사 과거 호 보도 기반 해석이다.</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Deep Dive 2</div>
+  <h2 class="s-title">방어 측의 속도 문제 —<br>KEV 3일 기한과 6분 역공학이<br>말하는 것</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>같은 주에 두 개의 '속도' 지표가 나왔다</strong> — CISA는 Exchange 제로데이 KEV 등재와 함께 12월 10일(3일) 조치 기한을 부과했고, CrowdStrike가 보고한 AI 해커는 표적 고유의 암호 클래스를 6분 만에 역공학했다. 패치·대응의 기준선이 '주'에서 '시간'으로 내려오고 있다</li>
+      <li><strong>TeamViewer의 서버 측 차단막은 이 간극을 인정한 선제 방어다</strong> — 패치가 없는 동안 중앙 릴레이에서 미패치 구버전의 신규 연결을 차단해 확산 자체를 막았다. 벤더가 고객 자산을 대신 보호하는 '벤더 측 완화(vendor-side mitigation)' 모델은 원격지원·IoT 벤더로 확산될 전망이다</li>
+      <li><strong>실무 함의: ①KEV 등재 CVE는 72시간 내 완화 조치(임시 스크립트·망분리·연결 차단)가 기본값이 되어야 한다 ②지원 종료(Exchange 2016/2019) 서버는 '영구 취약' 전제로 이관 계획을 세운다 ③MFA 시크릿 저장소는 HSM 분리·인메모리 리플렉션 탐지로 AI 역공학에 대비한다</strong></li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>CISA KEV · CrowdStrike CAO · TeamViewer 공지 종합</div>
+  <div class="notes"><p>'벤더 측 완화' 표현은 자사 분석 프레임이며 벤더 공식 용어는 아니다. KEV 3일 기한은 Exchange 건에 부과된 날짜 기준(일반 KEV 기한은 등재 후 14일이나 BOD 26-04 연동 건은 별도).</p></div>
+</section>
+
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>Exchange EOMT.ps1 적용,<br>TeamViewer 15.84.7 확인</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · Exchange 온프레미스: EOMT.ps1 임시 완화 적용(부작용 확인 후) + IE 모드 비활성화, OWA 외부 노출 축소 — KEV 기한 12.10</strong></li>
+      <li><strong>지금(NOW) · TeamViewer: 15.84.7 미만 전 단말 업데이트, 릴레이 로그 비정상 신규 연결 점검 / GPU 인프라 운영자: 하이퍼바이저·드라이버 인벤토리 재확인, C2 트래픽 네트워크 계층 차단</strong></li>
+      <li><strong>오늘(TODAY) · 금융권: 산업은행 현장점검 후속 외부 접근 로그 사후 점검 / 보안팀: MFA 시크릿 저장소 HSM 분리 계획, JVM·인메모리 리플렉션 탐지 룰 검토</strong></li>
+      <li><strong>이번 주(SOON) · 지원 종료 Exchange(2016/2019) 이관 또는 망분리 계획 / 지속 감시(MON) · Exchange 공식 패치, TeamViewer KEV 등재, 광주 데이터센터 추가 피해, NHN클라우드 후속 발표</strong></li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>CISA KEV · Microsoft · TeamViewer · CrowdStrike 권고 종합</div>
+  <div class="notes"><p>우선순위 논리: NOW는 야생 악용 진행 중(Exchange)과 무상호작용 RCE(TeamViewer), TODAY는 금융권 후속과 AI 역공학 대비, SOON은 레거시 이관. 어제 호 액션(TeamViewer 15.84, .tvs 파일 보류)은 계속 유효 — 15.84.7로 상향해MON 유지.</p></div>
+</section>
+</div>
+<script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
