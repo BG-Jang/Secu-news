@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>타원곡선 암호(ECC) 특집 — 2026.12.08 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center}.title-slide .s-title{font-size:44px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">타원곡선 암호(ECC)가 흔들린다<br>— AI가 찾은 약점, 비트코인도 위험하다</h1>
+  <div class="title-date">2026. 12. 08 (MON)</div>
+  <div class="title-meta">
+    <div><div class="n">뉴욕타임스: 앤트로픽 10월·오픈AI 11월, ECC 약점 각각 발견</div><div class="l">양자컴퓨터 없이도 통하는 약점 — '상대적으로 약한 버전'이 영향</div></div>
+    <div><div class="n">비트코인 secp256k1·HTTPS·메신저·SSH까지 — ECC는 현대 보안의 근간</div><div class="l">"256비트 키로 3,072비트 RSA 수준 보안"인데, AI가 그 전제를 흔든다</div></div>
+    <div><div class="n">PQC 전환 목표 2031년 → 2027년 상반기로 대폭 앞당겨</div><div class="l">클라우드플레어 2027·구글 2029 — 업계 초비상</div></div>
+  </div>
+  <div class="title-foot">Threads @choi.openai 타래 + 클라우드플레어 블로그 + NYT 보도 종합</div>
+  <div class="notes"><p>2026년 12월 8일 월요일. 축: ECC의 수학적 원리, AI가 발견한 약점의 정체, 비트코인·금융 인프라 파장.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">타원곡선은 y² = x³ + ax + b<br>— 이 곡선 위의 점들이 보안의 근간</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">수학적 해부 — 공개키 암호의 원리</div>
+  <div class="blk">
+    <ul>
+      <li><strong>타원곡선은 y² = x³ + ax + b 꼴의 식을 만족하는 점들을 이은 곡선</strong> — 비트코인이 쓰는 secp256k1은 a=0, b=7을 넣은 y² = x³ + 7</li>
+      <li><strong>곡선 위의 두 점을 직선으로 이으면 곡선과 꼭 한 점에서 더 만나고, 그 점을 x축 반대편으로 뒤집으면 새 점이 나옴</strong> — 이 규칙을 '점 더하기'라 함</li>
+      <li><strong>클라우드플레어는 이 규칙을 당구에 빗대 설명</strong> — 출발점에서 이 샷을 비밀 횟수 k번 반복한 도착점이 공개키, k가 개인키. 도착점은 누구에게 보여줘도 되지만, 샷을 몇 번 쳤는지는 개인키를 가진 사람만 알 수 있음</li>
+      <li><strong>실제 암호에서는 좌표를 아주 큰 소수로 나눈 나머지로만 계산</strong> — 매끈한 곡선이 화면 가득 흩어진 점 무늬로 바뀜</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>클라우드플레어 블로그 · Threads @choi.openai 타래 2/</div>
+  <div class="notes"><p>타원곡선 이산로그 문제(ECDLP) — 공개키만 보고 k를 거꾸로 찾는 문제. 30년 가까이 수학자들이 매달려도 하나씩 대입해 보는 단순한 방법보다 크게 나은 알고리즘을 찾지 못함.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Why ECC</div>
+  <h2 class="s-title">"228비트 키 깨는 데 RSA는 찻숟가락 물,<br>ECC는 지구 물 전부" — NSA가 2005년 권고한 이유</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">효율성 비교 — 256비트 ECC ≈ 3,072비트 RSA</div>
+  <div class="blk">
+    <ul>
+      <li><strong>같은 228비트 키를 깨는 데 RSA는 '찻숟가락 물을 끓일 에너지'면 되지만, 타원곡선은 '지구의 물을 전부 끓일 에너지'가 든다는 비교</strong> — 이산로그 문제의 난이도 차이</li>
+      <li><strong>256비트 키로 3,072비트 RSA와 비슷한 보안을 내고, 서명 속도도 20배 넘게 빠름</strong> — NSA는 2005년 RSA에서 타원곡선으로 옮기라고 권고</li>
+      <li><strong>지금 HTTPS 접속의 키 교환, 메신저, 서버 접속용 SSH, 비트코인과 이더리움 서명까지 이 곡선 위에서 돌아감</strong> — 현대 디지털 인프라의 근간</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>클라우드플레어 블로그 · Threads @choi.openai 타래 3/</div>
+  <div class="notes"><p>ECC의 효율성 덕분에 모바일 기기·IoT 같은 자원 제한 환경에서도 암호화가 가능해짐. 하지만 그 이면에는 '수학자들이 30년째 못 푼 문제'라는 전제가 깔려 있음.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">The Discovery</div>
+  <h2 class="s-title">앤트로픽 10월·오픈AI 11월<br>— 양자컴퓨터 없이도 통하는 약점을 각각 발견</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">시계열 — AI의 수학적 해법 탐색</div>
+  <div class="blk">
+    <ul>
+      <li><strong>뉴욕타임스: 사정을 아는 사람들을 인용해 앤트로픽이 10월에 먼저 찾았고, 오픈AI가 11월에 거의 같은 결과를 재현했다고 보도</strong></li>
+      <li><strong>이 약점은 실제 공격으로 이어질 수 있고, 양자컴퓨터 없이도 통하며, 널리 쓰이는 표준 가운데 '상대적으로 약한 버전'이 영향을 받는다고 전함</strong></li>
+      <li><strong>오픈AI는 10월 자체 AI 모델로 미해결 수학 문제 4000여 개 중 722개 증명 발견. 앤트로픽은 11.30 미공개 모델로 PQC 기반 일부 수학 문제의 새로운 이론적 공격 방법 발견, 관련 논문 4편 공개</strong></li>
+      <li><strong>두 회사는 12월 5일 공동성명으로 답실했다</strong>: "인터넷을 보호하는 일부 암호에서 약점을 발견했으나, NIST 양자내성암호 표준에는 영향 없음"</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>뉴욕타임스 (2026.12.05) · 오픈AI·앤트로픽 공동성명</div>
+  <div class="notes"><p>실제 암호 해독에 성공한 것은 아니며, "충분한 컴퓨팅 자원 투입 시 해독 성공 가능성"이 판단 근거. NSA는 중국 등 적대국의 기술 탈취 우려도 표명.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Market Impact</div>
+  <h2 class="s-title">비트코인 secp256k1도 ECC<br>— 12.04 비트코인 14% 폭락, 263조원 증발</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">시장 충격 — 가상자산 시총 하루 2000억달러 증발</div>
+  <div class="blk">
+    <ul>
+      <li><strong>비트코인이 쓰는 secp256k1은 타원곡선 암호의 일종</strong> — y² = x³ + 7 곡선 위에서 동작. 이더리움도 SEC P256K1 Curve를 사용</li>
+      <li><strong>12.04 비트코인 장중 14% 폭락</strong> — AI발 보안 위기 우려, 2년여 만에 최저치. 전 세계 가상자산 시가총액 하루 만에 2000억달러(약 263조원) 증발</li>
+      <li><strong>글로벌 가상자산 업체들이 고객 자산을 새 지갑 주소로 옮기는 등 보호 조치에 나선 보도도 나옴</strong> — 'AI에 비트코인 암호 뚫릴라' 공황</li>
+      <li><strong>다만 전문가들은 "현재 발견된 약점이 비트코인 즉시 위협은 아니다"라면서도 "장기적으로는 PQC 전환이 필수"라고 경고</strong></li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>조선일보 (2026.12.07) · 머니투데이 관련기사</div>
+  <div class="notes"><p>비트코인 가격은 AI 보안 위기 우려로 급락했지만, 실제 해독은 불가능하다는 평가도 있음. '과잉 반응'과 'precautionary principle' 사이에서 시장이 출렁이는 중.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">"Q데이(양자컴퓨터)는 10년 뒤"라던 예측이 무너졌다<br>— AI가 그 전에 온다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">전환 시계 — 2031년 → 2027년 상반기로 당겨졌다</div>
+  <div class="blk">
+    <ul>
+      <li><strong>기존에는 양자컴퓨터가 암호 해독 가능한 수준에 도달하는 'Q-Day'를 10년 이상 뒤로 예상</strong> — 각국·기업은 그 전에 PQC(양자내성암호) 전환을 준비해옴</li>
+      <li><strong>하지만 첨단 AI 모델이 인간이 발견하지 못한 수학적 해법까지 찾아내며, Q-Day 전에 위협이 현실화될 가능성</strong> — NSA·CISA·ONCD는 "즉각적이고 광범위한 위협은 아니다"라면서도 PQC 전환 즉시 가속 권고</li>
+      <li><strong>클라우드플레어는 전 제품·내부 시스템 PQC 적용 시점을 기존 2029년→2027년으로 2년 앞당김. 구글도 2029년까지 PQC 전환 완료 발표</strong></li>
+      <li><strong>미 정부는 2031년까지 연방 주요 정보 시스템 교체 및 민간 거래 기업에 차세대 암호 도입 요구 방침. 영국·호주 등 주요국 보안 당국도 신속한 교체 촉구</strong></li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>조선일보 (2026.12.05) · 클라우드플레어·구글 발표</div>
+  <div class="notes"><p>암호 교체는 Y2K급 대규모 작업 — 금융회사만 해도 인터넷뱅킹·모바일앱·내부전산망·기업간거래시스템 등 전수 파악·교체 필요. 레거시 시스템 호환성·거래 처리 속도 저하 검증도 필수.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">지금 확인할 것<br>— ECC 자산 인벤토리·PQC 전환 로드맵·국내 정책 동향</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 보안팀</strong> — 자사 시스템의 ECC 사용 자산 전수 파악. HTTPS 키 교환·SSH·서명 인증서·가상자산 지갑 등 ECC 적용 지점 매핑 및 교체 난이도·비용 산정 착수</li>
+      <li><strong>NOW · CISO/CTO</strong> — PQC 전환 로드맵 점검. 클라우드플레어(2027)·구글(2029) 등 업계 선진 사례 참고, 자사 시스템에 적용 가능한 PQC 표준(NIST 확정본) 도입 시점 계획 수립</li>
+      <li><strong>TODAY · 국내 정책 대응</strong> — 과기정통부 '5대 핵심 산업 PQC 시범 전환 사업' 진행 여부 확인, 금융·통신·교통·국방·우주 분야 정부 가이드라인 및 인센티브 동향 모니터링</li>
+      <li><strong>MON · 규제 추이</strong> — NSA 규제안의 법적 구속력 전환 여부, 시행 기관·적용 범위 확정 사항, 국내 관련 규제 입법 여부 지속 감시</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합 + 국내 정책 동향</div>
+  <div class="notes"><p>ECC 교체는 RSA보다 복잡 — 키 길이·곡선 매개변수·라이브러리 호환성 등 고려할 항목이 많음. 특히 블록체인·가상자산 지갑은 개인키 재발급 절차 자체가 Hassles할 수 있어 사전 준비 필수.</p></div>
+</section>
+</div>
+</div>
+<script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
