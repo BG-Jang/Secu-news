@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>NSA AI 암호 해독 규제 특집 — 2026.12.08 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center}.title-slide .s-title{font-size:44px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+ <div class="s-tag">Security Special Digest</div>
+ <h1 class="s-title">NSA AI 암호 해독 규제<br>— AI 기업들 연구 중단</h1>
+ <div class="title-date">2026. 12. 08 (MON)</div>
+ <div class="title-meta">
+ <div><div class="n">NSA, AI 암호 해독 연구 규제안 추진</div><div class="l">보안 인가 의무화·성과 사전 검토·상용 AI 기능 제한 등 3대 골자</div></div>
+ <div><div class="n">오픈AI·앤트로픽·구글, NSA 요청으로 관련 연구 중단</div><div class="l">10월부터 순차 중단 — PQC 전환 목표 2031→2027 상반기로 대폭 앞당겨</div></div>
+ <div><div class="n">비트코인 14% 폭락, 가상자산 시총 2000억달러 증발</div><div class="l">암호 교체 작업 규모, Y2K 대응에 비유 — 보안 업계 "대규모 경고"</div></div>
+ </div>
+ <div class="title-foot">로이터·악시오스 등 외신 보도 종합 (2026.12.06~07) · 조선일보·한겨레·머니투데이·시사저널e 국내 보도 대조</div>
+ <div class="notes"><p>2026년 12월 8일 월요일. 축: NSA의 AI 암호 해독 연구 규제 추진과 AI 기업들의 연구 중단, PQC 전환 가속.</p></div>
+</section>
+<section class="slide">
+ <div class="s-tag">Policy Watch</div>
+ <h2 class="s-title">NSA, AI 암호 해독 연구 규제 검토<br>— 민간 이론 연구까지 통제 나선 이례적 조치</h2>
+ <hr class="rule-double">
+ <div class="badge b-warn">규제안 3대 골자 (법적 구속력 미확정)</div>
+ <div class="blk">
+ <ul>
+ <li><strong>보안 인가(Security Clearance) 의무화</strong> — 민감한 암호학 연구에 참여하는 AI 기업 연구진에게 미 정부 기밀 취급 인가 취득을 의무화하는 방안 검토. 민간 기업이 이론 과학 연구 자체를 제한하기 위해 보안을 적용하는 것은 이례적</li>
+ <li><strong>연구 성과 사전 검토</strong> — AI를 활용한 암호 해독 연구에서 중대한 기술적 성과가 나오면 외부 공개 전 NSA가 가장 먼저 검토할 수 있도록 권한 부여</li>
+ <li><strong>상용 AI 기능 제한</strong> — 일반 이용자가 상용 AI 모델을 활용해 암호화 알고리즘의 취약점을 탐색하거나 새로운 공격 기법을 개발하는 것을 제한하는 방안도 추진</li>
+ </ul>
+ </div>
+ <div class="src"><b>출처</b>로이터 (2026.12.06) · 머니투데이·한겨레 재인용</div>
+ <div class="notes"><p>현재 규제안은 AI 기업들과 공유된 상태이나, 실제 법적 구속력을 갖는 공식 규정으로 확정될지, 어느 기관이 집행을 담당할지는 미정. 로이터는 현실화될 경우 "1990년대 이후 가장 강력한 암호 기술 통제"라고 평가.</p></div>
+</section>
+<section class="slide">
+ <div class="s-tag">Timeline</div>
+ <h2 class="s-title">AI가 수학적 난제에서 예상보다 빠르게 취약점 발견<br>— 7월 미토스 프리뷰가 시작점</h2>
+ <hr class="rule-double">
+ <div class="badge b-crit">시계열 — AI 암호 해독 능력 급성장</div>
+ <div class="blk">
+ <ul>
+ <li><strong>2026.07</strong> — 앤트로픽, 자사 AI 모델 '미토스 프리뷰'가 암호 알고리즘 취약점 발견. 인간 전문가가 2년간 두 차례 검토하고도 못 찾아낸 걸 AI는 단 60시간 만에</li>
+ <li><strong>2026.10~11</strong> — 오픈AI·앤트로픽, 미공개 AI 모델 시험 중 기존 암호 기술의 수학적 기반 취약점을 각각 독자적으로 발견</li>
+ <li><strong>2026.12.02</strong> — NSA·CISA·ONCD 공동 성명: "일부 암호의 보안에 영향을 주는 발견", PQC 전환 즉시 가속 권고</li>
+ <li><strong>2026.12.05</strong> — 오픈AI·앤트로픽 이례적 공동 성명: 발견 사실 공식 확인, 정부 비공개 보고 및 안전장치 추가 발표</li>
+ <li><strong>2026.12.06~07</strong> — 로이터·악시오스: NSA 규제안 마련 및 기업 전달 보도</li>
+ </ul>
+ </div>
+ <div class="src"><b>출처</b>조선일보 (2026.12.05) · 시사저널e (2026.12.07)</div>
+ <div class="notes"><p>실제 암호 해독에 성공한 것은 아니며, "충분한 컴퓨팅 자원 투입 시 해독 성공 가능성"이 판단 근거. NSA는 중국 등 적대국의 기술 탈취 우려도 표명.</p></div>
+</section>
+<section class="slide">
+ <div class="s-tag">Industry Response</div>
+ <h2 class="s-title">오픈AI·구글·앤트로픽, NSA 요청에 연구 중단<br>— PQC 전환 목표는 4년 앞당겨</h2>
+ <hr class="rule-double">
+ <div class="badge b-warn">3사 대응 비교</div>
+ <div class="blk">
+ <ul>
+ <li><strong>오픈AI (OpenAI)</strong> — NSA 요청으로 연구 중단 (11월 말 보도). 미공개 모델 시험 중 발견한 기존 암호 취약점을 정부에 비공개 보고, 모델 내 공격 개발 방지 안전장치 추가. PQC 전환 2027년 상반기로 목표 앞당김</li>
+ <li><strong>구글 (Google)</strong> — 2026년 11월부터 관련 연구 사실상 중단. NSA의 연구 중단 및 소규모 전담팀 협의 요청에 협조 중. 2029년까지 자사 제품·서비스 PQC 전환 완료 예정</li>
+ <li><strong>앤트로픽 (Anthropic)</strong> — 2026년 10월부터 관련 연구 일시 중단. 오픈AI와 공동 성명으로 연구 결과 접근 제한, 2027년 상반기까지 자체 시스템 PQC 전환 앞당김</li>
+ </ul>
+ </div>
+ <div class="src"><b>출처</b>머니투데이 (2026.12.07) · 시사저널e · 조선일보 종합</div>
+ <div class="notes"><p>NSA/CISA/ONCD는 "즉각적이고 광범위한 위협은 아니다"라면서도 국가안보 관련 시스템 운영자들에게 PQC 전환을 즉시 가속하라고 권고. 성명 후 비트코인 가격 급락 (12.04 장중 14% 폭락, 2년여 만에 최저).</p></div>
+</section>
+<section class="slide">
+ <div class="s-tag">Market Impact</div>
+ <h2 class="s-title">비트코인 14% 폭락, 가상자산 시총 2000억달러 증발<br>— 암호 교체는 Y2K급 규모</h2>
+ <hr class="rule-double">
+ <div class="badge b-crit">시장 충격 — 2년래 최저, 263조원 증발</div>
+ <div class="blk">
+ <ul>
+ <li><strong>12.04 비트코인 장중 14% 폭락</strong> — AI발 보안 위기 우려, 2년여 만에 최저치. 전 세계 가상자산 시가총액 하루 만에 2000억달러(약 263조원) 증발</li>
+ <li><strong>클라우드플레어</strong>, 전 제품·내부 시스템 PQC 적용 시점을 기존 2029년→2027년으로 2년 앞당김. 구글도 2029년까지 PQC 전환 완료 발표</li>
+ <li><strong>보안 업계</strong>, 암호 교체 작업 규모를 Y2K(밀레니엄 버그) 대응에 비유 — 금융회사 인터넷뱅킹·모바일앱·내부전산망·기업간거래시스템 등 전수 파악·교체 필요</li>
+ <li><strong>영국·호주 등 주요국 보안 당국</strong>도 신속한 암호 시스템 교체 촉구. 미 정부, 2031년까지 연방 주요 정보 시스템 교체 및 민간 거래 기업에 차세대 암호 도입 요구 방침</li>
+ </ul>
+ </div>
+ <div class="src"><b>출처</b>조선일보 (2026.12.05) · 머니투데이 관련기사</div>
+ <div class="notes"><p>RSA(1977)·타원곡선암호 ECC(1985)는 양자컴퓨터 대비 'Q데이'를 가정했으나, AI가 그 전에 취약점을 발견하면서 상황 급변. 기존 암호키 교체만으로는 부족하고 자물쇠 설계 자체를 바꿔야 하는 국면.</p></div>
+</section>
+<section class="slide">
+ <div class="s-tag">Deep Dive</div>
+ <h2 class="s-title">RSA·ECC의 수학적 기반이 흔들린다<br>— AI의 새로운 해법 앞에 무너지는 공개키 암호</h2>
+ <hr class="rule-double">
+ <div class="badge b-warn">기술적 해부 — 공개키 암호의 약점</div>
+ <div class="blk">
+ <ul>
+ <li><strong>RSA (1977)</strong> — 두 개의 거대한 소수를 곱하기는 쉽지만, 결과값에서 원래 두 소수를 찾아내기는 극히 어려운 '소인수 분해' 문제 활용. 페인트 섞기 비유: 보라색(곱셈 결과)을 보고 빨강·파랑(소인수)을 알아내는 것은 수퍼컴퓨터로도 수십~수백 년</li>
+ <li><strong>타원곡선암호 ECC (1985)</strong> — 특정한 수학적 계산을 거꾸로 되돌리기 어려운 원리 활용. 이번에 AI가 취약점을 발견한 것으로 추정되는 기술은 ECC의 'P-256' 곡선</li>
+ <li><strong>양자컴퓨터 대비 AI의 위협이 더 빠를 수 있는 이유</strong> — 각국·기업은 'Q-Day'(양자컴퓨터가 암호 해독 가능한 시점)를 10년 이상 뒤로 예상했으나, 첨단 AI 모델이 인간이 발견하지 못한 수학적 해법까지 찾아내며 그 전에 위협이 현실화될 가능성</li>
+ <li><strong>오픈AI</strong>는 10월 자체 AI 모델로 미해결 수학 문제 4000여 개 중 722개 증명 발견. <strong>앤트로픽</strong>은 11.30 미공개 모델로 PQC 기반 일부 수학 문제의 새로운 이론적 공격 방법 발견, 관련 논문 4편 공개</li>
+ </ul>
+ </div>
+ <div class="src"><b>출처</b>조선일보 (2026.12.05) · 파이낸셜타임스 재인용</div>
+ <div class="notes"><p>AI가 새로운 수학적 해법을 찾아낸다면 기존 슈퍼컴퓨터로도 사실상 불가능했던 암호 해독이 가능해짐. 인터넷 통신·금융 거래 안전성 붕괴는 물론 기업 기밀·국가안보 정보 노출 위험.</p></div>
+</section>
+<section class="slide">
+ <div class="s-tag">Deep Dive</div>
+ <h2 class="s-title">"미국만 늦춘다고 적대국이 멈추지 않는다"<br>— 규제 실효성 논란과 딜레마</h2>
+ <hr class="rule-double">
+ <div class="badge b-warn">쟁점 — 연구의 자유 vs 국가 안보</div>
+ <div class="blk">
+ <ul>
+ <li><strong>규제 실효성 논란</strong> — 오픈AI·앤트로픽 공동 성명: "AI는 빠르게 발전하고 있으며 미국 연구소만 연구하는 것은 아니다", "합법적 연구를 늦춘다고 해외 적대 세력이 유사한 발견을 하는 것까지 막을 수는 없다"</li>
+ <li><strong>중국 우려</strong> — 미 정보 당국, 중국이 미국 AI 기업들의 연구 성과를 탈취해 자체 암호 해독 기술에 활용할 가능성 우려. NSA는 추가 연구를 소규모 전담팀으로 제한하고 NSA와 긴밀히 협의할 것을 요청</li>
+ <li><strong>인력 제한 우려</strong> — 보안 인가(Security Clearance)는 원칙적으로 미국 시민권자에게만 발급. 규제 확정 시 미국 AI 기업 내 외국 국적 암호학 전문가들의 연구 참여 제한 가능성. 크리스토퍼 소고이안 사이버보안 전문가(로이터 인터뷰) "미국 정부가 AI 기반 연구를 국유화한다고 해서 국가 안보가 보호되는 건 아냐"</li>
+ <li><strong>AI 패권 경쟁 딜레마</strong> — 중국과의 AI 패권 경쟁에서 우위를 점하기 위해 기술 발전을 가속해야 하는 미국 정부가 동시에 자국 AI 기업들의 기술 발전 속도를 제한해야 하는 딜레마에 직면</li>
+ </ul>
+ </div>
+ <div class="src"><b>출처</b>한겨레 (2026.12.07) · 머니투데이 · 시사저널e 종합</div>
+ <div class="notes"><p>NSA/CISA/ONCD 성명은 "즉각적이고 광범위한 위협은 아니다"라면서도 PQC 전환 가속 권고. 이번 취약점이 NIST의 양자내성암호(PQC) 표준에는 영향을 주지 않으며 대중에게 즉각적 위협은 아니라고 설명.</p></div>
+</section>
+<section class="slide">
+ <div class="s-tag">Action Items</div>
+ <h2 class="s-title">지금 확인할 것<br>— PQC 전환 로드맵·암호 자산 인벤토리·국내 정책 동향</h2>
+ <hr class="rule-double">
+ <div class="blk">
+ <ul>
+ <li><strong>NOW · 보안팀</strong> — 자사 시스템의 공개키 암호(RSA·ECC) 사용 자산 전수 파악. 인터넷뱅킹·모바일앱·내부전산망·기업간거래시스템 등 암호 적용 지점 매핑 및 교체 난이도·비용 산정 착수</li>
+ <li><strong>NOW · CISO/CTO</strong> — PQC 전환 로드맵 점검. 클라우드플레어(2027)·구글(2029) 등 업계 선진 사례 참고, 자사 시스템에 적용 가능한 PQC 표준(NIST 확정본) 도입 시점 계획 수립</li>
+ <li><strong>TODAY · 국내 정책 대응</strong> — 과기정통부 '5대 핵심 산업 PQC 시범 전환 사업' 진행 여부 확인, 금융·통신·교통·국방·우주 분야 정부 가이드라인 및 인센티브 동향 모니터링</li>
+ <li><strong>MON · 규제 추이</strong> — NSA 규제안의 법적 구속력 전환 여부, 시행 기관·적용 범위 확정 사항, 국내 관련 규제 입법 여부 지속 감시</li>
+ </ul>
+ </div>
+ <div class="src"><b>출처</b>자사 분석 종합 + 국내 정책 동향</div>
+ <div class="notes"><p>암호 교체는 Y2K급 대규모 작업 — 금융회사만 해도 인터넷뱅킹·모바일앱·내부전산망·기업간거래시스템 등 전수 파악·교체 필요. 레거시 시스템 호환성·거래 처리 속도 저하 검증도 필수.</p></div>
+</section>
+</div>
+</div>
+<script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
