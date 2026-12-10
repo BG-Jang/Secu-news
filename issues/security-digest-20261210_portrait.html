@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.10 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 10 (THU)</div>
+  <div class="title-meta">
+    <div><div class="n">NemesIIS 532대 서버 악용</div><div class="l">CVE-2026-142748 (CVSS 9.8) — MachineKey 탈취 지속성</div></div>
+    <div><div class="n">호주 연쇄 침해 — 울워스·우체국·메가포트</div><div class="l">500만 명 유출, 호주 정부 긴급 회의 소집</div></div>
+    <div><div class="n">LG엔솔 87시간 만에 15개 공장 재가동</div><div class="l">경찰 수사 착수, 금융보안원 "30분 풀체인" 경고</div></div>
+  </div>
+  <div class="title-foot">Cybersecurity Dive·The Hacker News·연합뉴스·보안뉴스·BleepingComputer·Forbes 종합</div>
+  <div class="notes"><p>2026년 12월 10일 목요일 일일 정보보안 뉴스 다이제스트. NemesIIS 대규모 악용, 호주 연쇄 침해, 국내 제조·플랫폼 피해, MS 제로데이 공세를 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">NemesIIS (CVE-2026-142748)<br>공개 수 시간 만에 532대 서버 악용</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVSS 9.8 — MachineKey 탈취 지속성</div>
+  <div class="blk">
+    <ul>
+      <li><strong>12월 8일 MS 정기 패치에 포함된 IIS/.NET Framework 코드 인젝션 취약점(NemesIIS)</strong>이 공개 직후인 9일 전 세계적으로 대량 악용 — Huntress 집계 초기 200여 개 조직 400여 대에서 12월 9일 16:37 UTC 기준 465개 조직 532대 서버로 감염·표적 급증</li>
+      <li><strong>공격 성공 시 w3wp.exe가 vbc.exe와 cmd.exe를 순차 실행해 리버스 셸 연결</strong> — 맨디언트 찰스 카마칼 CTO는 공격자들이 패치 후에도 웹셸 없이 서버 접근권을 유지하기 위해 ASP.NET MachineKey 비밀값을 탈취 중이라고 지적</li>
+      <li><strong>IIS2Bleed(CVE-2026-145705)도 함께 패치됐으나</strong>, MS 공식 분류(CVSS 7.5 정보 유출)와 달리 연구진이 DNN CMS 환경에서 단일 HTTP 요청만으로 CVSS 9.8 비인증 RCE 가능을 실증 — 위험도 훨씬 높음</li>
+      <li><strong>조치</strong> — .NET·OS 업데이트와 재부팅 수행, 자동 생성된 키를 포함한 모든 MachineKey 전면 회전(Rotation) 필수. CISA KEV 등재, 영국 NCSC·CERT-EU·캐나다 사이버센터 긴급 경보 발령</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Cybersecurity Dive·The Hacker News·SecurityWeek·SOC Prime (2026.12.09)</div>
+  <div class="notes"><p>패치 공개 당일 무기화가 완료되는 '0-day에 준하는 N-day 악용 속도' 재입증. 레거시 .NET Framework 기반 IIS 운영 조직이 우선 표적.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">호주 AI 가속 사이버 위기<br>— 울워스·호주우체국·메가포트 연쇄 피해</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">500만 명 유출 — 호주 정부 긴급 회의</div>
+  <div class="blk">
+    <ul>
+      <li><strong>호주 최대 슈퍼마켓 체인 울워스(Woolworths)</strong>가 사이버 공격 여파로 9일 기준 이틀 연속 온라인 쇼핑 서비스 마비 — 호주우체국(Australia Post)에서도 500만 명 규모의 고객 개인정보 유출 보고</li>
+      <li><strong>클라우드·네트워크 연결 기업 메가포트(Megaport)</strong>까지 일부 클라우드 플랫폼 서버 침해와 제한적 고객 DB 유출 인정 — 호주 법무장관·내무장관이 9일 대형 유통업계 긴급 대책 회의 소집, 사이버·정보기관 합동 조사 착수</li>
+      <li><strong>유통·물류·클라우드 인프라라는 서로 다른 핵심 산업군이 동시다발적으로 타격</strong> — 공급망과 민생 서비스 마비 우려가 국가 안보 의제로 격상</li>
+      <li><strong>배경 분석</strong> — 호주 당국과 전문가들은 지난 10월 호주신호국(ASD) 경고와 맞물려 AI 도구가 취약점 식별부터 익스플로잇 개발까지의 주기를 극단적으로 단축한 점이 이번 연쇄 공격의 핵심 배경이라고 분석</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스 (2026.12.09)</div>
+  <div class="notes"><p>국가 핵심 인프라 전반에서 'AI 속도전'을 전제로 한 실시간 탐지 및 격리 체계 전환이 요구되는 상황.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">국내 제조·플랫폼 연쇄 침해<br>— LG엔솔 87시간 만에 재가동, 숲 SQL 인젝션</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">금융보안원 "침투→유출 30분" 경고</div>
+  <div class="blk">
+    <ul>
+      <li><strong>LG에너지솔루션이 6일 새벽 공격 징후 포착 후 전 세계 6개국 15개 생산시설 가동을 선제 중단</strong>had가 87시간 만인 9일 오후 10시 중국 난징 2공장을 마지막으로 전 공장 생산 재개 — 경찰청 국가수사본부 정식 수사 착수</li>
+      <li><strong>스트리밍 플랫폼 숲(SOOP)은 '숲토어' 제휴 관리 기능의 SQL 인젝션 취약점 악용</strong>으로 회원 ID, 주문·활동 정보, 오픈 API 및 계정 연동용 접근·갱신 토큰 유출 공개 — 7일 KISA 신고 및 토큰 폐기 완료</li>
+      <li><strong>금융보안원 장운영 팀장</strong>, '2026 하반기 침해사고 정보공유 세미나'에서 AI 에이전트 기반 공격으로 최초 침투부터 정보 유출까지 30분도 걸리지 않은 국내 사례 공개 — 공격자는 공개된 이용 가이드와 매뉴얼을 AI로 학습해 업무 로직 허점을 노이고, 외부 중계 서버를 통해 내부망 침투</li>
+      <li><strong>NHN페이코 침해사고 관련 외부 IP에서 중국산 AI 자율 침투 도구 '아르텍스'(ARTEX) 관리 화면 흔적</strong>관측된 정황과도 맞닿음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스·서울신문·보안뉴스 (2026.12.09)</div>
+  <div class="notes"><p>공격 표면 최소화와 세분화된 망 분리, AI 기반 관제(AI SOC) 도입 시급성이 부각되는 국면.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">네슬레 이중 갈취 주장 조사<br>— MS Exchange·Azure APIM 제로데이 악용</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Entra ID 98만 건 — 제로데이 공세</div>
+  <div class="blk">
+    <ul>
+      <li><strong>네슬레(Nestlé)가 두 해킹 조직의 침해 주장 조사 중</strong> — Emperador는 51GB(36만 개 파일: Entra ID 기록, 직원 사진, 결제 로그, SAP 작업 데이터 등) 탈취 주장하며 8,000만 달러 몸값 요구, The CABAL은 98만 7,400건의 Entra ID 디렉터리 레코드 보유 주장 (현재까지 네슬레 운영 차질 미확인)</li>
+      <li><strong>ZDI 더스틴 차일즈</strong>, 12월 MS 패치에 포함된 Exchange(CVE-2026-145693)와 Azure API Management(CVE-2026-139934) 제로데이가 이미 실제 공격에 악용되고 있다고 경고 — 즉각적 패치 촉구</li>
+      <li><strong>클라우드 디렉터리(Entra ID)와 API 게이트웨이(Azure APIM), 메일 서버(Exchange) 등 기업 인증·통신의 중추를 겨냥한 공격</strong>과 다중 갈취 조직의 중복 표적화가 동시에 심화</li>
+      <li><strong>ID·인증 인프라에 대한 패치 우선순위 상향과 이상 접근 통제 필수</strong></li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·Forbes (2026.12.09)</div>
+  <div class="notes"><p>다중 갈취 조직의 중복 표적화와 제로데이 공세가 동시에 진행 중인 상황.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">NemesIIS와 MachineKey 탈취<br>— 패치 후에도 유지되는 지속성</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">공격 체인 해부 — w3wp.exe → vbc.exe → cmd.exe</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공격 경로</strong> — IIS/.NET Framework 코드 인젝션 취약점 악용 → w3wp.exe(웹 프로세스)가 vbc.exe(컴파일러)와 cmd.exe(셸)를 순차 실행 → 리버스 셸 연결 → 서버 장기 장악</li>
+      <li><strong>지속성 메커니즘</strong> — 공격자가 ASP.NET MachineKey 비밀값을 탈취해 패치 적용 이후에도 웹셸 없이 서버 접근권 유지. 자동 생성된 키조차 노출되면 재부팅만으로는 부족</li>
+      <li><strong>IIS2Bleed(CVE-2026-145705) 별도 위험</strong> — MS 공식 분류는 CVSS 7.5(정보 유출)이나, 연구진이 DNN CMS 환경에서 단일 HTTP 요청만으로 CVSS 9.8 비인증 RCE 가능을 실증. 공식 분류보다 높은 위험도</li>
+      <li><strong>대응 원칙</strong> — ① .NET·OS 업데이트와 재부팅 ② 모든 MachineKey 전면 회전(자동 생성 키 포함) ③ 레거시 .NET Framework 기반 IIS 우선 패치 ④ CISA KEV 등재 및 각국 경보 확인</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Huntress·ThreatLocker·맨디언트·Precursor Security 종합</div>
+  <div class="notes"><p>'0-day에 준하는 N-day 악용 속도' — 패치 공개 당일 무기화가 완료되는 속도가 다시 입증됨.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">AI 자율 침투 '30분 풀체인' 현실화<br>— 국내 제조·플랫폼 연쇄 피해의 배경</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">침투→유출 30분 — AI 에이전트 공격</div>
+  <div class="blk">
+    <ul>
+      <li><strong>금융보안원 발표</strong> — AI 에이전트 기반 공격으로 최초 침투부터 정보 유출까지 30분도 걸리지 않은 국내 사례 공개. 공격자는 공개된 이용 가이드와 매뉴얼을 AI로 학습해 업무 로직의 허점을 노림</li>
+      <li><strong>공격 경로</strong> — 외부 중계 서버를 통해 내부망 침투 → AI가 학습한 업무 로직 허점 이용 → 데이터 유출. 기존 APT급 공격의 시간 단추가 AI로 수 분 단위까지 단축</li>
+      <li><strong>LG엔솔 사례의 의미</strong> — 글로벌 단일 중앙망 의존 구조의 연쇄 중단 리스크를 실증. 15개 생산시설 87시간 가동 중단은 공급망 마비로 직결</li>
+      <li><strong>SOOP 사례의 의미</strong> — AI 시대에도 SQL 인젝션과 API 토큰 관리 같은 기초 보안 결함이 치명적 진입점이 됨을 보여줌. 공격 표면 최소화와 세분화된 망 분리가 필수</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>금융보안원·연합뉴스·보안뉴스 종합</div>
+  <div class="notes"><p>ARTEX(아르텍스) 관리 화면 흔적이 NHN페이코 침해사고 관련 외부 IP에서 관측된 정황과 맞닿음 — 중국산 AI 자율 침투 도구 의심.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>IIS MachineKey rotation, 호주 공급망 확인, AI SOC 점검</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · IIS 운영 조직</strong> — .NET·OS 업데이트와 재부팅 수행, 모든 MachineKey 전면 회전(자동 생성 키 포함). 레거시 .NET Framework 기반 IIS 우선 패치 — CISA KEV 등재 및 각국 경보 확인</li>
+      <li><strong>지금(NOW) · 호주 거래처</strong> — 울워스·Australia Post·Megaport 이용 시 서비스 마비·유출 피해 여부 확인. 공급망 차질 발생 시 대체 거래처 확보</li>
+      <li><strong>오늘(TODAY) · 국내 조직</strong> — LG엔솔 생산 차질 영향 확인(2차 부품 수급 등), 숲(SOOP) 회원 정보 유출 여부 및 토큰 재발급 절차 점검</li>
+      <li><strong>지속 감시(MON)</strong> — NemesIIS/IIS2Bleed 추가 취약점 공시, 네슬레 조사 결과, MS Exchange·Azure APIM 제로데이 악용 동향, AI SOC 도입 진행률</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>IIS MachineKey rotation이 핵심 — 패치만으로는 재침투 차단 불가.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
