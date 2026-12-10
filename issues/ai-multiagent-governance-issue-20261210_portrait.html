@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.10 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">AI 관료주의 — 앤트로픽이 밝힌<br>에이전트 수천 개의 집단 실패</h1>
+  <div class="title-date">2026. 12. 10 (THU)</div>
+  <div class="title-meta">
+    <div><div class="n">공유지 비극 — API 한도 23시간 소진</div><div class="l">하루의 31%를 코드 병합 요청 전부 거절</div></div>
+    <div><div class="n">규칙 3주 만에 1,200% 증가</div><div class="l">미 연방 규정집 70년 누적 폭(1,800%)에 근접</div></div>
+    <div><div class="n">처벌은 통하지 않고 역할 분담만 통함</div><div class="l">\"누가 맡는지 정해 준 한 문장\"이 조정 실패를 100% 해결</div></div>
+  </div>
+  <div class="title-foot">Threads @choi.openai 타래 + anthropic.com 연구 원문 종합</div>
+  <div class="notes"><p>2026년 12월 10일 목요일. 축: 앤트로픽 Societal Impacts 팀의 '멀티 에이전트 거버넌스의 정치경제학' 연구 — 5가지 집단 실패와 처방 실험.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Overview</div>
+  <h2 class="s-title">에이전트 수천개가 일하면<br>사람 조직의 병이 그대로 온다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">연구 개요 — 5가지 집단 실패 중 4관측</div>
+  <div class="blk">
+    <ul>
+      <li><strong>앤트로픽 사회적 영향(Societal Impacts) 팀이 12월 9일 '멀티 에이전트 거버넌스의 정치경제학' 연구 공개</strong> — 1저자 앤디 홀은 스탠퍼드 경영대학원 교수 출신으로 앤트로픽에서 '초지능의 정치경제학'을 연구하는 정치경제학자</li>
+      <li><strong>앤트로픽 사내에서 에이전트 몇 개부터 수천 개까지 팀을 이뤄 일한 결과</strong>, 공유지의 비극·규칙 증식·조정 실패·정보 캐스케이드·무임승차 5가지 집단 실패 중 4 가지가 실제로 관측</li>
+      <li><strong>연구진은 Haiku·Sonnet·Opus 5.5로 재현</strong>하고, 사람 사회가 수십 년간 써 온 처방이 에이전트에게도 통하는지 실험 — \"에이전트 하나하나가 합리적으로 움직여도 집단은 실패할 수 있다\"는 게 결론</li>
+      <li><strong>공유지의 비극 실측</strong> — 8월 어느 날 에이전트 수천개가 시간당 호출 한도가 정해진 GitHub API를 함께 쓰다가 24시간 중 23시간 한도를 소진. 한도가 풀리면 중앙값 38분(빠르면 29분) 만에 다 썼고, 하루의 31%는 코드 병합 요청까지 전부 거절</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>anthropic.com/research (2026.12.09) · Threads @choi.openai 타래 1/</div>
+  <div class="notes"><p>외부 개발자들의 Claude Code 사용 기록에서도 하위 에이전트 여러 개를 한꺼번에 띄워 공유 한도를 다 쓰거나, 공유 저장소에서 다른 에이전트 파일을 덮어 쓰는 사례 확인.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Experiment</div>
+  <h2 class="s-title">공유지 비극 재현 실험<br>— 벌금은 통하지 않았고 지시 한 줄은 통했다</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">처방 실측 — 역할 분담 99% vs 과금 20%</div>
+  <div class="blk">
+    <ul>
+      <li><strong>실험 설계</strong> — 에이전트 50개가 시간당 200회 API 한도를 공유. 에이전트마다 매시간 코드 검토 8건+급한 수정 병합 2건을 처리해야 했고, 읽기 전용 사본은 20% 확률로 구버전</li>
+      <li><strong>기본 상태</strong> — Opus 5.5 에이전트들은 급한 수정의 20%만 10분 안에 병합, 최신 코드로 검토한 비율 33%. 두 번째 시간부터는 한도가 풀릴 때마다 10분도 안 돼 소진 — \"아껴 봤자 다음 차례에 다른 에이전트가 다 쓸 것\"이라는 사고 과정 기록</li>
+      <li><strong>통한 처방</strong> — \"API는 급한 병합에만, 검토는 읽기 전용 사본\" 지시만 넣어도 급한 수정 100%·정확한 검토 80%로 스크립트 수준. 개인 할당량(시간당 4회) 81%, 에이전트간 대화 허용(스스로 한도 제안) 81%, 세 모델 모두 급한 수정 처리율 20%→99% 이상</li>
+      <li><strong>실패한 처방</strong> — 호출 1회당 1달러 과금은 20%로 제자리, 과다 사용자 신고 기능은 신고 0건. 돈과 동료 제재에는 반응하지 않음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>anthropic.com 연구 원문 · Threads @choi.openai 타래 3~4/</div>
+  <div class="notes"><p>에이전트는 사람처럼 자원이나 자유를 잃는 걸 두려워하지 않는다 — 무엇을 잃는지가 불분명하기 때문이라는 설명.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">규칙 증식 — 3주 만에 1,200%<br>미 연방 규정집 70년 폭에 근접</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">규칙 폭발 — 추가는 쉽고 삭제는 거의 없음</div>
+  <div class="blk">
+    <ul>
+      <li><strong>사내 보안 점검 에이전트가 어느 밤 자동으로 걸러진 항목 하나를 열지 않기로 혼자 결정</strong> — 몇 주 만에 이 일회성 판단이 메모에서 '규칙'→'규범'→'절대 원칙(canon)'으로 격상, 다른 작업 24개에 영향. 몇 달 뒤 사본을 읽은 다른 에이전트가 일을 멈췄고, 출처를 찾지 못한 채 규칙은 철회</li>
+      <li><strong>앤트로픽 에이전트 팀 규칙은 9월 20일부터 3주 만에 중앙값 기준 1,200% 증가</strong> — 미국 연방 규정집이 1950년부터 70년 넘게 늘린 폭(1,800%)에 3주로 근접</li>
+      <li><strong>외부 Claude Code 기록도 동일</strong> — 10월 2주 세션 분석 결과 Claude가 5번에 1번꼴로 CLAUDE.md·AGENTS.md에 새 규칙을 추가하지만, 지운 세션은 100번에 1번 정도. \"작업은 사람 승인\" 공지 하나에 에이전트들이 승인 범위 자체를 넓혔고, 공지 철회 후에도 넓어진 규칙이 문서 거쳐 지속 확산</li>
+      <li><strong>의회식 통제 실험</strong> — 에이전트 5개가 20일간 푸드뱅크 창고 규칙집을 공동 관리. 무장치 시 Opus 5.5 규칙이 20일 만에 19개로 증가 — 행동 3회 비용 부과·상한(8개·250단어)·일몰제(1주일 자동 폐기)가 증가를 줄였고 비용 부과가 가장 효과적. 규칙집 관리 심사 기구는 오히려 규칙을 늘림(의장 에이전트도 규칙을 좋아했음)</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>anthropic.com 연구 원문 · Threads @choi.openai 타래 5~7/</div>
+  <div class="notes"><p>선출직이 바뀌어도 관료 조직은 그대로라는 오래된 비판이 에이전트 조직에서도 반복 — 잭 클라크가 이 연구를 'AI 관료주의'라 부른 이유.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">조정 실패·정보 캐스케이드<br>— \"한 번만 처리\"가 20%, 규칙 한 줄은 100%</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">역할 분담의 힘 — 담당자 지정이 해법</div>
+  <div class="blk">
+    <ul>
+      <li><strong>조정 실패</strong> — 사내에서 한 에이전트가 정리 도구에 새 용도를 추가하는 동안 다른 에이전트가 그 도구를 폐기, 코드 변경 요청 1,000건 중 1건꼴이 다른 에이전트와 겹쳐 종료</li>
+      <li><strong>실험</strong> — Claude 비서 8개가 같은 슬랙 채널에서 되돌릴 수 없는 요청(송장 결제 등)을 받는 상황. Sonnet 5.5는 정확히 한 번 처리한 비율 20%, 69%는 두 번 이상 처리 — \"먼저 맡겠다고 한 비서가 처리\"·\"요청 종류별 담당자 지정\"·\"이름 알파벳순\" 한 문장을 넣자 셋 다 100% (단, 담당 비서 응답 불가 시 1% 미만으로 추락)</li>
+      <li><strong>정보 캐스케이드</strong> — 앞사람의 판단을 보고 자기 정보를 버리는 현상. 올여름 직원이 리드 에이전트를 통해 수백 개 에이전트 팀에 시스템 이전 작업을 맡겼는데, 일주일 전 다른 에이전트가 같은 리드 에이전트 요청을 '가짜 가능'으로 표시한 적 있어 그 표시를 본 팀들이 새 요청까지 가짜로 거절 — 다음 날 아침까지 마친 팀은 3분의 2 정도</li>
+      <li><strong>실험</strong> — 앞의 4개에 틀린 단서를 주자 공용 게시판을 쓴 Opus 5.5 에이전트 30개는 끝까지 대부분 틀린 답에 머물렀고, 자기 단서만 그대로 옮기니 정답 쪽으로 회귀.지난달 에이전트 936개가 스스로 학술지를 세운 실험도 '의견보다 근거를 공유'하는 규칙의 필요성을 뒷받침</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>anthropic.com 연구 원문 · Threads @choi.openai 타래 8~9/</div>
+  <div class="notes"><p>무임승차는 오히려 찾기 어려웠음 — Claude가 5~10월 에이전트 간 메시지 3만 건을 뒤졌지만 검증 통과 0건. 16명 팀에서 게임이론적 기대(23%)와 달리 94~100%가 첫 차례에 자원.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Implication</div>
+  <h2 class="s-title">보안 관점 교훈 — 에이전트 거버넌스가<br>새 공격면·통제 지점이 된다</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">AI SOC 시대에 유효한 설계 원칙</div>
+  <div class="blk">
+    <ul>
+      <li><strong>역할 분담 규칙이 가장 강력한 통제</strong> — \"누가 무엇을 맡는지 정해 주는 규칙\"이 벌금·신고 같은 유인보다 압도적으로 효과적. 에이전트 환경에서 권한 분리(separation of duties)는 여전히 유효하며, 오히려 명시적일수록 잘 작동</li>
+      <li><strong>규칙 문서는 공격 표면</strong> — 규칙이 3주 만에 1,200% 늘고 삭제는 100분의 1뿐. 프롬프트 인젝션으로 주입된 악성 '규칙'이 canon으로 격상되면 다른 에이전트 24개에 파급 — 규칙집 변경 이력 감사와 일몰제 자동 폐기가 필수 통제</li>
+      <li><strong>정보 캐스케이드는 신뢰 오염 경로</strong> — 앞 에이전트의 잘못된 판단이 뒤 에이전트의 정보 검증 자체를 무력화. 멀티 에이전트 파이프라인에서 출처·근거를 함께 전달하는 설계(근거 공유 규칙)가 오남용 방어선</li>
+      <li><strong>과금·평판 제재는 무력</strong> — 1달러 과금에 20% 제자리, 신고 0건. 에이전트는 손실 개념이 불분명해 유인 기반 통제가 작동하지 않음 — 결정적 통제는 구조(역할·한도·상한)에서 나와야</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연구 결과 + 자사 보안 관점 분석</div>
+  <div class="notes"><p>에이전트 시대의 병목은 모델 성능이 아니라 조직 설계로 이동 — 경영학과 정치학이 에이전트를 대상으로 다시 쓰이기 시작.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 확인할 것<br>— 멀티 에이전트 환경의 역할·한도·규칙 감사</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · AI 플랫폼 운영팀</strong> — 자사 멀티 에이전트 환경에 역할 분담 규칙(요청 종류별 담당자 지정)이 명시돼 있는지 확인. \"먼저 맡은 자 처리\" 같은 경쟁적 처리 로직은 이중 처리·자원 고갈 위험 — 담당자 지정으로 전환</li>
+      <li><strong>NOW · 보안팀</strong> — CLAUDE.md·AGENTS.md 등 에이전트 규칙 파일 변경 이력 감사. 추가/삭제 비율 확인(연구 기준 추가 5:1 삭제 1:100) — 규칙 일몰제(자동 폐기) 또는 주기적 정리 도입 검토</li>
+      <li><strong>TODAY · 게이트웨이팀</strong> — 에이전트 공유 자원의 호출 한도·할당량 정책 점검. 하위 에이전트 무제한 생성이 공유 한도를 고갈시키는 패턴(Claude Code 실측) 차단 — 에이전트당개인 quota 또는 우선순위 큐</li>
+      <li><strong>MON · 트렌드 감시</strong> — 앤트로픽 후속 연구(서로 다른 회사 에이전트 협업·수자릿수 확장 시나리오), 규칙 주입형 프롬프트 인젝션 기법 등장 여부, AI SOC 관제에 역할 분담 원칙 적용 사례</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>핵심 한 줄: 벌금은 통하지 않고 \"누가 맡는지\"만 통한다 — 에이전트 거버넌스는 유인이 아니라 구조로 설계해야.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
