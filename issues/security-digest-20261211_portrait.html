@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.11 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 11 (FRI)</div>
+  <div class="title-meta">
+    <div><div class="n">IIS 연속 제로데이 — CVE-2026-105519</div><div class="l">NemesIIS 이틀 만에 긴급 대역 외 패치, 재부팅 전까지 무방비</div></div>
+    <div><div class="n">중소 금융 47건 해킹·60억 원 탈취</div><div class="l">금융위 선 계좌동결·망분리 상시 완화 추진</div></div>
+    <div><div class="n">텔레그램 음성 재생 한 번으로 원격 장악</div><div class="l">전 플랫폼 원클릭 RCE — 수정판 배포</div></div>
+  </div>
+  <div class="title-foot">Microsoft MSRC·BleepingComputer·연합뉴스·조선일보·보안뉴스 종합</div>
+  <div class="notes"><p>2026년 12월 11일 금요일 일일 정보보안 뉴스 다이제스트. IIS 연속 제로데이, 국내 금융 보안 대책, 텔레그램 RCE, 한·영 사이버안보 정책 전환을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">IIS 또 다른 제로데이(CVE-2026-105519)<br>NemesIIS 이틀 만에 긴급 패치</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVSS 8.1 — 비인증 RCE, 재부팅 전 무방비</div>
+  <div class="blk">
+    <ul>
+      <li><strong>마이크로소프트가 12월 8일 정기 패치(NemesIIS) 배포 불과 이틀 만인 10일(현지시간)</strong>, 실제 공격에 악용 중인 신규 IIS 제로데이(CVE-2026-105519)를 막기 위한 긴급 대역 외(Out-of-Band) 업데이트 배포</li>
+      <li><strong>IIS의 부적절한 경로 동등성 해석 문제</strong> — ASP.NET Forms 인증 및 구성 기반 접근 제한을 사용하는 웹 애플리케이션에서 비인증 원격 공격자가 특수 요청만으로 접근 제한 우회, 민감 정보 열람·서비스 거부(DoS)·원격 코드 실행(RCE)까지 달성 가능</li>
+      <li><strong>NemesIIS 수정 사항이 통합된 누적 패치 형태이나 서버 재부팅 완료 전까지는 보호되지 않음</strong> — NemesIIS를 노린 MachineKey 탈취 공격도 지속 중(Help Net Security)</li>
+      <li><strong>레거시 .NET Framework 기반 웹 인프라의 기술 부채 해소와 ASP.NET Core 등 현대화 전환 압력이 한층 거세질 전망</strong></li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Microsoft MSRC·BleepingComputer·Help Net Security (2026.12.10)</div>
+  <div class="notes"><p>IIS가 3일 사이 두 번째 제로데이 공세 — NemesIIS(9.8)에 이어 8.1 제로데이 등재. 패치+재부팅+MachineKey rotation 3종 세트로 대응해야.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">중소 금융 47건 해킹·60억 원 탈취<br>금융위 '선 계좌동결·망분리 상시 완화'</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">석 달 새 40개사 — 전금업 35·온투업 5</div>
+  <div class="blk">
+    <ul>
+      <li><strong>금융위원회 10일 간담회</strong> — 9월 말 이후 전자금융업자 35곳(42건)·온투업자 5곳(5건) 등 40개 업체에서 47건 침해사고, 이 중 8건에서 관리자 계정 탈취 등으로 회사 보유 자금 60억 원 무단 이체</li>
+      <li><strong>대응책 3종</strong> — ① 관리자 계정 이중인증(MFA)·사전 등록 IP(화이트리스트) 접속 의무화 ② 경찰 신고 전이라도 은행이 즉시 계좌 동결(선 계좌동결) ③ 비금융 제3자 유출 시 즉시 통지 및 FDS 반영 체계</li>
+      <li><strong>AI 보안테스트 결과</strong> — 10개 금융사에서 901건 취약점 후보 중 458건(50.8%)이 유효 취약점으로 확인</li>
+      <li><strong>망분리 상시 완화</strong> — 소스코드 점검·취약점 탐지·침해위협 분석 등 보안 목적의 외부 AI·SaaS 활용에 별도 비조치의견서 없이 2027년 1분기까지 망분리 규제 상시 완화</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스·조선일보 (2026.12.10)</div>
+  <div class="notes"><p>'선 계좌동결'과 '제3자 IT 리스크 법제화'로 사후 피해 차단과 공급망 책임을 강화 — 경직된 망분리 규제가 AI 보안 도구 도입을 가로막던 역설 해소.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">텔레그램 음성 메시지 한 번 재생으로<br>스마트폰·PC 원격 장악 결함</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">원클릭 RCE — 전 플랫폼, 수정판 배포</div>
+  <div class="blk">
+    <ul>
+      <li><strong>보안 기업 피어스오프(FearsOff) CTO 키릴 피르소프와 연구자 H4x0r.DZ가 공개</strong> — 공격자가 조작한 음성 메시지를 수신자가 재생(Play)하기만 해도 iOS·안드로이드·데스크톱에서 공격자 코드가 실행되는 치명적 결함</li>
+      <li><strong>별도의 실행 파일 다운로드나 피싱 링크 클릭 없이</strong> 메신저 내 기본 기능인 '음성 메시지 재생 버튼 클릭'만으로 전 플랫폼에서 임의 코드 실행 — 텔레그램 보안팀 제보를 거쳐 수정판 배포 완료</li>
+      <li><strong>파급 요인</strong> — 메신저가 기업 내 업무 소통·인증 수단으로 광범위하게 쓰이는 현실에서 미디어 파서 취약점은 단말·사내망 침투 경로로 즉시 직결</li>
+      <li><strong>권고</strong> — 전사 단말(BYOD 포함) 메신저 앱 자동 업데이트 + 미디어 자동 다운로드 해제 + 낯선 음성 메시지 재생 자제</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (2026.12.10)</div>
+  <div class="notes"><p>미디어 파서 취약점은 사용자 개입이 '버튼 클릭 하나'로 수렴 — 엔드포인트 방어의 가장 약한 고리.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">영국 '국가 사이버 행동계획' 공개<br>한국 '국가 AI 보안 모델' 개발 착수</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">한·영 각각의 AI 시대 프레임 전환</div>
+  <div class="blk">
+    <ul>
+      <li><strong>영국 정부 9일(현지시간) '국가 사이버 행동계획' 발표</strong> — 공공 부문과 일부 핵심 기반시설 운영 기관의 랜섬웨어 몸값 지급 금지(초기 전 기반시설 대상에서 범위 축소), 취약점 점검 수행 보안 기업·레드팀에 대한 법적 면책 조항 도입</li>
+      <li><strong>한국 정부 10일 공식화</strong> — 국가 차원의 사이버보안 AI 모델 개발을 포함한 국가 사이버안보 전략 수립과 AI 보안 예산 확대</li>
+      <li><strong>영국</strong>은 '몸값 차단'과 '공격적 방어(레드팀)의 법적 장벽 제거'로 민관 협력 생태계를 넓히는 접근, <strong>한국</strong>은 국가 주도 AI 보안 모델 개발·공공 지원 확대로 대응 속도를 끌어올리는 방향</li>
+      <li><strong>공통적 배경</strong> — AI가 공격의 진입 장벽과 소요 시간을 무너뜨린 환경에서 기존의 사후적·수동적 보안 규범이 한계에 도달했음을 시사</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 영국·한국 (2026.12.09~10)</div>
+  <div class="notes"><p>영국은 규제 완화(면책)로, 한국은 국가 주도 투자로 — AI 시대 사이버안보의 양대 노선.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">IIS 3일 2연속 제로데이 공세<br>— 경로 동등성 해석의 반복 실패</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">공격 표면 해부 — ASP.NET 인증 우회 체인</div>
+  <div class="blk">
+    <ul>
+      <li><strong>CVE-2026-105519의 본질</strong> — IIS가 경로를 해석할 때 동등하게 취급해야 할 요청을 다르게 처리(부적절한 경로 동등성 해석). 공격자는 특수 요청으로 접근 제한 규칙이 적용되지 않는 경로를 만들어 Forms 인증·구성 기반 접근 제한을 우회</li>
+      <li><strong>공격 체인</strong> — 비인증 특수 요청 → 접근 제한 우회 → 민감 정보 열람 또는 DoS → 조건 충족 시 RCE. NemesIIS(코드 인젝션)와 달리 '무엇을 실행하느냐'가 아니라 '어디까지 닿느냐'의 경계 결함</li>
+      <li><strong>중복 교훈</strong> — 8일 정기 패치 → 9일 NemesIIS 대량 악용(532대) → 10일 새 제로데이 긴급 패치. IIS/레거시 .NET은 '패치 후 안전'이 아니라 '패치+재부팅+키 회전'이 기본기</li>
+      <li><strong>전환 논점</strong> — MachineKey 탈취가 지속되는 한 재부팅만으로는 재침투 차단 불가. ASP.NET Core 현대화 전환이 보안 부채 해소의 근본 해법으로 부상</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Microsoft MSRC·BleepingComputer·Help Net Security 종합</div>
+  <div class="notes"><p>3일 사이 제로데이 2건 + KEV 등재 1건 — IIS 운영 조직에는 '긴급 패치 사이클'이 상시화됐다고보다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">금융 망분리 완화의 역설 해소<br>— AI 보안 도구 도입의 규제 길오픈</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">유효 취약점 50.8% — AI 보안테스트 실측</div>
+  <div class="blk">
+    <ul>
+      <li><strong>AI 보안테스트 실측</strong> — 10개 금융사에서 901건 취약점 후보 중 458건(50.8%)이 유효 취약점으로 확인. AI 기반 보안 테스트의 탐지 정밀도가 기존 도구를 압도하는 수준</li>
+      <li><strong>역설의 구조</strong> — 그동안 망분리 규제는 보안 목적의 외부 AI·SaaS 활용을 가로막는 장치였으나, 47건 해킹·60억 원 탈취라는 피해 규모 앞에서 규제가 리스크 자체를 키운다는 인정</li>
+      <li><strong>완화 설계</strong> — 소스코드 점검·취약점 탐지·침해위협 분석 등 '보안 강화 목적'으로 한정, 별도 비조치의견서 없이 2027년 1분기까지 상시 완화 — 범위와 기간을 명시한 한시+상시 혼합형</li>
+      <li><strong>패키지 정책</strong> — 선 계좌동결(사후 차단)+제3자 통지 FDS(공급망 책임)+MFA·IP 화이트리스트(정면 방어)와 함께 묶이며, AI 도입 확대의 명분과 통제를 동시에 설계</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스·조선일보 정책 분석</div>
+  <div class="notes"><p>국내 금융 보안 정책의 분수령 — '망분리 신화'의 종지와 AI 보안 도구 상용화의 출발점이 될 수 있는 결정.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>IIS 재부팅+키 회전, 텔레그램 업데이트, 망분리 완화 수혜 점검</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · IIS 운영 조직</strong> — CVE-2026-105519 긴급 대역 외 패치 적용 후 서버 재부팅 완료 확인(재부팅 전 무방비), NemesIIS 대응 미완 조직은 MachineKey 회전 병행. ASP.NET Forms 인증 사용 서버 우선</li>
+      <li><strong>지금(NOW) · 전체 직원</strong> — 텔레그램 최신 버전 업데이트, 미디어 자동 다운로드 해제, 낯선 발신자의 음성 메시지 재생 자제. 메신저를 업무·인증 수단 쓰는 조직은 BYOD 포함 단말 점검</li>
+      <li><strong>오늘(TODAY) · 금융보안 담당자</strong> — 금융위 대책 수혜 항목 확인: 관리자 계정 MFA·IP 화이트리스트 의무화 일정, 선 계좌동결 제도 정비, 보안 목적 AI 활용 망분리 완화(2027년 1분기까지) 신청 절차</li>
+      <li><strong>지속 감시(MON)</strong> — IIS 추가 제로데이 공시, MachineKey 탈취 공격 동향, 영국 행동계획 후속(몸값 금지 범위 확정), 한국 국가 AI 보안 모델 개발 착수 결과</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>IIS는 '패치=완료'가 아닌 '패치+재부팅+키 회전' 3종 세트로 — 재부팅 전까지는 보호되지 한다는 MS 공식 고지 명심.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
