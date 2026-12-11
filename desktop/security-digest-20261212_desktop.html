@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.12 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 12 (SAT)</div>
+  <div class="title-meta">
+    <div><div class="n">Cisco SEG 제로데이 실제 악용</div><div class="l">CVE-2026-131530 — SMTP 헤더로 루트 권한 탈취</div></div>
+    <div><div class="n">IIS 3중 위협 확대</div><div class="l">NemesIIS 3,200대 돌파 · CISA 시한 12/13</div></div>
+    <div><div class="n">GitHub 4,300개 리포지토리 유출 확정</div><div class="l">5월 사고 최종 조사 완료 — 고객 통지 발송</div></div>
+  </div>
+  <div class="title-foot">BleepingComputer·The Hacker News·SecurityWeek·연합뉴스·Unit 42 종합</div>
+  <div class="notes"><p>2026년 12월 12일 토요일 일일 정보보안 뉴스 다이제스트. Cisco SEG 제로데이, IIS 3중 위협, GitHub 유출 확정, 알뜰폰 점검, Vite 스테가노그래피 공격을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Cisco SEG 제로데이(CVE-2026-131530)<br>SMTP 헤더 조작으로 루트 권한 탈취</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">비인증 RCE — 방화벽·네트워크 로그 교차 점검 권고</div>
+  <div class="blk">
+    <ul>
+      <li><strong>시스코 PSIRT가 AsyncOS 기반 보안 이메일 게이트웨이(SEG)의 제로데이 CVE-2026-131530 실제 악용 확인</strong> — Anti-Spam 엔진 3.13.3-118 미만 버전에서 비인증 공격자가 SMTP 헤더에 코드를 숨겨 OS 루트 권한 명령 실행 가능</li>
+      <li><strong>개별적으로는 중간(Medium) 수준인 복수의 결함이 연쇄 작용</strong>해 이메일 헤더 파싱 로직의 허점을 뚫는 체인 — 저난이도 공격만으로 장비 기반 OS root 권한 장악</li>
+      <li><strong>시스코 경고</strong> — 공격자가 루트 권한 확보 후 장비 내 침해 흔적을 삭제할 수 있어, 단순 장비 내 로그 확인을 넘어 방화벽 및 외부 네트워크 로그를 교차 검증하라고 지시</li>
+      <li><strong>파급</strong> — 이메일 보안 관문(SEG) 자체가 표적이 되면 조직의 모든 인·아웃바운드 메일 감청과 2차 피싱·내부망 확산의 거점으로 악용 — 경계 보안 어플라이언스의 격리 및 무결성 모니터링 체계 필수</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·시스코 PSIRT (2026.12)</div>
+  <div class="notes"><p>이메일 게이트웨이 제로데이는 '관문 뚫림' — 엣지 장비 전체(방화벽·게이트웨이)의 무결성 검증 체계 재점검 계기.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">MS IIS 3중 위협 확대<br>NemesIIS 3,200대 — CISA 시한 12월 13일</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">3대 취약점 동시 실전화 — KEV 등재</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NemesIIS(CVE-2026-142748) 공격 표적이 3,200대 이상 서버로 확대</strong> — 12월 8~10일 사이 3대 IIS/HTTP.sys 취약점이 동시다발적으로 실전 위협으로 비화</li>
+      <li><strong>IIS2Bleed(CVE-2026-145705, CVSS 7.5) 탐침 개시</strong> — Previdian 허니팟에서 한국·미국·중국·독일 등 7개국 IP에서 61건의 탐침 시도 포착. HTTP/2·HTTP/3 환경에서 web.config가 8.3 단축 이름을 갖고 명시적 machineKey를 포함할 때 메모리 유출→키 탈취→RCE로 이어질 수 있는 구조</li>
+      <li><strong>CVE-2026-105519(CVSS 8.1)</strong> — MS가 NemesIIS 조사 중 별도로 발견해 패치를 앞당겼다고 확인. CISA는 KEV 등재와 함께 연방 기관 패치 시한을 12월 13일로 지정</li>
+      <li><strong>대응</strong> — 인터넷 노출 IIS 서버 200만 대 이상 추산. 패치+재부팅+MachineKey 전면 교체·자동 생성 키 전환, 장기적으로는 레거시 스택의 클라우드 네이티브 전환 시급</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·BleepingComputer·CEO Economy (2026.12.11)</div>
+  <div class="notes"><p>IIS 3연패 — '패치 후 안전'이 아니라 '패치+재부팅+키 회전'이 기본기. 레거시 .NET Framework 기술 부채 해소 압력 확대.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">GitHub 5월 공급망 침해 최종 조사<br>내부 리포지토리 4,300개 복제 확정</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">초기 추정 3,800개 → 4,300개 — 고객 통지 완료</div>
+  <div class="blk">
+    <ul>
+      <li><strong>GitHub가 지난 5월 해킹(TeamPCP 조직이 최소 5만 달러에 데이터 판매 시도)에 대한 외부 전문기관 조사를 12월 10일 완료</strong>, 피해 기업 고객에게 공식 통지 발송</li>
+      <li><strong>유출된 내부 리포지토리는 초기 추정(3,800개)보다 약 500개 많은 약 4,300개로 확정</strong> — 고객 계정·조직에 호스팅된 코드·데이터는 침해되지 않았으나, GitHub 내부 운영·지원 리포지토리에 저장된 기업 고객의 계정 설정·지원 이력·관리 데이터(일부 이름·업무 연락처 포함)가 노출</li>
+      <li><strong>사고 당시 GitHub는 약 8시간 동안 프로덕션 배포를 중단</strong>하고 민감 자격증명을 전면 교체 — SaaS 플랫폼 자체의 고객 테넌트 격리가 유지되더라도, 벤더 내부 지원·운영 리포지토리에 축적되는 고객 메타데이터가 공급망 공격의 새 유출 경로가 될 수 있음을 입증</li>
+      <li><strong>대응</strong> — 기업 고객은 공급업체의 내부 지원 데이터 보관·암호화 정책과 2차 표적 피싱 대비책을 점검해야</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·SecurityWeek (2026.12.10)</div>
+  <div class="notes"><p>'코드safe' ≠ '안전' — 고객 코드가 아닌 벤더 내부의 고객 메타데이터가 유출되는새 모델 확인.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">알뜰폰 연쇄 침해에 과기정통부 긴급 점검<br>Vite 스테가노그래피 C2도 포착</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">21개사 회의 — 연내 KISA 모의해킹</div>
+  <div class="blk">
+    <ul>
+      <li><strong>과기정통부가 11일 KISA·한국알뜰통신사업자협회·주요 알뜰폰 21개사와 민관 합동 긴급 점검회의</strong> — 정보보호 강화 체크리스트 배포 및 연내 KISA 모의해킹 포함 합동점검 착수 결정. 1,000만 명 이상 이용하지만 보안 투자 여력이 상대적 부족한 업계</li>
+      <li><strong>2차 피해 경고</strong> — 통신 서비스 본인확인·인증의 관문 역할을 하는 알뜰폰 사업자가 뚫릴 경우 금융·플랫폼 2차 피해(심스와핑·대포폰 개통·인증 우회)로 직결 — 전일 금융위 중소 전금·온투업 대책에 이은 두 번째 정부 직접 점검</li>
+      <li><strong>Vite 개발 서버 취약점(CVE-2026-140097, CVSS 9.1) 악용</strong> — Unit 42, 부적절한 이스케이프 취약점(11월 패치됨)으로 노출된 Vite dev 서버 침투 → 가상 모듈 인젝션 → 배터리 화학 데이터 표에 셸코드를 스테가노그래피로 숨긴 Rust 로더 실행 → Havoc C2 프레임워크 배포 포착</li>
+      <li><strong>교훈</strong> — 개발자 로컬·스테이징 환경의 Vite dev 서버 방화벽 밖 오노출이 고도화된 메모리 상주 악성코드 감염으로 직결 — 개발 인프라 외부 노출 차단과 오픈소스 빌드 도구 신속 패치 관리 필수</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스·The Hacker News·Unit 42 (2026.12.11)</div>
+  <div class="notes"><p>영세·중소 통신사업자에 대한 상시 취약점 점검과 공공 보안 지원 제도화 필요성 대두.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">Cisco SEG 체인 취약점 해부<br>— Medium 3종이 만나면 Root</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">공격 체인 — SMTP 헤더 → Root</div>
+  <div class="blk">
+    <ul>
+      <li><strong>체인 구조</strong> — 개별적으로 중간(Medium) 수준인 복수의 결함이 연쇄 작용해 이메일 헤더 파싱 로직의 허점을 뚫음. 단일 CVE가 아니라 '조합 취약점' — 패치 없이 부분만 막아서는 방어 불가</li>
+      <li><strong>공격 경로</strong> — 악성 코드를 SMTP 헤더에 숨긴 이메일 발송(비인증·저난이도) → 헤더 파싱 결함 연쇄 → OS 루트 권한 명령 실행 → 장비 장악. 별도 실행 파일·사용자 개입 불필요</li>
+      <li><strong>포렌식 난점</strong> — 공격자가 루트 권한으로 장비 내 흔적 삭제 가능 — SEG 로그만으로는 침입 사실 자체를 확인 불가, 방화벽·외부 네트워크 로그 교차 검증이 유일한 탐지 경로</li>
+      <li><strong>조직 영향</strong> — SEG는 모든 인·아웃바운드 메일의 관문. 장악 시 메일 감청·2차 피싱 유포·내부망 확산 거점 — 경계 어플라이언스의 격리·무결성 모니터링이 '선택'이 아닌 '필수' 통제로</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>시스코 PSIRT·BleepingComputer 종합 분석</div>
+  <div class="notes"><p>체인 취약점의 본질 — '각각은 안전하지만 합쳐지면 위험'한 설계 가정의 붕괴. 조합 분석이 보안 검증의 새 표준.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">GitHub 유출이 밝힌 것<br>— 벤더 내부 메타데이터가 새 공급망 경로</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">4,300개 — 고객 코드가 아닌 '고객에 대한 정보'</div>
+  <div class="blk">
+    <ul>
+      <li><strong>유출물의 정체</strong> — 고객 리포지토리의 코드가 아니라 GitHub 내부 운영·지원 리포지토리에 축적된 고객 계정 설정·지원 이력·관리 데이터(이름·업무 연락처). 즉 '고객 코드'가 아닌 '고객에 대한 정보'가 표적</li>
+      <li><strong>공격자 동기</strong> — TeamPCP는 최소 5만 달러에 데이터 판매 시도. 계정 설정·지원 이력은 표적 피싱(2차 공격)의 정밀 표적화 자료로 가치 —기업명·의사결정자·기술 스택 파악에 직결</li>
+      <li><strong>구조적 교훈</strong> — SaaS 테넌트 격리가 유지되어도 벤더 내부의 지원·운영 데이터는 별개의 공격면. 고객은 자사 정보를 벤더가 어떻게 보관·암호화하는지 실사해야 할 대상</li>
+      <li><strong>대응 원칙</strong> — ① 공급업체 계약 시 내부 데이터 보관·암호화 조항 확인 ② 지원 이력 노출에 기인한 2차 표적 피싱 대비 ③ 벤더 사고 통지 시 즉각 자격증명·인증 정보 회전</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·SecurityWeek + 자사 공급망 보안 분석</div>
+  <div class="notes"><p>'SaaS를 쓴다=안전'이 아니라 'SaaS 벤더의 내부 운영 데이터까지 포함해 평가'해야 하는 시점.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>SEG·IIS 패치 확인, Vite 노출 점검, 공급업체 실사</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · Cisco SEG 운영 조직</strong> — Anti-Spam 엔진 3.13.3-118 이상으로 즉시 업데이트, 루트 권한 확보 정황(예: 예기치 않은 관리 계정·변경된 설정) 점검, 방화벽·외부 네트워크 로그 교차 검증 수행</li>
+      <li><strong>지금(NOW) · IIS 운영 조직</strong> — CVE-2026-105519 KEV 시한(12/13) 내 패치+재부팅 완료, NemesIIS·IIS2Bleed 대응 미완 조직은 MachineKey 전면 교체·자동 생성 키 전환. web.config 8.3 단축 이름 사용 여부 확인</li>
+      <li><strong>오늘(TODAY) · 개발팀</strong> — Vite 버전 확인(11월 패치 CVE-2026-140097), dev 서버의 외부 노출 여부 점검(방화벽·터널링 도구), 개발 인프라 전체 포트 노출 감사</li>
+      <li><strong>지속 감시(MON)</strong> — GitHub 사고 후속(공급업체 통지 기반 2차 피싱 경보), 알뜰폰 민관 합동점검 결과, IIS 추가 취약점 공시, Havoc C2 변형 동향</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>CISA KEV 시한 12/13 달 — 연방 기관이 아닌 민간 조직에도 '즉시' 권고 수준. 주중 패치 완료 권장.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
