@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.13 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 13 (SUN)</div>
+  <div class="title-meta">
+    <div><div class="n">기아샵 90만 명 유출 — NHN 연쇄 확산</div><div class="l">차대번호·차량번호 등 차량 식별정보 포함, 통지 일주일 지연</div></div>
+    <div><div class="n">Fortinet 제로데이 실전 악용</div><div class="l">CVE-2026-147577 (9.8) — KEV 시한 12/13 도래</div></div>
+    <div><div class="n">MS IIS 패치 혼선 정정</div><div class="l">OOB 패치에 NemesIIS 미포함 — 두 업데이트 별도 설치 필수</div></div>
+  </div>
+  <div class="title-foot">보안뉴스·IT조선·머니투데이·BleepingComputer·The Hacker News·연합뉴스 종합</div>
+  <div class="notes"><p>2026년 12월 13일 일요일 일일 정보보안 뉴스 다이제스트. 기아샵 유출, Fortinet 제로데이, IIS 패치 정정, 금융당국 현장점검을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">기아샵 90만 명 유출<br>NHN클라우드 연쇄 확산의 새 고리</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">차대번호·차량번호 — 정교한 피싱 악용 위험</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NHN클라우드 광주 데이터센터 침해 여파가 NHN커머스('샵바이 프리미엄')를 쓰던 기아 공식 온라인몰 '기아샵'으로 확산</strong> — 약 90만 명의 이름·아이디·CI와 함께 차대번호·차량번호·차량명·차종 모델코드·계약번호·출고일시 등 차량 식별·구매 정보 유출 (비밀번호·결제정보 제외)</li>
+      <li><strong>유출 시각</strong> — 4일 18시 54분부터 5일 19시 36분까지 약 24시간 42분간 외부 침해. 기아 본사 전산망은 무사하나 외주 커머스 솔루션이 얹힌 클라우드 기반 인프라가 뚫림</li>
+      <li><strong>통지 지연</strong> — 대량 반출 동안 실시간 차단 미작동, NHN커머스는 6일 밤 클라우드 측 통보 수취 → 9일 유출 확인·신고 → 유출 시작 일주일 만인 11일 고객 통지. 다단계 클라우드 공급망의 사고 전파·통지 지연 문제가 도마에</li>
+      <li><strong>연쇄 계보</strong> — 페이코(606만 명) → SK텔레콤 '티딜'(인크로스)에 이어 기아샵까지. IaaS-SaaS-고객사 3자 구조에서 책임 경계와 이상 트래픽 공동 경보 SLA의 계약·제도화 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·IT조선·머니투데이 (2026.12.11~12)</div>
+  <div class="notes"><p>차대번호·차량번호 유출은 차량 소유주를 겨냥한 리콜·보험·정비 사칭 피싱으로 직결 — 2차 피해 방어 안내 필수.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Fortinet 제로데이(CVE-2026-147577) 실전 악용<br>KEV 시한 12월 13일 도래</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVSS 9.8 — 인증 우회 RCE, /tmp/a_auth_keys.bak 흔적</div>
+  <div class="blk">
+    <ul>
+      <li><strong>포티넷 중앙 관리 장비(FortiManager 8.0.1~8.0.2·7.6.8, FortiAnalyzer 및 Cloud 버전)의 부적절한 인증(CWE-287) 제로데이</strong>가 실제 공격에 악용 — 조작된 HTTP/HTTPS 요청만으로 임의 코드·명령 실행, 침해 장비에서 /tmp/a_auth_keys.bak 파일 드롭 흔적 포착</li>
+      <li><strong>CISA가 KEV 등재와 함께 연방 기관 패치 시한을 12월 13일로 지정</strong> — 포티넷은 8.0.3·7.6.9 이상 업그레이드 권고, 또 다른 CVSS 9.8 RCE(CVE-2026-149137) 수정판도 동시 배포</li>
+      <li><strong>파급</strong> — FortiManager는 수많은 방화벽(FortiGate) 정책과 인증서를 중앙 제어하는 핵심 자산. 관리 인터페이스 장악 시 전체 네트워크 정책 변조·인증서 탈취로 이어질 수 있음</li>
+      <li><strong>대응</strong> — 관리 인터페이스의 인터넷 직접 노출 즉시 차단, 관리망(OOB) 격리, 침해 지표(/tmp/a_auth_keys.bak) 전수 점검</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>FortiGuard Labs·BleepingComputer·The Hacker News (2026.12.12)</div>
+  <div class="notes"><p>제로데이 2건 동시 패치(147577+149137) — 포티넷 관리 플레인 전체가 표적. 관리망 격리가 최우선 통제.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">MS IIS 패치 혼선 정정<br>OOB 패치에 NemesIIS 미포함 확인</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">두 업데이트 별도 설치 — 2,945개 조직 3,247대 영향</div>
+  <div class="blk">
+    <ul>
+      <li><strong>마이크로소프트가 12월 12일 긴급 가이드를 수정</strong> — 지난 10일 배포한 IIS 대역 외(OOB) 업데이트(CVE-2026-105519, CVSS 8.1)에 8일 공개된 NemesIIS(CVE-2026-142748, CVSS 9.8) 수정 사항이 포함돼 있지 않다고 정정. 두 패치를 모두 설치·재부팅해야 함</li>
+      <li><strong>초기 안내만 믿고 OOB 패치만 적용한 관리자는 여전히 NemesIIS에 노출</strong> — 패치 적용 여부 재확인과 함께 MachineKey 전면 교체 요구</li>
+      <li><strong>NemesIIS 공격 영향 범위 Huntress 기준 2,945개 조직 3,247대 서버로 확산</strong>, CVE-2026-105519의 CISA KEV 시한(12월 13일)과 동시 도래</li>
+      <li><strong>IIS 3일 연작의 결론</strong> — '어느패치를 썼느냐'가 아니라 '두 개 다 썼냐+재부팅했냐+키를 rotation했냐'가 실제 보호 여부 기준</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·The Hacker News (2026.12.12)</div>
+  <div class="notes"><p>패치 가이드 정정 자체사용자 혼선을 야기 — '패치 완료'의 정의를 벤더 공식 문서로 재확인하는 습관 필요.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">금융당국 현장점검 착수<br>현대카드 80만 건·예탁결제원 63명</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">비로그인 페이지 해킹 — 전 업권 보안 공백</div>
+  <div class="blk">
+    <ul>
+      <li><strong>금융감독원이 현대카드 현장점검(10~16일) 진행</strong> — 지난 6일 비로그인 '가맹점별 적립률 조회' 페이지 해킹으로 가맹점주 정보 약 80만 건(가맹점명·주소·전화·성명·이메일·암호화 계좌번호 등) 유출</li>
+      <li><strong>금융위·금감원은 한국예탁결제원에도 현장점검 개시(8일)</strong> — 증권대행 홈페이지 해킹으로 주주 63명 개인정보 유출. 은행·증권·보험에 이어 카드사와 자본시장 핵심 유관기관까지 침해 확산</li>
+      <li><strong>공통 구조</strong> — 두 사고 모두 '비로그인 공개 웹페이지'를 통한 대량 조회. 인증 없는 공개 API가 새로운 공격면으로 부상</li>
+      <li><strong>과제</strong> — 비로그인 공개 웹페이지의 대량 조회 API 제한(Rate Limiting), 파라미터 변조 방어, 금융당국의 상시·자동화된 점검 역량 확충 시급</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스 (2026.12.06~12)</div>
+  <div class="notes"><p>알뜰폰(과기정통부)→전금·온투(금융위)→카드·자본시장(금감원) — 업권을 가리지 않은 정부 점검 라인이 형성되는 중.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">기아샵 사례가 밝힌 것<br>3자 공급망의 탐지·통지 공백</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">공급망 해부 — IaaS → SaaS → 고객사</div>
+  <div class="blk">
+    <ul>
+      <li><strong>전파 경로</strong> — NHN클라우드(광주 DC, 엔비디아 GPU 드라이버 취약점 악용) → NHN페이코 → SK텔레콤 '티딜' → NHN커머스 '샵바이 프리미엄' → 기아샵. 하나의 인프라 침해가 고객사 브랜드까지 연쇄 타격</li>
+      <li><strong>시간축 공백</strong> — 침입(4일 18:54)~반출 완료(5일 19:36) 24시간 42분 동안 실시간 차단 미작동. 클라우드 통보(6일 밤) → 유출 확인·신고(9일) → 고객 통지(11일)로 통지까지 7일 — '탐지-확인-통지' 3단계 모두 지연</li>
+      <li><strong>본사 무손실 역설</strong> — 기아 본사 전산망은 침해되지 않았으나, 외주 커머스 솔루션이 얹힌 클라우드 인프라가 뚫려 고객 90만 명이 피해 — '내 자산만 지키면 안전'이라는 자산 경계 보안 개념의 한계</li>
+      <li><strong>구조적 대응</strong> — IaaS-SaaS-고객사 3자 간 책임 경계 명시, 이상 트래픽 공동 경보 SLA 계약·제도화, 고객 통지 기한의 사전 합의가 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·IT조선·머니투데이 종합 분석</div>
+  <div class="notes"><p>외주 솔루션 의존 구조에서는 '공급망 실사'가 보안 부서의 업무가 아니라 조달·법무와 공동의 책임이 됨.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">Fortinet 관리 플레인 표적화<br>제로데이 2건의 공통 교훈</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CWE-287 — 인증 우회의 관리망 파급</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공통 구조</strong> — CVE-2026-147577(인증 우회)과 CVE-2026-149137(RCE) 모두 '중앙 관리 플레인'을 겨냥. 보안 장비를 관리하는 장비가 뚫리면 각 장비의 정책·인증서·로그 전체가 노출 — 장악 1대분, 영향 전체망</li>
+      <li><strong>악용 지표</strong> — /tmp/a_auth_keys.bak 드롭은 사후 포렌식의 핵심 IOCs. 침해 여부 확인 시 이 파일 존재 여부부터 점검</li>
+      <li><strong>패치 시한의 의미</strong> — CISA KEV 12/13 시한은 연방 기관 의무일 뿐이나, 관리 플레인 취약점은 민간 조직에도 '당일 대응' 수준으로 권고되는 유형. 인터넷 노출 FortiManager/FortiAnalyzer는 즉각 8.0.3·7.6.9 이상으로</li>
+      <li><strong>설계 원칙</strong> — 관리 인터페이스는 어떤 경우에도 인터넷에 직접 노출 금지. VPN/전용망 경유 + OOB 관리망 격리 + 인증 다중화가 기본</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>FortiGuard Labs·NVD·BleepingComputer 종합</div>
+  <div class="notes"><p>관리 플레인 제로데이는 '장비 하나'가 아니라 '정책 전체'의 문제 — 관리망 아키텍처 재점검 시점.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>Fortinet 즉시 패치, IIS 이중 설치 확인, 기아샵 2차 피싱 대비</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · Fortinet 운영 조직</strong> — FortiManager·FortiAnalyzer 8.0.3·7.6.9 이상 즉시 업그레이드(KEV 시한 12/13), 관리 인터페이스 인터넷 노출 즉시 차단, /tmp/a_auth_keys.bak 전수 점검</li>
+      <li><strong>지금(NOW) · IIS 운영 조직</strong> — OOB 패치(CVE-2026-105519)만 적용했다면 NemesIIS(CVE-2026-142748) 별도 설치+재부팅+MachineKey 교체 필수. 패치 적용 이력 재확인</li>
+      <li><strong>오늘(TODAY) · 기아샵 이용 조직</strong> — 직원·거래처의 기아샵 이용 여부 확인, 차대번호·차량번호 유출 관련 리콜·보험·정비 사칭 피싱 주의 안내. NHN페이코 피해 확인과 병행</li>
+      <li><strong>지속 감시(MON)</strong> — 금감원 현대카드·예탁결제원현장점검 결과, Fortinet 추가 취약점 공시, NemesIIS 피해 규모 추이, 비로그인 공개 API 보호 체계 가이드라인</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>'패치는 했지만 다른 하나를 놓쳤다'는 시나리오가 이번 주 반복 — 패치 완료 판정은 벤더 공식 가이드 정정본 기준으로.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
