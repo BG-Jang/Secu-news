@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.14 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 14 (MON)</div>
+  <div class="title-meta">
+    <div><div class="n">LG CNS 유클라우드(VDI) 침해 정황</div><div class="l">이름·사번·VM 정보 유출 의심 — 전사 비밀번호 변경 지시</div></div>
+    <div><div class="n">Ledger 지갑 8개 앱 서명 결함</div><div class="l">SDK 난수 API — 수백 개 Taproot 주소 탈취 정황</div></div>
+    <div><div class="n">StormBamboo, 인도 공공 인프라 악용</div><div class="l">네팔·티베트 홍수 미끼 — Sliver 임플란트 유포</div></div>
+  </div>
+  <div class="title-foot">동아일보·The Hacker News·BleepingComputer·Volexity 종합</div>
+  <div class="notes"><p>2026년 12월 14일 월요일 일일 정보보안 뉴스 다이제스트. 12월 2주차 문서에 누적 기록. LG CNS VDI 침해, Ledger 서명 결함, StormBamboo 캠페인, Cloudflare 벨기에 철수, EVE Online 유출을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">LG CNS '유클라우드' 침해 정황<br>전사 비밀번호 즉시 변경 지시</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">이름·사번·VM 접속 IP — 내부망 측면 이동 위험</div>
+  <div class="blk">
+    <ul>
+      <li><strong>LG CNS가 LG 계열사에 제공하는 클라우드 PC(VDI) 서비스 '유클라우드' 침해사고 조사 중 외부 비인가 접근 정황 확인</strong> — 12일 임직원들에게 문자·이메일로 모든 시스템·계정의 패스워드 및 주요 인증 정보 즉시 변경 지시</li>
+      <li><strong>유출 가능성 거론 항목</strong> — 임직원 이름·사번과 함께 유클라우드 접속 IP 등 VM(가상머신) 관련 정보. 회사는 실제 유출 미확인으로 사전 예방 조치라고 설명</li>
+      <li><strong>위험 구조</strong> — VDI는 망분리·원격근무 환경에서 사내 핵심 시스템으로 진입하는 관문. VM 접속 정보+계정 자격증명 결합 시 내부망 측면 이동(Lateral Movement) 통로로 악용 위험</li>
+      <li><strong>연쇄 계보</strong> — NHN클라우드·NHN두레이에 이어 대기업 계열사 VDI 인프라까지 표적 — 클라우드 PC 접속 포털의 FIDO2 등 피싱 저항형 MFA 강제와 비정상 VM 접근 세션 실시간 격리 체계가 필수로 부각</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>동아일보 (2026.12.14)</div>
+  <div class="notes"><p>'사전 예방 조치'라도 VDI 자격증명은 즉시 회전 대상 — 계열사 간 단일 신원 체계 확산을 감안한 광범위 대응.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Ledger 하드웨어 지갑 서명 결함<br>SDK 난수 API — 개인키 역산 가능</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">Bitcoin 앱 2.6.0 미만 + 8개 앱 — 자산 이동 권고</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Ledger 기기 앱의 SDK 난수(randomness) API 결함</strong> — 특정 키로 충분한 수의 거래에 서명하면 공격자가 개인키를 수학적으로 역산(derive) 가능. 콜드월렛이라도 펌웨어·SDK의 암호학적 난수 생성 결함 앞에서는 개인키가 무력화</li>
+      <li><strong>영향 범위</strong> — 2.6.0 미만 Ledger Bitcoin 앱의 Taproot(bc1p) 주소로 송금한 계정 + Kaspa·Qtum·Acre·Babylon Vault·Core·Hashi·Solar 등 총 8개 앱 (니모닉 복구 구문 자체는 안전)</li>
+      <li><strong>피해 정황</strong> — Ledger는 잠재적 악용과 일치하는 약 1 BTC 규모의 거래 확인. 외부 보안 분석업체들은 연구자 경고 이후 수백 개의 Taproot 주소가 비워졌다고 보고 — 실제 피해는 더 클 가능성</li>
+      <li><strong>대응</strong> — 영향권 사용자는 앱을 최신 버전으로 업데이트 후 기존 주소 자산을 새 주소로 즉시 이체. 벤더는 서명 파이프라인 정형 검증 강화 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Ledger 경고 (2026.12.13)</div>
+  <div class="notes"><p>하드웨어 지갑의 '콜드' 안전성은 서명 파이프라인의 소프트웨어 신뢰에 의존 — 난수 하나가 뚫림이 개인키 전체를 잃는 사례.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">StormBamboo, 인도 공공 인프라를<br>신뢰 프록시로 악용한 스피어피싱</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">네팔·티베트 홍수 미끼 — Sliver C2 유포</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Volexity 추적 중국 연계 스파이 그룹 StormBamboo</strong>(Bronze Highland·Evasive Panda와 중첩)가 2026년 8월 네팔·티베트 홍수 구호 미끼로 티베트 조직 등 200여 개 표적에 Sliver C2 임플란트 유포 캠페인 공개</li>
+      <li><strong>발신 신뢰 이용</strong> — 사전에 탈취한 네팔 바그마티 주정부 이메일 계정에서 피싱 메일 발송. 악성 페이로드는 별도 C2 도메인 대신 해킹 장악한 인도 소비자부(doca.gov.in)·농촌개발원(nird.gov.in)·AIIMS 라이푸르·BSNL·비사카파트남 시 경찰 등 합법적 인도 공공기관 웹사이트에 호스팅 — 평판 기반 보안 탐지 우회</li>
+      <li><strong>전술 고도화</strong> — 국가 배후 공격자가 우방국·인접국 정부 웹사이트와 메일 서버를 신뢰 프록시로 전락시키는 패턴. 인도 정부 부처·대학·경찰 사이트 변조도 동시 관측</li>
+      <li><strong>대응</strong> — 공공 웹사이트 관리자는 파일 변조 모니터링과 아웃바운드 메일 이상 발송 탐지 상시화</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Volexity (2026.12.13)</div>
+  <div class="notes"><p>'어디서 오든 안전하지 않다' — 도메인 평판·발신 기관 신뢰에 의존하는 탐지 체계의 한계 재확인.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Cloudflare, 벨기에 1.1.1.1 철수<br>EVE Online 신원 노출 사고</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">인프라 중립성 충돌 — 2027년 1월 2일 중단</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Cloudflare가 벨기에 법원의 저작권 침해 사이트 차단 명령에 반발</strong> — 공용 DNS 리졸버의 중립성과 기술적 원칙을 이유로 2027년 1월 2일부터 벨기에 내 1.1.1.1 서비스 전면 중단 결정. 각국 사법부의 DNS·인프라 레벨 차단 요구와 글로벌 인프라 사업자의 중립성 원칙 충돌이 서비스 철수라는 형태로 현실화</li>
+      <li><strong>EVE Online 신원 노출</strong> — 아이슬란드 게임 개발사 Fenris Creations(구 CCP Games), 12월 5일 웹사이트에서 유출된 내부 로그인 자격증명으로 9일까지 4일간 계정 정보가 수집됐다고 경고. 플레이어의 게임 캐릭터와 실제 신원(real-world identities)이 연결·노출될 위험</li>
+      <li><strong>게임 특유의 파급</strong> — 대규모 가상 경제와 파벌 간 첩보전이 벌어지는 게임 특성상 익명성 붕괴가 오프라인 협박·표적 피싱으로 직결</li>
+      <li><strong>교훈</strong> — 내부 자격증명 관리의 중요성 재확인. DNS 정책 리스크는 글로벌 서비스 이용 조직의 우회 경로(plan B) 준비 계기로</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer (2026.12.12~13)</div>
+  <div class="notes"><p>Cloudflare 철수는 '기술 중립성 vs 사법 주권' 논쟁의 첫 대형 선례 — 국내 서비스 영향은 미확정이나 모니터링 대상.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">VDI 인프라가 새 표적<br>클라우드 PC 관문의 보안 재설계</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">공격 표면 해부 — VDI = 관문</div>
+  <div class="blk">
+    <ul>
+      <li><strong>왜 VDI인가</strong> — 클라우드 PC는 '사내 시스템에 들어가는 문' 그 자체. 문지기에 접근하면 내부 리소스 전체가 보이는 구조 — 일반 SaaS 침해와 달리한 번 장악하면 곧 내부망 침투로 직결</li>
+      <li><strong>유출 정보의 조합 위험</strong> — 이름·사번(신원 확인)+VM 접속 IP(진입 지점)가 결합되면 피싱·credential stuffing 정확도가 급상승. '정보 하나하나'가 아니라 '결합'이 위협</li>
+      <li><strong>대응 원칙</strong> — ① FIDO2 등 피싱 저항형 MFA 강제(비밀번호만으로는 불충분) ② 비정상 VM 접근 세션 실시간 격리 ③ VDI 포털 로그인 이상 탐지(시간대·GeoVelocity) ④ 계열사 단일 신wide 체계의파급 반경 감안한 광역 자격증명 회전</li>
+      <li><strong>추세 확인</strong> — NHN클라우드(광주 DC)→페이코→기아샵→LG CNS VDI. 클라우드 인프라 연쇄 침해의 4번째 고리까지 '외주·계열사 인프라'가 반복 표적</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>동아일보 + 자사 VDI 보안 분석</div>
+  <div class="notes"><p>재난문자·계열사 공지를 '과민 반응'으로 넘기지 말 것 — 실제 유출 여부와 무관한 예방 조치가 취해진 것 자체가 신호.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">하드웨어 지갑의 소프트웨어 신뢰 사슬<br>Ledger 난수 결함이 남긴 교훈</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">개인키 역산 — 콜드월렛 신화의 붕괴</div>
+  <div class="blk">
+    <ul>
+      <li><strong>결함의 본질</strong> — 서명 시 호출되는 SDK의 난수 생성 API가 취약. 충분한 거래 서명 횟수가 쌓이면 공격자가 난수 패턴으로 개인키를 역산 — 하드웨어 격리(secure element)가 아니라 '숫자를 만드는 소프트웨어'가 뚫린 것</li>
+      <li><strong>Taproot 특유 위험</strong> — bc1p(Taproot) 주소는 공개키가 주소에 직접 노출되지 않는 구조지만, 서명 패턴 노출이 키 도출 경로가 될 수 있음. 수백 개 주소 공백(이체)은 실제 악용 정황</li>
+      <li><strong>신뢰 사슬 교훈</strong> — 콜드월렛 안전성=하드웨어+펌웨어+SDK+앱의 소프트웨어 신뢰 사슬 전체. 사슬 중 하나가 뚫림이 전체를 무력화 — 지갑 벤더는 서명 파이프라인 전 단계 정형 검증(formal verification) 필요</li>
+      <li><strong>이용자 대응</strong> — 앱 업데이트+자산 새 주소 이체가 유일한 안전 조치. 니모닉 구문은 안전하지만 '이미 공개된 주소의 자산'은 재배치 대상</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Ledger·외부 보안 업체 종합</div>
+  <div class="notes"><p>가상자산 보안의 새로운 원칙 — '콜드라도 업데이트는 핫하게'. 서명 관련 결함은 즉시 자산 이동이 정답.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>VDI MFA 점검, Ledger 업데이트, Taproot 자산 이동</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · 가상자산 보유자</strong> — Ledger 사용자(특히 Bitcoin Taproot bc1p+Kaspa·Qtum 등 8개 앱)는 앱 2.6.0 이상(또는 최신) 업데이트 후 기존 주소 자산을 새 주소로 즉시 이체. 니모닉 노출 여부 무관하게 진행</li>
+      <li><strong>지금(NOW) · VDI/원격근무 운영 조직</strong> — 유클라우드류 클라우드 PC 접속 포털의 MFA 종류 확인(비밀번호 기반이면 FIDO2 등 피싱 저항형으로 전환 계획), 비정상 VM 접근 세션 탐지·격리 체계 점검</li>
+      <li><strong>오늘(TODAY) · 공공·기관 웹 관리자</strong> — StormBamboo 표적 유형(홍수·재난 미끼) 감안한 파일 변조 모니터링, 아웃바운드 메일 이상 발송 탐지 상시화. 탈취 계정발신 경고 안내</li>
+      <li><strong>지속 감시(MON)</strong> — LG CNS 유출 확인 결과, Ledger 추가 앱·피해 규모, Cloudflare 벨기에 철수 후속(국내 DNS 영향), EVE Online 플레이어 대응, 인도 공공 사이트 변조 동향</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>Ledger 대응이 최우선 — 이미 수백 개 주소가 비워졌다는 보고. 지체 없는 업데이트+이체.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
