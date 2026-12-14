@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.15 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 15 (TUE)</div>
+  <div class="title-meta">
+    <div><div class="n">Akira 랜섬웨어 인프라 와해</div><div class="l">유로폴·12개국 합동 — 서버·도메인 300여 개 압수, 300만 유로 동결</div></div>
+    <div><div class="n">엠로클라우드 해킹 — 93시간 중단</div><div class="l">공급사 정보·SMS 내역 유출, 거래처 사칭 피싱 2차 피해 우려</div></div>
+    <div><div class="n">M365 'SoftSeal' — SPF 위조 서명</div><div class="l">101개 브랜드 사칭 가능, 12/6 대역 외 패치 완료</div></div>
+  </div>
+  <div class="title-foot">The Hacker News·보안뉴스·SecurityWeek·BleepingComputer 종합</div>
+  <div class="notes"><p>2026년 12월 15일 화요일 일일 정보보안 뉴스 다이제스트. 12월 2주차 문서에 누적 기록. Akira 와해, 엠로클라우드, SoftSeal, 숭실대 확산, 미 실업급여 AI 공격을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Akira 랜섬웨어 인프라 전격 와해<br>유로폴·12개국 합동 작전</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">서버·도메인 300여 개 압수 — 300만 유로 동결</div>
+  <div class="blk">
+    <ul>
+      <li><strong>유로폴(Europol)·유로저스트(Eurojust) 조율 아래 핀란드·프랑스·독일·이탈리아·일본 등 12개국 사법기관과 Bitdefender·Intel 471·Group-IB 등 민간 보안기업이 합동 작전</strong> — Akira 랜섬웨어 조직의 서버 및 도메인 300여 개 압수, 범죄 수익 300만 유로(€3M) 동결</li>
+      <li><strong>단순 서버 차단을 넘어 운영 로그·암호화폐 지갑 주소·내부 커뮤니케이션 기록까지 확보</strong> — 향후 제휴(Affiliate) 공격자 추적, 자금 세탁 경로 차단, 피해 기업 복호화 지원으로 이어질 결정적 단서</li>
+      <li><strong>생태계 영향</strong> — LockBit·BlackCat에 이어 Akira까지 다국적 공조로 핵심 인프라 타격. 서비스형 랜섬웨어(RaaS) 운영 안정성이 흔들리나, 분산형·소규모 갈취 조직으로의 파편화 가속 가능성 주시</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·유로폴 (2026.12.14)</div>
+  <div class="notes"><p>RaaS 조직에 대한 국제 공조의 표본 사례 — 인프라 압수+자금 동결+증거 확보 3박자가 성립해야 실효.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">엠로클라우드 해킹 — 구매 공급망 93시간 마비<br>거래처 사칭 피싱 2차 피해 우려</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">공급사 정보·SMS 내역 유출 — 권한 분리 설계 결함</div>
+  <div class="blk">
+    <ul>
+      <li><strong>구매 공급망 관리(SRM) 플랫폼 '엠로클라우드' 운영 포털에서 정상 회원가입 기능을 악용한 권한 우회 접근</strong> — 공급사 기본 정보(ID·공급사식별코드·업체명·법인·사업자등록번호·대표자명)와 SMS 발송·수신 내역(요청 ID·일시·본문·발신·수신번호) 유출 정황 확인</li>
+      <li><strong>12월 9일 밤 회원가입 기능 제한·KISA 신고, 약 93시간 전면 중단</strong> — 14일 오후까지 접속 불안정 이어져 고객사 구매·발주 업무 차질</li>
+      <li><strong>구조적 결함</strong> — 셀프 가입 계정과 관리자·운영 포털 권한이 엄격히 분리되지 않은 설계. 기업용 B2B SaaS에서 치명적인 접근 통제 실패 사례</li>
+      <li><strong>2차 피해 경로</strong> — 유출된 공급사 사업자 정보+실제 SMS 발송 본문·연락처 결합 시 기존 거래처를 정교하게 사칭해 계좌 변경·송금을 요구하는 BEC(비즈니스 이메일/문자 사기)로 직결 — 대금 지급 계좌 변경 시 기존 등록 연락처 교차 확인 필수</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·알류조 (2026.12.14)</div>
+  <div class="notes"><p>B2B SaaS의 '간편 가입' 편의성이 권한 분리 부재로 이어진전형적 사례 — 가입 경로별 권한 격리audit 필요.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">M365 'SoftSeal' 결함 공개<br>SPF 위조 서명으로 DMARC 우회</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">101개 이상 브랜드 사칭 — 12/6 대역 외 패치</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Microsoft Defender for Office 365의 'SoftSeal' 결함</strong> — 공격자가 조작된 SPF 검증 판정을 생성하면 MS가 이를 암호학적으로 서명해 공유 아웃바운드 서버로 전달. Gmail 등 수신측 메일 서버가 정상 DMARC 통과 메일로 신뢰해 받은편지함으로 전달하는 구조적 허점</li>
+      <li><strong>101개 이상의 글로벌 유명 브랜드를 완벽하게 사칭한 피싱 발송 가능</strong> — 클라우드 메일 릴레이의 암묵적 신뢰가 작동할 때 SPF·DKIM·DMARC 표준 검증마저 무력화될 수 있음을 입증</li>
+      <li><strong>대응 현황</strong> — MS는 11월 9일 제보를 접수해 12월 6일 대역 외(OOB) 패치 배포 완료</li>
+      <li><strong>교훈</strong> — 이메일 인증 표준(SPF·DKIM·DMARC)은 '검증하는 주체'의 신뢰까지 포함해야 온전 — 릴레이 서비스의 서명 로직까지 감사 대상</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News (2026.12.14)</div>
+  <div class="notes"><p>'표준 통과=안전'이 아니었던 사례 — 메일 게이트웨이 도입 조직은 릴레이 벤더의 서명 로직 변경 이력도 확인.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">클라우드 해킹 도미노 확산 — 숭실대 3.1만 건<br>개인정보위 조사 인력 43% 증원</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">신고 2배 육박 — 직제 개편안 16일 입법예고</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NHN클라우드 광주 데이터센터 침해 여파가 NHN페이코(약 606만 명)·기아샵(90만 명)·SKT 티딜(인크로스)에 이어 숭실대까지</strong> — 2021년 교내 시스템을 NHN클라우드로 이전한 숭실대에서 학생·교직원 3만 1,718건(이름·학번·생년월일·휴대전화번호) 유출 확인</li>
+      <li><strong>더존비즈온 APO 백업 침해 여파도 대성건설·한국나가세·대우에스티 등으로 유출 의심 확산</strong> — B2B 클라우드·백업 인프라의 연쇄 피해 지속</li>
+      <li><strong>개인정보보호위원회</strong> — 올해 개인정보 유출 신고 건수가 지난해 전체의 두 배를 훌쩍 넘자 조사 인력 43% 이상 증원 직제 개편안을 16일 입법예고. 사후 과징금을 넘어 신속한 사고 원인 규명과 다단계 클라우드 사업자·이용기관 간 책임 소재 정리 가속 전망</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (2026.12.14~15)</div>
+  <div class="notes"><p>교육기관까지 연쇄된 만큼 학교·대학 IT 담당자의 NHN클라우드 이용 자산 재점검 필요.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">미 17개 주 실업급여 AI 공격<br>NemesIIS 주간 26.6만 건 공격</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">7개 주 포털 중단 — MCP 22%에서 도구 중독</div>
+  <div class="blk">
+    <ul>
+      <li><strong>미국에서 AI 기반 공격이 최소 17개 주 실업급여 시스템을 타격</strong> — 7개 주가 포털 운영 중단. 공공 행정망을 노린 AI 자동화 공격이 실제 서비스 마비로 이어진 사례</li>
+      <li><strong>NemesIIS(CVE-2026-142748) 지난 1주일간 Previdian 기준 266,480건 이상 공격 시도 관측</strong> — 마이너·트로이목마·랜섬웨어 유포 통로로 악용 확산</li>
+      <li><strong>AI 에이전트용 MCP 서버 플래그 대상의 22%에서 프롬프트 인젝션 및 도구 중독(Tool Poisoning) 발견</strong> — 기업 내부 AI 에이전트의 MCP/스킬 공급망 오염이 광범위</li>
+      <li><strong>대응</strong> — 에이전트 런타임 권한 통제와 외부 MCP 검증이 새로운 필수 보안 영역으로 자리잡는 중</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek·The Hacker News (2026.12.14)</div>
+  <div class="notes"><p>공공 부문 AI 공격+에이전트 공급망 오염 동시 폭발 — AI 보안의 '양대 전선'이정비.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">SoftSeal이 밝힌 것<br>메일 신뢰 인프라의 암묵적 신뢰 사슬</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">SPF·DKIM·DMARC 무력화 경로</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공격 체인</strong> — 공격자가 조작된 SPF 판정 생성 → MS가 이를 암호학적으로 서명(릴레이 신뢰) → 공유 아웃바운드 서버 경유 발송 → 수신측(Gmail 등)이 DMARC 통과로 오인 → 받은편지함 전달. 인증 표준 3종이 릴레이 벤더의 서명 로직 하나가 뚫림으로 무력화</li>
+      <li><strong>왜 위험했나</strong> — SPF·DKIM·DMARC는 '보내는 측 진위 확인'의 마지막 방어선. 이 신뢰 사슬의 고리(릴레이 서명)가 조작되면 수신측은 '진짜 MS가 보낸 메일'로 신뢰 — 101개 브랜드 사칭이 가능했던 이유</li>
+      <li><strong>수정 vs 구조</strong> — 12/6 OOB 패치로 결함 자체는 차단했으나, '클라우드 릴레이의 암묵적 신뢰'라는 구조적 원인은 여전. 벤더 서명 로직 변경 이력을 감사하는 관행 필요</li>
+      <li><strong>조직 대응</strong> — 메일 게이트웨이·릴레이 서비스 사용 조직은 ① 릴레이 벤더의 서명 로직 변경 이력 확인 ② DMARC 정책(p=reject) 강제 ③ 외부 발신 메일 도메인 유사도 모니터링</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News + 자사 메일 보안 분석</div>
+  <div class="notes"><p>'표준 인증을 썼다'고안심할 수 없는 시대 — 인증의 '검증 주체'까지 신뢰 범위에 포함해야.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">엠로클라우드·MCP 공통 교훈<br>권한 분리와 공급망 검증의 임무</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">접근 통제 실패 + 도구 중독 — 두 얼굴의 공급망</div>
+  <div class="blk">
+    <ul>
+      <li><strong>엠로클라우드 사례</strong> — 셀프 가입 계정과 관리자·운영 포털 권한 미분리가 핵심 결함. '누가 어떤 경리로 들어왔는가'를 구분하지 않은 설계가 B2B SaaS의 치명적 접근 통제 실패로 귀결</li>
+      <li><strong>MCP 22% 도구 중독 사례</strong> — AI 에이전트가 외부 MCP 서버·스킬을 연동할 때 22%에서 프롬프트 인젝션·도구 중독 발견. 에이전트가 '신뢰하는 도구' 자체가 오염 경로가 되는 구조</li>
+      <li><strong>공통 원리</strong> — 두 사례 모두 '내부에서 신뢰하던 것(가입 계정/도구)이실은 공격면'이라는 동일한 교훈. 신뢰 경계를 명시하고 검증하는 설계가 필수</li>
+      <li><strong>대응 원칙</strong> — ① B2B SaaS는 가입 경로별 권한 격리+운영 포털 별도 인증 ② AI 에이전트는 MCP/스킬 화이트리스트+런타임 권한 최소화 ③ 거래처 계좌 변경 시 다채널 교차 확인(BEC 방어)</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·The Hacker News 종합 분석</div>
+  <div class="notes"><p>AI 에이전트 도입 조직일수록 '도구가 신뢰의 범주에 포함되지 않는다'는 원칙이 필요 — 도구도 검증 대상.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>BEC 교차 확인, 릴레이 서명 감사, MCP 화이트리스트</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · 구매·회계 담당자</strong> — 엠로클라우드 거래처로부터의 계좌 변경 요청은 반드시 기존 등록 연락처로 교차 확인. SMS·이메일 발신번호 위조 가능성 감안 — '새 계좌 입금' 요청은 보류+구채널 확인</li>
+      <li><strong>지금(NOW) · M365 운영 조직</strong> — SoftSeal 관련 12/6 대역 외 패치 적용 확인, 릴레이 서비스 서명 로직 변경 이력 점검. DMARC 정책 p=reject 강제 여부 재확인</li>
+      <li><strong>오늘(TODAY) · AI 에이전트 운영 조직</strong> — 사용 중인 MCP 서버·스킬 목록 감사(22% 오염율 감안), 화이트리스트 도입+런타임 권한 최소화. 외부 MCP 연동 전 검증 절차 수립</li>
+      <li><strong>지속 감시(MON)</strong> — Akira 후속(파편화 조직 동향), 엠로클라우드 복구 진행, 숭실대·더존비즈온 여파 확산, 미 실업급여 시스템 복구, 개인정보위 직제 개편안 입법예고(16일)</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>BEC 교차 확인이 최우선 — 유출된 실제 SMS 본문·연락처는 사칭의 정확도를 높이는 재료. 거래처 알림 안내 필수.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
