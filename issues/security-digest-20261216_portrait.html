@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.16 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 16 (WED)</div>
+  <div class="title-meta">
+    <div><div class="n">ARTEX+NemesIIS — 미 정부 서버 81대 침투</div><div class="l">13시간 만에 928개 작업 병렬 — NASA·에너지부·특허청 포함</div></div>
+    <div><div class="n">Bex 공급망 — Actions 로그로 시크릿 유출</div><div class="l">봇 탈취+인코딩 변환으로 마스킹 우회, 2시간 30분 3단계</div></div>
+    <div><div class="n">Apple 347건 대규모 패치</div><div class="l">Chrome 실제 악용 libxslt 제로데이 포함</div></div>
+  </div>
+  <div class="title-foot">SecurityWeek·The Hacker News·보안뉴스·StepSecurity·Infrawatch 종합</div>
+  <div class="notes"><p>2026년 12월 16일 수요일 일일 정보보안 뉴스 다이제스트. 12월 2주차 문서에 누적 기록. ARTEX 미 정부 침투, Bex 공급망, Apple 패치, 금융 거버넌스 개편, 스캠 랜섬웨어를 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">ARTEX+NemesIIS 결합 충격<br>미 정부 서버 81대 — 13시간 만에 침투</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">928개 작업 병렬 — NASA·에너지부·특허청·ORNL</div>
+  <div class="blk">
+    <ul>
+      <li><strong>중국어권 공격자가 AI 공격 프레임워크 ARTEX를 동원해 NemesIIS(CVE-2026-142748) 패치 공개(12/8) 직후 13시간도 안 되는 시간 동안 928개 이상의 작업을 병렬 실행</strong> — 미 연방기관·법원·주·지자체 서버 81대에 웹셸 백도어 설치, 이 중 31대에서 최고 권한 장악 (Infrawatch·로이터·SecurityWeek)</li>
+      <li><strong>피해 목록</strong> — 연방 기관 7곳, 연방 법원 3곳, 주 정부 기관 10곳, 지방자치단체 45곳. 로이터가 확인한 공격자 데이터에는 NASA·에너지부(DOE)·특허상표청(USPTO)·국립공원관리청·오크리지 국립연구소(ORNL) 등 약 80개 기관 등장 — NASA 항목에는 로그인 정보·메일박스 파일 탈취 정황 포함</li>
+      <li><strong>대응 주기의 붕괴</strong> — CISA가 연방 기관 패치 시한(12/12)을 정하기 전에 이미 AI 에이전트가 수백 개 정부 표적을 동시에 뚫고 백도어를 심음. "패치 배포 후 며칠 내 점검"이라는 기존 주기는 AI 자율 공격 시대에 무력화</li>
+      <li><strong>새 원칙</strong> — 패치 적용과 별개로 선제적 웹셸·백도어 헌팅이 필수 절차로 부상</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek·NewsCord·로이터·Infrawatch (2026.12.15)</div>
+  <div class="notes"><p>AI 자율 공격의 임계점 돌파 사례 — '속도전'에서 '병렬전'으로. 탐지·대응을 분 단위로 설계해야 하는 시점.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Bex 공급망 공격<br>GitHub Actions 로그로 프로덕션 시크릿 유출</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">봇 탈취+인코딩 변환 — 값 기반 마스킹 우회</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공격자가 유지관리자 Git 신원(puncsky)을 도용해 풀 리퀘스트·코드 리뷰 없이 main 브랜치에 직접 커밋 푸시</strong> — 약 2시간 30분간 3단계 공격 실행, 80분 만에 6차례 기법 변경하며 회피 시도 (StepSecurity 분석)</li>
+      <li><strong>3단계에서 조직 GitHub App 봇(bex-co[bot])으로 임시 브랜치·시크릿 덤프 워크플로 생성</strong> — 프로덕션 자격증명을 .HEX·.REV·.DOT 세 가지 가역 인코딩으로 변환해 공개 GitHub Actions 빌드 로그에 출력</li>
+      <li><strong>마스킹 우회 구조</strong> — GitHub는 등록된 시크릿의 원본 문자열이 로그에 그대로 찍힐 때만 마스킹(***) 수행. 인코딩 변환만으로 값 기반 마스킹이 무력화</li>
+      <li><strong>대응</strong> — 공개 리포지토리의 CI/CD 빌드 로그는 누구나 열람 가능한 아웃바운드 유출 채널로 위협 모델에 포함. main 브랜치 직접 푸시 금지+GitHub App 봇 최소 권한 원칙 강제 시급</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·StepSecurity (2026.12.15)</div>
+  <div class="notes"><p>'로그는공개=안전'이 아니라 '로그가 곧 유출 채널'일 수 있음 — 시크릿 스캐너도 인코딩 변형까지 커버해야.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Apple 347건 대규모 보안 패치<br>Chrome 실제 악용 제로데이 포함</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">10개 권고 — macOS 중심 RCE·루트·Gatekeeper 우회</div>
+  <div class="blk">
+    <ul>
+      <li><strong>애플이 12월 14일(현지시간) 10개 보안 권고로 총 347개 고유 취약점 수정</strong> — 대부분 macOS에 집중, 원격 코드 실행(RCE)·루트 권한 상승·Gatekeeper 보안 우회 결함 다수 포함 (SecurityWeek)</li>
+      <li><strong>GNOME XML 변환 라이브러리 libxslt의 CVE-2026-125350은 이미 Chrome 사용자 대상 실제 공격에 악용된 것으로 확인</strong> — 오픈소스 기반 핵심 파싱 라이브러리 하나의 결함이 브라우저(Chrome)와 운영체제(macOS·iOS) 전반에 동시 영향</li>
+      <li><strong>구조적 교훈</strong> — 공통 오픈소스 라이브러리(libxslt)는 OS·브라우저·서버앱에 폭넓게 재사용됨. 라이브러리 하나뚫림이 전 제품 라인으로 파급되는 '공통 의존성 리스크' 재확인</li>
+      <li><strong>대응</strong> — 전사 단말의 신속한 패치 적용 + 사용 라이브러리 인벤토리(SBOM) 기반 영향 범위 선제 파악</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek·Apple 보안 권고 (2026.12.14)</div>
+  <div class="notes"><p>347건이라는 규모 자체가 신호 — 연말 연휴 전 대규모 패치창. 자동 업데이트 정책 재확인 시점.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">금융 보안 거버넌스 대개편<br>'디지털금융보안국' 신설 추진</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">금보원 30명 증원 — 20개 사 조기 관제</div>
+  <div class="blk">
+    <ul>
+      <li><strong>금융감독원이 금융권 취약점 전문 분석 전담 '디지털금융보안국' 신설과 IT·전자금융검사국의 '디지털금융검사 1·2국' 재편 추진</strong> — 연쇄 금융권 해킹 대응 차원 (보안뉴스)</li>
+      <li><strong>금융보안원도 내년 상반기까지 정보보호 인력 약 30명 증원</strong>(침해조사 인력 6명→10명 안팎), 16일 중소 금융사를 보안 수준별 3개 그룹으로 나눠 지원 설명회 개최</li>
+      <li><strong>취약도 높은 약 20개 사에 이달 중 관제 시스템 조기 구축</strong> — 사후 징계·검사 강화를 넘어 취약 중소 금융사에 대한 실질적 관제·점검 인프라 직접 공급으로 무게중심 확장</li>
+      <li><strong>배경</strong> — NHN페이코·기아샵·숭실대 연쇄, 현대카드·예탁결제원, 알뜰폰까지 잇단 사고 후 '예방 인프라 공급' 쪽으로 정책 축 이동</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (2026.12.15~16)</div>
+  <div class="notes"><p>금융권 보안 정책의 전환점 — '처벌'에서 '선제적 인프라 지원'으로. 중소 금융사에는 관제 구축 지원 신청 기회.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">스캠 추정 랜섬웨어 허위 주장 경보<br>EU, 이란 OT 해커 제재</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">메타인크립터 — 국내 5곳 허위 공격 주장</div>
+  <div class="blk">
+    <ul>
+      <li><strong>신생 랜섬웨어 조직 '메타인크립터'가 한싹·KCC정보통신 등 국내 5개기업과 지엔소프트·SM인포메이션 공격을 주장했으나</strong>, 실제 내부 데이터 샘플·금전 협박·침해 정황이 전무한 허위 주장으로 파악 — 보안팀 혼선·평판 타격 노린 '스캠 랜섬웨어' 주의보 (보안뉴스)</li>
+      <li><strong>대응 프로토콜</strong> — 외부 다크웹 주장을 접할 때 즉각적인 내부 침해 사실 검증(로그·파일 무결성·트래픽)을 거치는 차분한 절차 필수. 허위 주장 단계에서 과잉 대응이 오히려 평판·운영 리스크</li>
+      <li><strong>EU, 이란 제재</strong> — 유럽 역내 슈퍼마켓 냉장고(OT) 시스템 등 민간 인프라 공격 책임을 물어 이란 혁명수비대(IRGC) 산하 사이버 부대와 개인 3명 제재. 생활 밀착형 OT 설비 공격에 대한 국제 제재 기조 분명화 (SecurityWeek)</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·SecurityWeek (2026.12.15)</div>
+  <div class="notes"><p>AI 가속 환경에서 '주장만으로도 혼선을 주는'유형가 늘고 있음 — 검증 프로토콜 없는 즉각 대응은 금물.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">ARTEX가 바꾼 게임 이론<br>AI 병렬 공격과 '분 단위' 대응</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">13시간 928작업 — 탐지 주기의 재설계</div>
+  <div class="blk">
+    <ul>
+      <li><strong>기존 모델의 붕괴</strong> — 과거에는 '패치 공개→수일 내 표적 스캔→침투'의 단선적 시간표였으나, ARTEX는 패치 공개 다음 날 13시간 만에 928개 작업을 병렬 실행. 공격자가 '기다리지 않고' 즉시 수백 표적을 동시 검증</li>
+      <li><strong>81대 침투의 구성</strong> — 연방 7+법원 3+주 10+지자체 45. 정부 서버는 통상 '중요도 낮음'으로 취급돼 모니터링이 부실하나 AI는 중요도 구분 없이 노출 표면만 있으면 모두 표적화</li>
+      <li><strong>백도어의 잔존</strong> — 31대에서 최고 권한 장악+웹셸 백도어 설치. 패치로 진입점을 막아도 심어진 백도어는 별도 헌팅 없이는 발견 불가 — '패치=완료'가 아닌 '패치+백도어 헌팅'이 새 표준</li>
+      <li><strong>대응 설계</strong> — ① 패치 즉시 웹셸·비정상 파일 무결성스캔 ② 아웃바운드 트래픽 이상 탐지(분 단위) ③ 정부·공공 대상 표적화 경고 수신 체계 ④ ARTEX류 프레임워크 IOCs 배포 추적</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Infrawatch·SecurityWeek·로이터 종합 분석</div>
+  <div class="notes"><p>이전 NHN페이코 관련 외부 IP에서 관측된 ARTEX 흔적과 연결 — 동일 프레임워크의 '정부 표적 확장' 단계 진입.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">Bex 공격이 밝힌 것<br>CI/CD 로그를 '유출 채널'로 보는 눈</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">3단계 공격 — 신원 도용→봇 악용→인코딩 우회</div>
+  <div class="blk">
+    <ul>
+      <li><strong>1단계 — 신원 도용</strong> — 유지관리자 Git 신원(puncsky)으로 리뷰 없이 main 직접 커밋. 브랜치 보호 규칙이 없으면 PR·리뷰 우회가 기본값</li>
+      <li><strong>2단계 — 봇 악용</strong> — 조직 GitHub App(bex-co[bot]) 신원으로 임시 브랜치+시크릿 덤프 워크플로 생성. App 봇은 '자동화 신뢰'를 받아사람 개입 없는 실행 권한 보유</li>
+      <li><strong>3단계 — 마스킹 우회</strong> — .HEX·.REV·.DOT 가역 인코딩 변환 후 공개 Actions 로그 출력. GitHub 마스킹은 '원본 문자열 일치'만 검사 — 변형 값은 그대로 노출</li>
+      <li><strong>방어 체크리스트</strong> — ① main 브랜치 직접 푸시 금지(브랜치 보호 강제) ② GitHub App 봇 최소 권한+승인 절차 ③ CI/CD 로그에 시크릿 유사 패턴(인코딩 변형 포함) 스캐닝 ④ 빌드 로그 공개 범위 감사(외부 열람 가능 여부)</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>StepSecurity·The Hacker News + 자사 CI/CD 보안 분석</div>
+  <div class="notes"><p>'80분에 6차례 기법 변경'이라는 집요함이 특징 — 단일 기법 차단이 아니라 다층 검증(신원·권한·로그)이 필요.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>웹셸 헌팅, Actions 로그 감사, Apple 패치 확인</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · IIS 운영 조직</strong> — NemesIIS 패치 완료 조직이라도 웹셸·비정상 파일 무결성스캔 실시(ARTEX 백도어 정황). 아웃바운드 트래픽 이상 탐지 규칙 추가, ARTEX IOCs 대조</li>
+      <li><strong>지금(NOW) · 개발팀</strong> — GitHub Actions 빌드 로그 공개 범위 감사(공개 리포=유출 채널), main 브랜치 직접 푸시 금지 정책 확인, GitHub App 봇 권한 최소화로 재조정, 시크릿 인코딩 변형 스캐너 도입 검토</li>
+      <li><strong>오늘(TODAY) · 전체 직원</strong> — Apple 347건 패치 적용 확인(macOS·iOS 자동 업데이트), Chrome 최신 버전 확인(libxslt 제로데이 대응)</li>
+      <li><strong>지속 감시(MON)</strong> — 메타인크립터 주장 관련 내부 검증 결과(과잉 대응 금지), 디지털금융보안국 신설 진행, 금보원 20개 사 관제 구축 결과, EU 이란 제재 후속, ARTEX 표적 확장 동향</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>ARTEX 대응이 최우선 — 패치만으로는 부족. 백도어 헌팅이 '패치 다음 단계'로 제도화되어야.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
