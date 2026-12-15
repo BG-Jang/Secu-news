@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.15 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">앤트로픽 내부의 Claude Code 사용법 10가지<br>— 검증 루프가새로운 병목이다</h1>
+  <div class="title-date">2026. 12. 15 (TUE)</div>
+  <div class="title-meta">
+    <div><div class="n">코드의 90%를 Claude가 쓰고 리뷰</div><div class="l">검증 루프 없이는 1~2개, 있으면 수십~수백 개 동시 구동</div></div>
+    <div><div class="n">에이전트 리뷰 50왕복 — 59%는 첫 리뷰부터 있던 코드</div><div class="l">통과율 65%→78%, 5회 초과 PR 8.9%→1.5%로 개선</div></div>
+    <div><div class="n">'오케스트레이션 세금'</div><div class="l">일과 검사는 넘겨도 책임은 넘길 수 없다</div></div>
+  </div>
+  <div class="title-foot">Threads @choi.openai 타래 + 애디 오스마니 원문 + 앤트로픽 하네스 권고 종합</div>
+  <div class="notes"><p>2026년 12월 15일 화요일. 축: Claude Code 리드 애디 오스마니의 'Clawd Shred The Halls' 사례 — 에이전트 시대의 개발·검증 패러다임 10가지 방법.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Overview</div>
+  <h2 class="s-title">Claude Code로 만든 스노보드 게임<br>— 에이전트 검증 루프의 실증</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">사례 개요 — Clawd Shred The Halls</div>
+  <div class="blk">
+    <ul>
+      <li><strong>앤트로픽에서 Claude Code를 만드는 애디 오스마니가 Claude Code로 앱을 만드는 방법을 커뮤니티에 장문 공개</strong> — 예시는 크리스마스 스노보드 게임 'Shred The Halls'. 마스코트 Clawd가 정상에서 출발해 기차를 뛰어넘고 얼음 동굴을 지나 오로라 아래 마을까지 내려가는 게임이 브라우저 탭에서 구동</li>
+      <li><strong>예고편도 Claude가 게임의 실제 물리 엔진과 렌더러로 촬영</strong> — 기차를뛰어넘는 장면을 찍으려면 Claude가 실제로 기차를 뛰어넘어야 했음. 글의 요지는 '큰 일을 통째로 맡기고, Claude가 자기 결과를 확인할 수단을 주고, 막히면 무엇이 부족했는지 물어 다음엔 혼자 더 멀리 가게 하라'는 것</li>
+      <li><strong>Claude Code 팀은 코드의 90% 정도를 Claude가 쓰고 리뷰</strong> — 검증 루프 없이는 Claude를 한두 개만 돌릴 수 있지만, 검증 루프를 갖추면 수십에서 수백 개를 동시에 돌린다고 밝힘</li>
+      <li><strong>자가 플레이 능력 내장</strong> — 시드를 고정한 난수·한 프레임씩 넘기는 시계·자동 조종 기능으로 Claude가 스스로 36판을 10초 만에 달리고, 라이더 4명 중 2명은 위쪽 화살표만 눌러도 이긴다는 사실을 자체 발견</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>애디 오스마니 원문 · Threads @choi.openai 타래 1~2/</div>
+  <div class="notes"><p>세션이 5분마다 프롬프트를 기다리면 두세 개밖에 못 돌리지만, 하루 두어 번만 손이 가면 수십 개를 돌릴 수 있다는 것이 핵심 통찰.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Method 1-4</div>
+  <h2 class="s-title">야심·위임·아티팩트·측정<br>— 일을 키우는 4단계 방법</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">방법 ①~④ — 주문의 크기를 바꿔라</div>
+  <div class="blk">
+    <ul>
+      <li><strong>① 야심을 크게, 전체를 한 번에 주문</strong> — 대부분의 사람이 Claude가 할 수 있는 일의 일부만 맡김(모델이 약하던 시절의 습관). 라이더 4명·모드 3개·3km 슬로프로 이뤄진 게임도 50번 주고받는 대신 문단 하나로 시작. '타는 느낌만' 적고 우선순위를 알려주면 Claude가 스스로 결정(점프 속도 절반·카메라 뒤로·음악 먹먹하게)</li>
+      <li><strong>② Claude 하나와 대화하고, 그 Claude가 나머지를 돌리게</strong> — 큰 작업은 Claude 프로젝트에. 조율 Claude가 일을 스레드로 나눠 맡기고 스레드마다 완전한 세션이 별도 클라우드 머신에서 구동. 메시지 하나가 스레드 4개로 나뉘고 후속 요청은 맥락을 가진 스레드로 전달</li>
+      <li><strong>③ 취향을 아티팩트로 결정</strong> — 카메라를 Clawd 뒤 3.4m에 둘지 7m에 둘지는 계획서로 모르고 보드를 5초만 타 보면 안다. 비공개 링크 웹 페이지(아티팩트)를 만들게 해 오로라 숲 카메라 3개를 나란히 띄우고 슬라이더로 설정을 고름. 동료는 프로토타입 25개+변형 5개를 휴대폰으로 검토</li>
+      <li><strong>④ Claude가 측정할 수 있게 되면 목표를 준다</strong> — /goal로 '위쪽 화살표만 누르면 어떤 라이더도 못 이기되 자동 조종으로는 4명 모두 이기게' 지시. 턴마다 두 번째 모델이 결과 확인, 못 미치면 재작업. 자신을 판정하는 검사를 고칠 수 있다면 그 검사는 이미 망가진 것 — 테스트는 Claude가 손대지 못하게</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 3~7/ (오스마니 원문)</div>
+  <div class="notes"><p>10배 개선이 10% 개선보다 쉽다는 아스트로 텔러의 조언 인용 — 병목은 배수가 오를 때마다 도구→프로세스→검증→의사결정 순으로 이동.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Method 5-8</div>
+  <h2 class="s-title">앱 만들기·형식 검증·클라우드·컨텍스트<br>— 검증 인프라 4방법</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">방법 ⑤~⑧ — 검증 수단을 만들어라</div>
+  <div class="blk">
+    <ul>
+      <li><strong>⑤ Claude가 쓸 수 있게 앱을 만든다</strong> — 시드 고정 난수·프레임 단위 시계·자동 조종으로 Claude가 임의 라이더를 산 어디에나 세우고 원하는 프레임에서 정지. 화면 그리지 않고 플레이해 36판을 10초 만에. 일반 앱이라면 시드 DB·테스트 사용자·모든 화면 바로 가는 링크가 이에 해당</li>
+      <li><strong>⑥ 상태 머신에 TLA+ 사용</strong> — 아무도 해 보지 않은 순서로 사건이 일어날 때만 생기는 버그를 모델 체커가 전 탐색. Claude가 쓴 18줄 모델에서 체커가 네 단계 만에 규칙 위배 발견 — 결승선 통과 후 점수 저장 전 3초 축하 화면에서 일시정지+재시작 시 점수 소실(496,682점으로 이기고도 최고 기록 0점). 코드는 한 줄로 수정</li>
+      <li><strong>⑦ 노트북 닫고 클라우드에 맡긴다</strong> — 예고편 17개 장면 1,400프레임을 한 장씩 그린 결과물은 사람이 지켜볼 필요 없음. 클라우드 세션은 노트북을 닫아도 계속 돌아가고 휴대폰으로 지시 가능. 단 클라우드 스레드는 저장소 훅·권한 규칙 미적용 — 필수 검사는 CI에 넣고 공유 비밀 키는 최소로</li>
+      <li><strong>⑧ 로컬 세션은 받은편지함처럼</strong> — GPU 없는 클라우드에선 프레임 1초~3초로 부드러움 확인 불가. claude agents로 백그라운드 세션 목록 확인, 워크트리마다 포트·DB 분리. 위험한 변경은 사람이 읽거나 Claude가 낸 증거로 확인</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 8~11/ · Theorem 형식 검증 연구</div>
+  <div class="notes"><p>앤트로픽 프런티어 레드팀+Theorem의 형식 검증 연구도 병행 — '형식 검증됨'과 '버그 없음'은 다르다는 한계 명시(명세가 현실 기계와 맞는지는 미확인).</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">에이전트 리뷰 50왕복 사태<br>— 서로를 바쁘게 만드는 루프</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">git blame 분석 — 59%가 첫 리뷰부터 있던 코드</div>
+  <div class="blk">
+    <ul>
+      <li><strong>한 CLI PR이 밤새 리뷰와 수정을 50번 넘게 오가다 작성자가 멈춤</strong> — 사람은 사소한 지적을 몇 초 만에 넘기지만, 에이전트는 지적마다 고쳐서 커밋과 리뷰가 한 번씩 더 생성</li>
+      <li><strong>계속 지적된 코드에 git blame을 돌려 보니 약 59%가 첫 리뷰 때부터 있던 코드</strong> — 새 버그를 찾은 게 아니라 옛 버그를 매번 몇 개씩 더 찾아낸 것. 팀은 세 번째 리뷰 뒤 접근 방식 재고를 요청 — 이후 새 diff만 보고, 같은 종류 버그는 한 번에 묶어 지적</li>
+      <li><strong>개선 결과</strong> — 한 번에 통과하는 PR 65%→78%, 다섯 번 넘게 도는 PR 8.9%→1.5%</li>
+      <li><strong>'오케스트레이션 세금'</strong> — 에이전트가 만들어 내는 양과 내가 이름을 걸 수 있는 양의 차이. 끝낸 작업이 검토 속도보다 빨리 쌓이면 세션을 더 늘려도 소용없음 — 체크를 조여 사람이 볼 일을 줄이거나 속도를 늦춰라. 일과 검사의 대부분은 넘겨도 책임은 넘길 수 없다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 9·13/ (앤트로픽 하네스 권고)</div>
+  <div class="notes"><p> 앤트로픽의 점검 명령도 공개 — /doctor prompt-audit(CLAUDE.md·스킬), /claude-api prompt-audit, harness-audit. 벤치마크에 안티패턴 8개 심고 점검 돌리니 비용 23%↓·정확도 99.1→99.9%.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">컨텍스트·환경·책임<br>에이전트 조직의 새 운영 원칙</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">방법 ⑨~⑩ + 운영 원칙</div>
+  <div class="blk">
+    <ul>
+      <li><strong>⑨ 컨텍스트 압축에 대비한 문서화</strong> — 100만 토큰 모델에서도 40만 토큰쯤에서 대화 요약 압축 발생. 요약은 세부를 잃으므로 디스크에 있는 것만으로 새 세션이 이어받을 수 있어야 함 — CLAUDE.md(압축 뒤마다 재독입), NOTES.md(목표·결정 이유·실패 시도·다음 할 일), 저장 키 불변 메모. 'clawdmus'라는 게임 이름의 유래처럼 대화에만 있던 이유는 유실됨</li>
+      <li><strong>⑩ 작업 환경 자체를 Claude가 만들게</strong> — Blast Radius(위험 명령 정지+변경 예고), Token Weather(컨텍스트 창 날씨 예보) 모드를 직접 만들어 사용. 같은 문제 2회 수정 시 린트 규칙화, 버그 유출 시 '어떤 검사가 잡았어야 했는지' 물어 검사 추가. 매일 밤 모든 라이더·모드 스키 순찰 PR 자동화</li>
+      <li><strong> 앤트로픽의 권고 수렴</strong> — 목표와 완료 조건은 분명히, 방법은 맡긴다. 낡은 규칙은 지우되 유지할 규칙에는 언제·왜 적용하는지 적고, 하위 에이전트는 조직도 대신 각 부분에 필요한 컨텍스트로 분할. 경계를 지키는 좁은 도구+꼭 필요한 승인+최후의 강제 한도는 유지</li>
+      <li><strong> 사람의 역할 재정의</strong> — Claude Code 팀: '사람의 일이 모든 diff를 읽는 데서 완료 기준 정의+증거 검토로 바뀌어야 Claude 여러 개를 동시 구동 가능'. 병목은 '완료를 얼마나 정확하게 정의하고 검증 루프를 얼마나 잘 설계하느냐'. 오스마니의 글 끝에 올린 AI 탐지 결과가 사람이 쓴 글 97%였던 것처럼, 판단과 경험은 여전히 사람의 영역</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 14~16/ + 앤트로픽 공식 권고</div>
+  <div class="notes"><p>Siren 실험 교훈 — '알아서 끝까지 해결해'라는 지시가 보안 경계를 밖으로 밀어냈듯, 덜어 낼 구조와 지킬 구조를 나눠야 함.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">도입할 것 —<br>검증 루프 설계·리뷰 규칙·컨텍스트 문서화</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · AI 코딩 도구 도입 조직</strong> — 검증 루프 부재 상태에서 에이전트 1~2개 운영은 투자 대비 효과 낮음. 완료 기준 정의+증거 출력(/goal류) 먼저 설계하고 그다음 세션 수를 늘려라 — '오케스트레이션 세금' 회피가 우선</li>
+      <li><strong>NOW · 개발팀 리드</strong> — 에이전트 리뷰 루프에 상한 설정(3회 초과 시 사람 개입), 같은 종류 지적 묶기, 새 diff만 리뷰하는 규칙 도입. PR 통과율·재리뷰 횟수를 정량 추적</li>
+      <li><strong>오늘(TODAY) · 전체</strong> — CLAUDE.md/AGENTS.md류 프로젝트 지침 파일에 '목표·완료 조건·제외 사항'을 명문화./claude-api prompt-audit·harness-audit류 점검 명령으로 낡은 지시 정리 (앤트로픽 공식 권장)</li>
+      <li><strong>지속 감시(MON)</strong> — Claude Projects 클라우드 세션의 로컬 폴더 연결 기능 확산(경계 약화 리스크), Theorem OSS Verify 등 형식 검증 도구 성숙도, 에이전트 리뷰 루프 연구 후속</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>핵심 한 줄: 병목은 코드를 만드는 속도가 아니라 '완료를 정의하고 검증하는 능력' — 이것이 에이전트 시대의 개발자 실력 차이.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
