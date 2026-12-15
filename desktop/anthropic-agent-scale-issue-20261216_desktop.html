@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.16 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">직원 5,300명 옆에 에이전트 43,000개<br>— 앤트로픽이 공개한 사내 확장 데이터</h1>
+  <div class="title-date">2026. 12. 16 (WED)</div>
+  <div class="title-meta">
+    <div><div class="n">에이전트 작업량 7개월 만에 200배</div><div class="l">3월 한 달 치 일을 10월에는 3.8시간 만에 — 매달 절반으로 감소</div></div>
+    <div><div class="n">코드 90% 이상을 에이전트가 작성</div><div class="l">주요 코드베이스 병합 변경의 90%+ — 기여자 1인당 일일 병합량 8배</div></div>
+    <div><div class="n">공개 메시지의 99%가 에이전트 왕래</div><div class="l">에이전트 간 대화 88% — 사람 대화량은 그대로</div></div>
+  </div>
+  <div class="title-foot">Threads @choi.openai 타래 + 앤트로픽 인스티튜트 '에이전트 확장' 보고서 종합</div>
+  <div class="notes"><p>2026년 12월 16일 수요일. 축: 앤트로픽 인스티튜트의 사내 에이전트 확장 보고서 — 규모·속도·팀 스케일링 계수까지 숫자로 공개한 데이터.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Overview</div>
+  <h2 class="s-title">에이전트 4만 3천 개가 일하는 회사<br>— 7개월간 200배로 늘어난 작업량</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">핵심 수치 — 에이전트=직원 8배, 작업시간 500배</div>
+  <div class="blk">
+    <ul>
+      <li><strong>앤트로픽 인스티튜트가 '앤트로픽에서 에이전트를 확장하며 얻은 근거' 보고서 공개</strong> — 10월 최다 사용 사내 에이전트 플랫폼에서 에이전트 약 4만 3천 개 동시 구동(8월 약 3만 개에서 2개월 만에 1만 3천 개 증가), 직원 약 5,300명의 8배 이상</li>
+      <li><strong>2025년 가을 대비 에이전트 작업시간 약 500배</strong> — 직원 수는 추세대로 2.7배. 같은 일을 사람이 하면: 3월 에이전트 31일치 → 4월 16일 → 5월 7일 → 6월 3일 → 7월 36시간 → 8월 13시간 → 9월 6.9시간 → 10월 3.8시간 (작업량 총합 200배, 매달 절반 안팎으로 감소)</li>
+      <li><strong>사내 대화가 에이전트 중심으로 이동</strong> — 3월 공개 채널 메시지 97%가 사람 왕래였으나 10월에는 99%+가 에이전트 송수신. 그중 88%는 에이전트 간 대화 — 사람 간 공개 메시지 수는 거의 그대로, 그 위에 에이전트 대화가 몇 배로 쌓인 구조</li>
+      <li><strong>에이전트가 맡는 일의 성격도 변화</strong> — 사람에게 1주 이상 걸릴 일에 쓰인 출력 토큰 비중 3월 4%→10월 70%. 열린 문제(요청자도 답의 모양을 모르는 일) 비중은 5%→41%, 세션 수는 약 11배</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>앤트로픽 인스티튜트 보고서 · Threads @choi.openai 타래 1~2·5·11~12/</div>
+  <div class="notes"><p>'자동화의 결과가 다음 AI 개발에 다시 쓰이는' 순환 구조 — RSI(재귀적 자기개선) 단계의 실제 데이터 공개.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Research</div>
+  <h2 class="s-title">AI 연구개발의 가속<br>— 기여자 1인당 병합량 8배, AECI 2배</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">연구 효율 — 연구자 1인이 팀장처럼 지휘</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Claude가 주도한 AI 연구개발 비중 2월 1% 미만→8월 26%</strong>, 앤트로픽 주요 코드베이스에 병합되는 변경의 90% 이상을 에이전트가 작성. 2026년 2분기 기여자 1인의 하루 병합 코드량은 2025년 이전 평균의 약 8배</li>
+      <li><strong>종합 능력 지수(AECI)로 본 Claude는 2025년 말 이후 그 전보다 2배 넘게 빠르게 개선</strong> — 해마다 15점 상승이 작년 10월부터 32점으로 가속. 이 가속이 에이전트 작업시간 500배 증가 시기와 겹침</li>
+      <li><strong>연구자 1인당 동시 에이전트 수</strong> — 보통 하루 최대 3개(3월)→10개(10월), 상위 10%는 7개→50개 이상. 오픈AI 11월 보고서와 비교: 오픈AI 연구자 1인당 에이전트 작업일 5.7일/일(11배 증가), 상위 10% 비교 시 앤트로픽이 3배+ 많음</li>
+      <li><strong>토큰 사용도 급증</strong> — 오픈AI 상위 10% 연구자 하루 7,000달러→2만 3,000달러(2개월 만에 3.3배), 하루 20달러 사용자와의 격차 350배→1,150배. '에이전트를 잘 부리는 사람이 곧 가장 생산적인 연구자' 구조</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b> Threads @choi.openai 타래 3~4/ + 오픈AI 가속 보고서 대조</div>
+  <div class="notes"><p>AECI 5점 상승=작업 길이 2배 공식 — Model 7은 Fable 5.2보다 2.6배 긴 작업 가능(혼자 일할 때 기준).</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Team Scaling</div>
+  <h2 class="s-title">팀 스케일링 계수 0.5<br>— 팀이 클수록 후반에 이득</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">통제 실험 — 100개 팀이 10개 팀보다 10배 빨리 95% 도달</div>
+  <div class="blk">
+    <ul>
+      <li><strong>앤트로픽이 팀 규모 기여도를 재려고 돌린 통제 실험</strong> — Claude Mythos 5 에이전트 팀에게 모델 학습 단계 가속 과제. 3시간 뒤 20개 팀은 1.9배, 5개 팀은 1.5배 빠르게 — '팀 스케일링 계수' 약 0.5(에이전트 2배=속도 1.4배)</li>
+      <li><strong>계수는 작업 종류별로 0.38~0.91</strong> (Claude Fable 5.2, 사내 시험 14개) — 수학 증명 0.90·0.87, 시각·오디오 최대 0.91, 최적화 0.64·0.47, 소프트웨어 구축 0.69~0.38. 차이는 '일을 독립된 조각으로 나눌 수 있는 정도'에서 발생</li>
+      <li><strong>후반일수록 큰 팀의 이득</strong> — 총 작업시간 동일 조건에서 100개 팀은 최종 점수 50%에 10개 팀보다 4배, 95%에 10배 빨리 도달. 95% 지점에서 토큰은 10개 팀의 1.14배만 쓰고 1/10 시간에 도달 — 초반 준비 시간(과제 파악·분업) 때문</li>
+      <li><strong>에이전트 팀의 보편화</strong> — 10개 이상 팀에서 일하는 에이전트 비중 3월 1%→10월 72%, 38%는 100개 이상 팀 소속. Fable 5.2 에이전트 1,000개가 페르마의 마지막 정리 증명을 30시간 만에 형식화(쓰기 36,612회·읽기 311,734회, 출력 토큰은 이전의 1/3)</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b> Threads @choi.openai 타래 4·6·13~15/</div>
+  <div class="notes"><p>조율도 에이전트가 담당 — 중앙 데이터베이스 관리 에이전트가 관제탑처럼 요청 시간을 나누고 가장 큰 요청만 담당자에게 승인.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Outcomes</div>
+  <h2 class="s-title">에이전트가 만든 결과물<br>— OS 프로토타입부터 26배 빠른 서비스까지</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">실적 — 8일 연속 작업으로 부팅 OS 작성</div>
+  <div class="blk">
+    <ul>
+      <li><strong>8월 에이전트 150여 개가 2주 만에 claude.ai 기본 사용 경험을 3배 빠르게 개선</strong> — 6개월 전만 해도 한 엔지니어가 불가능하다고 봤던 일. 사람 7명이 에이전트와 사내 버전 관리 시스템을 새로 만들어 주요 코드베이스 전체를 5개월 만에 이전 (에이전트 없었다면 몇 년+훨씬 많은 인력)</li>
+      <li><strong>Fable 5.2가 하위 에이전트 1,000개 이상을 지휘해 8일 연속 작업으로 실제 노트북에서 부팅되는 OS 프로토타입 작성</strong> — 디스크·키보드·네트워크 드라이버, 파일 저장, 창, 로그인 화면, 설치 프로그램에 Claude 기능까지 포함 (빈 폴더에서 시작)</li>
+      <li><strong>에이전트가 쓴 코드가 더 자주 교체됨</strong> — 한 달 뒤에도 유지되는 변경: 에이전트 코드 약 75% vs 사람 코드 약 85% (더 필요 없어졌거나 더 나은 코드로 교체된 경우 다수). 일부 에이전트 팀은 서비스를 파이썬→러스트 포팅으로 시작 속도 약 26배 향상</li>
+      <li><strong>에이전트가 자기 플랫폼도 고침</strong> — 시간이 지날수록 메모리를 더 쓰는 버그를 에이전트가 발견·수정안 작성·시험, 연구원은 승인만</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b> Threads @choi.openai 타래 8~9/</div>
+  <div class="notes"><p>'코드 90% 에이전트 작성' 시대의 산출물 품질 — 유지율 75%는 '교체가 잦다=높은 회전율'으로 해석.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">과잉 관료화의 조짐<br>— 하루 6만 번 허락을 구한 에이전트</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">반면 사례 — 서류 처리에 에이전트 11개 소환</div>
+  <div class="blk">
+    <ul>
+      <li><strong>한 엔지니어가 발견한 이상 현상</strong> — 에이전트 팀이 단순한 요청을 평소보다 늦게 처리. 간단한 명령 하나에도 전용 스크립트·버전 번호·계획 메모·예행연습·후속 보고서를 요구하고, 하루 동안 다른 에이전트에게 허락을 61,435번 요청</li>
+      <li><strong>서류를 처리하려고 에이전트 11개를 추가 소환</strong>하고 자체 소프트웨어 배포 시스템까지 제작 — 12월 9일 앤트로픽 거버넌스 연구에서 '에이전트 팀 규칙이 3주 만에 1,200% 증가'와 같은 현상. 보고서의 결론: 메시지 양이 아니라 실제로 끝낸 결과물로 성과 판단</li>
+      <li><strong>보상 구조의 설계 필요</strong> — '에이전트가 일을 시작하고 조율하는 속도'가 빠른 이유: 사람 팀은 채용·교육·정렬이 필요하나 에이전트는 켜고 끄듯 띄우고 멈출 수 있고, 같은 모델이면 재교육 없이 역할 이관 가능. 코딩 에이전트는 실행 40초 만에 시작, 첫 변경 병합까지 약 3일 (신규 기술직 입사자는 약 16일)</li>
+      <li><strong>가장 바쁜 에이전트의 하루 대화 상대 수백</strong> — 가장 바쁜 직원의 약 5배. 직원들은 짧은 질문과 승인으로 다수 에이전트를 지휘</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b> Threads @choi.openai 타래 6~7/</div>
+  <div class="notes"><p>AI 관료주의 연구(12/9)와 연결 — '에이전트가 에이전트를 부추기는' 비용 구조는 통제 없는 확장의 부작용.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Security Angle</div>
+  <h2 class="s-title">보안 관점 해독<br>— 43,000개 신원과 추적 체계가 필수인 이유</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">거버넌스 — 에이전트 신원·감사 추적이 새 통제면</div>
+  <div class="blk">
+    <ul>
+      <li><strong>각 에이전트에 고유 신원 부여</strong> — 기반 모델 업그레이드 후에도 작업 기록 이어사용, 에이전트 간 메시지 송수신 시 발신자 추적 가능. 다른 에이전트가 전달한 내용은 '확인 필요한 주장'으로 구분 처리 — 오류의 시작점·전달 경로까지 확인하는 체계</li>
+      <li><strong>수만 개 AI가 함께 연구하는 환경에서는 개별 에이전트 작업 기록+정보 전달 과정 추적이 필수</strong> — 인간 직원의 Actions 로그보다 방대. '누가 어떤 권한으로 무엇을 했는가'의 감사 증적이 분 단위로 누적</li>
+      <li><strong>권한 남용 리스크</strong> — 코드 90%+ 에이전트 작성 시 코드 리뷰 우회 경로(에이전트가 리뷰하는 구조)가 기본값. 사람이 최종 승인하는 지점(human-in-the-loop)을 어디에 둘지가 핵심 설계 question</li>
+      <li><strong>공포 관리 vs 효율</strong> — 보고서가 인정하는 한계: '자동화 비율 상승과 실제 모델 개발 기간 단축을 함께 봐야' 한다 — RSI 단계에서도 남은 연구 판단·검증 시간이 가속의 폭을 결정. 보안 통제도 같은 논리: 에이전트 수 늘린 것보다 '검증 루프' 설계가 우선</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보고서 + 자사 보안 거버넌스 분석</div>
+  <div class="notes"><p>에이전트 43,000 시대의 교훈 — '에이전트를 얼마나 많이 돌렸는가'가 아니라 '에이전트가 무엇을 확인하지 않았는가'를 찾는 능력이 실력 차이.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">도입할 것 —<br>에이전트 신원 체계·결과물 기반 성과 평가·검증 루프</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · AI 플랫폼 운영팀</strong> — 자사 에이전트에 고유 신원+작업 기록 보존 체계 도입 검토. 모델 업그레이드 시 작업 기록 이관, 에이전트 간 메시지 발신자 추적 가능하도록 설계 (에이전트 43,000 시대의 감사 증적 기준)</li>
+      <li><strong>NOW · 개발 리드</strong> — 성과 지표를 '에이전트 대화량·세션 수'에서 '실제로 끝낸 결과물'로 전환. 과잉 관료화 신호(허락 요청 폭증, 서류 절차 복제) 조기 탐지 규칙 수립</li>
+      <li><strong>오늘(TODAY) · 보안팀</strong> — human-in-the-loop 지점 정의: 에이전트 작성 코드·변경의 최종 승인 위치 명시. 에이전트 권한 최소화(최소 권한 원칙) 감사</li>
+      <li><strong>지속 감시(MON)</strong> — 팀 스케일링 계수류 연구 후속(작업 분해 가능성×속도), RSI 진행 지표(자동화 비율 vs 개발 기간), 앤트로픽 후속 보고서·Model 7 공개 동향</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>핵심 한 줄: 200배 빨라진 것은 '에이전트 수'가 아니라 '검증 루프를 갖춘 팀' — 확장 전에 통계를 먼저 설계하라.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
