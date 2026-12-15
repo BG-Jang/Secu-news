@@ -133,6 +133,8 @@ def build(issue_dir: Path, body_only: bool) -> str:
     css_pool = json.dumps(pool, ensure_ascii=False, separators=(",", ":"))
 
     page = TEMPLATE.replace("/*__DAYS__*/[]", data).replace("/*__CSSPOOL__*/{}", css_pool)
+    # 덱 반응형 오버라이드 — 호별 CSS(#daycss) 뒤에 들어가 지난 호까지 덮는다
+    page = page.replace("/*__RSPCSS__*/", (Path(__file__).parent / "deck-responsive.css").read_text(encoding="utf-8"))
     page = page.replace("__COUNT__", str(len(days)))
     page = page.replace("__LATEST__", days[0]["date"].replace("-", "."))
 
@@ -212,8 +214,7 @@ body.mode-index #index{display:block}
 /* ---------- 덱 뷰어 ---------- */
 #deck{display:none;position:fixed;inset:0;overflow:hidden;background:var(--void)}
 body.mode-deck #deck{display:block}
-.slide{position:absolute;left:50%;top:50%;width:430px;height:932px;
-  transform:translate(-50%,-50%) scale(var(--mb-scale,1));transform-origin:center center;
+.slide{position:absolute;inset:0;margin:0 auto;width:100%;max-width:600px;height:100%;
   opacity:0;pointer-events:none;transition:opacity .32s ease}
 .slide.is-active{opacity:1;pointer-events:auto}
 .notes{display:none}
@@ -262,6 +263,7 @@ body.mode-deck #deck{display:block}
     <div class="daylabel" id="daylabel"></div>
   </div>
   <style id="daycss"></style>
+  <style id="rspcss">/*__RSPCSS__*/</style>
 </div>
 
 <script>
@@ -327,14 +329,8 @@ listEl.addEventListener('click', function(e){
 qEl.addEventListener('input', function(){ renderList(qEl.value) });
 
 /* ---------- 덱 ---------- */
-var W=430, H=932, cur=null, idx=0, slideEls=[], hinted=false;
+var cur=null, idx=0, slideEls=[], hinted=false;
 
-function fit(){
-  var vw = window.innerWidth||390, vh = window.innerHeight||844;
-  deckEl.style.setProperty('--mb-scale', Math.min(vw/W, vh/H).toFixed(4));
-}
-window.addEventListener('resize', fit);
-window.addEventListener('orientationchange', function(){ setTimeout(fit,200) });
 
 function openDay(key, n){
   var d = null;
@@ -355,7 +351,6 @@ function openDay(key, n){
     dayLabel.textContent = d.date.replace(/-/g,'.') + (d.slug ? ' · '+(SLUG_KO[d.slug]||d.slug) : '');
   }
   body.className = 'mode-deck';
-  fit();
   show(n-1);
   if(!hinted){
     hinted = true;

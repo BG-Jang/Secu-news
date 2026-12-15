@@ -219,8 +219,7 @@ footer b{color:var(--accent)}
 /* ---------- 덱 뷰어 ---------- */
 #deck{display:none;position:fixed;inset:0;overflow:hidden;background:var(--void);z-index:50}
 body.mode-deck #deck{display:block}
-.slide{position:absolute;left:50%;top:50%;width:430px;height:932px;
-  transform:translate(-50%,-50%) scale(var(--mb-scale,1));transform-origin:center center;
+.slide{position:absolute;inset:0;margin:0 auto;width:100%;max-width:600px;height:100%;
   opacity:0;pointer-events:none;transition:opacity .32s ease}
 .slide.is-active{opacity:1;pointer-events:auto}
 .notes{display:none}
@@ -306,6 +305,7 @@ body.mode-deck #deck{display:block}
     <div class="daylabel" id="daylabel"></div>
   </div>
   <style id="daycss"></style>
+  <style id="rspcss">/*__RSPCSS__*/</style>
 </div>
 
 <script>
@@ -421,13 +421,7 @@ qEl.addEventListener('input', function(){ filter = qEl.value; renderList(true) }
 renderList(true);
 
 /* ---------- 덱 ---------- */
-var W=430, H=932, cur=null, idx=0, slideEls=[], hinted=false;
-function fit(){
-  var vw = window.innerWidth||390, vh = window.innerHeight||844;
-  deckEl.style.setProperty('--mb-scale', Math.min(vw/W, vh/H).toFixed(4));
-}
-window.addEventListener('resize', fit);
-window.addEventListener('orientationchange', function(){ setTimeout(fit,200) });
+var cur=null, idx=0, slideEls=[], hinted=false;
 
 function openDay(key, n){
   var d = null;
@@ -447,7 +441,6 @@ function openDay(key, n){
     dayLabel.textContent = d.date.replace(/-/g,'.') + (d.slug ? ' · '+(SLUG_KO[d.slug]||d.slug) : '');
   }
   body.className = 'mode-deck';
-  fit();
   show(n-1);
   if(!hinted){
     hinted = true;
@@ -540,6 +533,8 @@ def build(issue_dir: Path, shorts_dir: Path | None) -> str:
     page = page.replace("/*__DAYS__*/[]", data)
     page = page.replace("/*__CSSPOOL__*/{}", css_pool)
     page = page.replace("/*__SHORTS__*/[]", shorts_json)
+    # 덱 반응형 오버라이드 — 호별 CSS(#daycss) 뒤에 들어가 지난 호까지 덮는다
+    page = page.replace("/*__RSPCSS__*/", (Path(__file__).parent / "deck-responsive.css").read_text(encoding="utf-8"))
     n_specials = sum(1 for d in days if d.get("slug") in ("special", "issue", "privacy"))
     page = page.replace("__COUNT__", str(len(days)))
     page = page.replace("__SPECIALS__", str(n_specials))

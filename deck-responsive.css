@@ -1,7 +1,7 @@
 /* Secu-news 덱 반응형 오버라이드
    - 430x932 고정 캔버스 + transform: scale 방식을 유동 레이아웃으로 교체
    - 지난 호 HTML에 박힌 .slide CSS까지 덮도록 #deck 범위 + !important 사용
-   - 셸(index.html)의 마지막 <style> 또는 별도 CSS 파일로 넣는다 */
+   - build_site.py / build_hub.py가 빌드 시 #rspcss(#daycss 바로 뒤)에 이 파일 내용을 넣는다 */
 
 :root {
   --bar-h: 52px;
