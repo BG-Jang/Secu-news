@@ -81,6 +81,7 @@ def parse_issue(path: Path):
     first = slides[0]
     foot = re.search(r'<div class="title-foot">(.*?)</div>', first, re.S)
     sub = re.search(r'<div class="title-date">(.*?)</div>', first, re.S)
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", first, re.S)
     metas = re.findall(
         r'<div class="n">(.*?)</div>\s*<div class="l">(.*?)</div>', first, re.S
     )
@@ -89,6 +90,7 @@ def parse_issue(path: Path):
         "date": d.isoformat(),
         "slug": slug,
         "dow": WEEKDAY_KO[d.weekday()],
+        "title": re.sub(r"\s+", " ", strip_tags(h1.group(1))).strip() if h1 else "",
         "sub": strip_tags(sub.group(1)) if sub else "",
         "foot": strip_tags(foot.group(1)) if foot else "",
         "meta": [{"n": strip_tags(a), "l": strip_tags(b)} for a, b in metas][:3],

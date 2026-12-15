@@ -46,6 +46,19 @@ _bh.strip_tags = _strip_tags_nokanji
 SLUG_KINDS = {"pm", "am", "privacy", "special", "issue"}
 
 
+def headline(day: dict) -> str:
+    """카드에 보일 제목. 표지 <h1>에서 끝의 날짜를 떼고 쓴다.
+    일간 다이제스트처럼 <h1>이 일반 문구('…다이제스트')면 표지 핵심 수치 문구(.n)를 ' · '로 잇는다.
+    .n이 숫자뿐이면(예: '539억') 쓰지 않는다."""
+    title = _re.sub(r"\s*\d{4}[.\-]\s?\d{1,2}[.\-]\s?\d{1,2}\.?$", "", day.get("title", "")).strip()
+    if title and "다이제스트" not in title:
+        return title
+    words = [m["n"] for m in day.get("meta", []) if _re.search(r"[가-힣A-Za-z]{2,}", m["n"])]
+    if len(words) >= 2:
+        return " · ".join(words[:3])
+    return title or day.get("sub", "") or "보안 뉴스 다이제스트"
+
+
 def collect(issue_dir: Path, shorts_dir: Path | None):
     days = []
     for p in sorted(issue_dir.iterdir()):
@@ -62,6 +75,9 @@ def collect(issue_dir: Path, shorts_dir: Path | None):
     for day in days:
         dedup[(day["date"], day.get("slug", ""))] = day
     days = sorted(dedup.values(), key=lambda x: (x["date"], x.get("slug", "")), reverse=True)
+
+    for day in days:
+        day["head"] = headline(day)
 
     pool, order = {}, []
     for day in days:
@@ -165,6 +181,8 @@ main{max-width:720px;margin:0 auto;padding:0 22px 60px}
 .sp-h{font-size:14.5px;font-weight:700;line-height:1.4;margin-top:7px;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .sp-d{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--ink-3);margin-top:8px}
+/* 카드 제목·요약: 한글 어절 단위 줄바꿈 */
+.latest-h,.latest-f,.sp-h,.card-h,.card-sub{word-break:keep-all;overflow-wrap:anywhere}
 .sp-more{display:inline-block;margin-top:14px;font-family:'JetBrains Mono',monospace;
   font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ink-3);text-decoration:none}
 .sp-more:hover{color:var(--accent)}
@@ -336,7 +354,7 @@ var dayLabel = document.getElementById('daylabel');
   box.innerHTML =
     '<a class="latest-card" href="#/'+esc(dayKey(d))+'/1">'+
       '<div class="latest-date">'+fmt(d.date)+' '+esc(d.dow)+'요일'+(d.slug?' · '+esc(SLUG_KO[d.slug]||d.slug):'')+'</div>'+
-      '<div class="latest-h">'+esc(d.sub||'보안 뉴스 다이제스트')+'</div>'+
+      '<div class="latest-h">'+esc(d.head)+'</div>'+
       '<div class="latest-f">'+esc(d.foot)+'</div>'+
       '<div class="latest-go">›</div>'+
     '</a>';
@@ -350,7 +368,7 @@ var dayLabel = document.getElementById('daylabel');
   grid.innerHTML = sp.map(function(d){
     return '<a class="sp-card" href="#/'+esc(dayKey(d))+'/1">'+
       '<div class="sp-kind">'+esc(SLUG_KO[d.slug]||d.slug)+'</div>'+
-      '<div class="sp-h">'+esc(d.sub||'보안 뉴스 다이제스트')+'</div>'+
+      '<div class="sp-h">'+esc(d.head)+'</div>'+
       '<div class="sp-d">'+fmt(d.date)+' · '+d.slides.length+'장</div>'+
     '</a>';
   }).join('');
@@ -376,7 +394,7 @@ function renderList(reset){
   var f = (filter||'').trim().toLowerCase();
   var items = DAYS.filter(function(d){
     if(!f) return true;
-    var hay = (d.date+' '+d.dow+' '+(d.slug||'')+' '+d.sub+' '+d.foot+' '+d.slides.join(' ')).toLowerCase();
+    var hay = (d.date+' '+d.dow+' '+(d.slug||'')+' '+d.head+' '+d.sub+' '+d.foot+' '+d.slides.join(' ')).toLowerCase();
     return hay.indexOf(f) !== -1;
   });
   var slice = items.slice(shown, shown+PAGE);
@@ -397,7 +415,7 @@ function renderList(reset){
         '<div class="card-d"><div class="card-dd">'+p[1]+'.'+p[2]+'</div>'+
           '<div class="card-dow">'+esc(d.dow)+'요일</div></div>'+
         '<div class="card-body">'+
-          '<div class="card-h">'+esc(d.sub||'보안 뉴스 다이제스트')+'</div>'+
+          '<div class="card-h">'+esc(d.head)+'</div>'+
           '<div class="card-sub">'+esc(d.foot)+'</div>'+
           (chips ? '<div class="card-meta">'+chips+'</div>' : '')+
         '</div>'+
