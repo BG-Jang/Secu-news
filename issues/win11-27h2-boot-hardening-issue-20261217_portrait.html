@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.17 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">Windows 11 다음 버전부터<br>구형 PC 우회 설치 불가 — 27H2의 하드닝</h1>
+  <div class="title-date">2026. 12. 17 (THU)</div>
+  <div class="title-meta">
+    <div><div class="n">2027년 1월부터 레거시 BIOS 지원 종료</div><div class="l">인사이더 프리뷰 + 이후 모든 신규 버전 — 우회('관대함')의 종언</div></div>
+    <div><div class="n">Secure Boot 2023 인증서 필수 요구</div><div class="l">미보유 시 설치 매체 '호환성 없음' — 부트 단계 보안 하드닝</div></div>
+    <div><div class="n">PQC Secure Boot 첫 도입 (2028년 기본 활성화)</div><div class="l">양자내성 복합 서명 — 부트 신뢰 사슬의 차세대 전환</div></div>
+  </div>
+  <div class="title-foot">IT지가(Windows Latest·Xeno 발견 보도) + 마이크로소프트 공식 문서 종합 — 2026.12.15~16</div>
+  <div class="notes"><p>2026년 12월 17일 목요일. 축: Windows 11 27H2부터 레거시 BIOS·구형 Secure Boot 인증서를 요구하는 부트 보안 하드닝 — 우회 설치 불가의 기술적 실체와 대응.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Overview</div>
+  <h2 class="s-title">무엇이 바뀌나<br>— 2027년 1월부터 'UEFI 전용' 시대</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">마이크로소프트 확인 — 레거시 BIOS 기기는 새 버전 못 받고 못 부팅</div>
+  <div class="blk">
+    <ul>
+      <li><strong>마이크로소프트 공식 확인</strong> — "2027년 1월 초부터 Windows Insider 프리뷰는 UEFI 펌웨어만 지원. 레거시 BIOS 기기(Hyper-V 1세대 가상머신 포함)는 새 버전을 받지 못하며 부팅도 불가" — 기존에는 Rufus 등 우회 수단으로 레거시 BIOS PC에 Win11 설치가 가능했으나 이 '관대함'이 사라짐</li>
+      <li><strong>기존 설치본은 안전</strong> — 변경은 미래 버전에만 적용. 현재 실행 중인 Windows 11(레거시 BIOS 포함)은 수명 주기 내 업데이트 계속 수신 — 단, 27H2(2027년 말 출시 예상)부터는 실행 불가</li>
+      <li><strong>전환 방법 제한</strong> — 일부 PC는 BIOS 모드 전환(Legacy와 UEFI 간)을 지원하나 옵션 없는 구형이 다수. UEFI 전환이 물리적으로 불가능한 기기는 2027년부터 OS 업그레이드 경로 차단</li>
+      <li><strong>27H2의 위상</strong> — 2027년 가을(10월 추정) 출시 예상, 차세대 기반 플랫폼+커널·보안·성능 전면 업그레이드 — PowerShell 7 내장, PQC UEFI 지원 등 '규모 전대 Update'로 예고</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>IT지가 12.15 (마이크로소프트 확인 보도) · Windows Insider 문서</div>
+  <div class="notes"><p>'우회 설치 불가'의 정확한 의미 — 설치 매체 차단이 아니라 부트 펌웨어 자체의 미지원. Rufus류 패치는 부팅 가능한 펌웨어를 만들 수 없음.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">Secure Boot 2023 인증서 요구<br>— '설치 매체가 하드웨어와 호환되지 않음'</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">2011 인증서 2026년부터 순차 만료 — 2023으로 전환</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Windows 팬(Xeno)이 발견</strong> — 설치 프로그램이 기기의 UEFI 펌웨어에 최신 Secure Boot 신뢰 인증서가 없으면 '설치 매체가 현재 하드웨어와 호환되지 않음'을 표시. 미래 주 버전은 레거시 BIOS 지원 제거에 더해 UEFI firmware의 '허용 서명 데이터베이스(DB)'에 Windows UEFI CA 2023 인증서 포함을 요구</li>
+      <li><strong>인증서 미보유 기기ও 기존 시스템은 부팅·업데이트 가능</strong>하나 부트 단계 최신 보안 보호 업데이트는 단계적으로 상실 — 2011년 발급된 기존 인증서가 2026년부터 순차 만료되며 마이크로소프트가 2023 인증서 전환을 주도 중</li>
+      <li><strong>보안적 동기</strong> — Secure Boot는 부팅 과정의 프로그램·드라이버·OS 디지털 서명을 검증해 Rootkit·Bootkit의 저수준 침입을 차단. 2023 인증서는 SHA-256 이상+취약점 대응 갱신 체계를 포함 — 구인증서는 노출된 서명 키 재활용 위험</li>
+      <li><strong>영향 범위</strong> — 2017년 이전 출시.machine 중 구버전 UEFI 펌웨어(인증서 갱신 미제공)가 실질 표적. 펌웨어 업데이트를 제공하는.machine은 인증서 갱신으로 해결 가능</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>IT지가 12.16 (Xeno 발견) · 마이크로소프트 Secure Boot 인증서 갱신 문서</div>
+  <div class="notes"><p>'하드웨어 나이'보다 '펌웨어 유지보수 여부'가 관건 — 2019년 이후 machine은 대부분 펌웨어 업데이트로 2023 인증서 대응 가능.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">PQC Secure Boot 첫 도입<br>— 양자시대의 부트 신뢰 사슬</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">MLDSA87-ECDSA-P384-SHA512 복합 서명 — 2028년 기본 ON</div>
+  <div class="blk">
+    <ul>
+      <li><strong>마이크로소프트 공식 문서 'Windows 기기의 UEFI Secure Boot의 PQC 요구'</strong>에서 27H2 첫 언급 — 차세대 PC가 '양자내성 암호(PQC) 지원 Secure Boot' 업그레이드 가능 capability를 갖추도록 설계. PQC는 양자컴퓨터의 RSA·ECDSA 해독 위협에 대비한 서명·키 교환 보호 기술</li>
+      <li><strong>구현 요건</strong> — 복합 서명 전략(전통+양자내성 algorithm 결합): 'MLDSA87-ECDSA-P384-SHA512' algorithm 조합 요구. UEFI 2.12 capability, 다중 서명 EFI 이미지, 256KB 이상 비휘발성 저장소(변수당 128KB 이상) — 양자 인증서·서명이 크기 때문</li>
+      <li><strong>도입 리듬</strong> — 27H2에서는 '기본 꺼짐' 선택 사항으로 OEM이 firmware에 구현 선택 가능. 마이크로소프트는 2028년 Windows 버전에서 기본 활성화 예정 — 24H2·25H2에 PQC 인터페이스는 이미 통합돼 있으나 Secure Boot 통합은 커널 수준 개변이라 기존 버전 직접 배포 불가</li>
+      <li><strong>의의</strong> — 부트 신뢰 사슬(펌웨어→부트로더→OS) 전체에 양자내성 서명을 이식하는 작업. 'harvest now, decrypt later' 공격(지금 Collect하고 나중에 해독)에 대한 부트 단계 방어</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>IT지가 12.1 (Windows Latest 11.30 보도) · 마이크로소프트 지원 문서</div>
+  <div class="notes"><p>PQC 전환은 NIST 표준(ML-DSA 등) 기반 — 최근 AI 암호 해독 경보와 같은 맥락의 '선제적 방어'.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Context</div>
+  <h2 class="s-title">구형 PC 이용자의 현실<br>— TPM 없는 기기는 이미 버그에 시달림</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">KB5132061 — TPM 미장치 기기에서 svchost CPU 폭주</div>
+  <div class="blk">
+    <ul>
+      <li><strong>마이크로소프트가 11월 누적 업데이트(KB5132061)부터 인정</strong> — TPM 미장치(또는 일부 서드파티 vTPM 구성) Windows 11 기기에서 svchost 프로세스 CPU 과다 사용 버그. CPU 사용률 이상·부팅/로그인 지연·응답 정지 발생 (NeoWin 12.15 보도, 12.16 마이크로소프트 확인)</li>
+      <li><strong>증상·진단</strong> — 이벤트 뷰어에 KeyPreGenTask 반복 실패+0x80090010/0x80090030 오류. PowerShell 'Get-Tpm'으로 TpmPresent 확인 — False이면 TPM 활성화 권장, 불가 시 KIR(알려진 문제 롤백) 그룹 정책으로 우회</li>
+      <li><strong>추세</strong> — 26H2는 enablement package로 쉬운 업데이트지만 차기 주 버전은 부트 펌웨어까지 요구 수준을 끌어올림. '보안 하드닝과 구형 기기 배제'의 긴장이 커지는 구간</li>
+      <li><strong>조직 관점</strong> — Windows 10 지원 종료(2025.10) 이후 잔존 레거시 fleet이 27H2에서 2차 단절 — 기기 refresh 계획의 시급성 재부각</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>IT지가 12.16 (NeoWin 보도) · 마이크로소프트 공식 로그·문서</div>
+  <div class="notes"><p>TPM 부재 기기에서의 성능 저하 버그까지 확인 — '우회로 살아있는 동안'도 온전한 환경은 아님.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Security Angle</div>
+  <h2 class="s-title">보안 관점 평가<br>— 부트 신뢰의 필수 조건이 된다</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">Rootkit·Bootkit 방어 vs 계획적 노후화 debate</div>
+  <div class="blk">
+    <ul>
+      <li><strong>방어 논리</strong> — 부트 단계 공격(BlackLotus류 UEFI 부트킷)은 OS 재설치로도 제거 불가. Secure Boot 2023 인증서+PQC 서명은 '신뢰할 수 있는 부트 체인'의 최소 조건 — 우회 설치는 곧 이 사슬의 균열을 의미</li>
+      <li><strong>우회 설치의 보안 비용</strong> — TPM·인증서 우회 도구는 ① 서명 검증 미통과 상태 유지 ② 최신 보안 업데이트 차단 ③ 펌웨어 수준 attack surface 확대 — '설치됐다'가 아니라 '방어 밖에서 운영'이라는 관점 전환 필요</li>
+      <li><strong>쟁점</strong> — 보안 하드닝과 전자 폐기의 경계. 마이크로소프트는 "기존 버전은 계속 지원"이라지만 2027~2028년 이행 리듬은 수억 대 scale의 기기 교체 수요 발생 — ESG·전자 폐기물 규제 맥락의 비판 예상</li>
+      <li><strong>국내 시사점</strong> — 공공·교육 기관의 저사양 단말 fleet이 가장 먼저 단절 대상. 2026년 하반기부터 단말 목록 실사(UEFI/인증서/TPM 3항목) 착수 권장</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안 커뮤니티 분석 + 자사 평가</div>
+  <div class="notes"><p>'우회 설치 가능=문제없음'이 아닌 '우회 설치는 부트 신뢰 사슬의 균열' — 보안 부서의 fleet 정책 언어가 필요.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">지금 확인할 것<br>— UEFI·인증서·TPM 3항목 단말 실사</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · IT팀</strong> — 자사 Windows fleet의 부팅 모드 실사: msinfo32 'BIOS 모드'에서 레거시(전통) PC 수 집계. 레거시 기기는 2027년 1월부터 새 버전 업데이트·부팅 불가 — 교체 또는 UEFI 전환(전환 가능 기종) 계획 수립</li>
+      <li><strong>NOW · IT팀</strong> — Secure Boot 인증서 상태 확인: 마이크로소프트 제공 인증서 업데이트 도구로 2023 인증서 설치 여부 점검. 구인증서(2011) only 기기는 부트 보안 업데이트 단계적 상실 — 펌웨어 업데이트 병행</li>
+      <li><strong>오늘(TODAY) · 보안팀</strong> — TPM 우회 설치(Rufus 등) 기기 inventory — TPM 미장치 + 우회 설치 조합은 KB5132061 CPU 버그+서명 검증 우회의 이중 노출. Get-Tpm 점검 포함</li>
+      <li><strong>지속 감시(MON)</strong> — 27H2 발표(2027년 가을 예상)와 요구 사양 확정, 2028년 PQC Secure Boot 기본 활성화 동향, 마이크로소프트의 '기존 버전 지원' 공약 유지 여부, 국내 공공부문 단절 대응 지침</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>3항목(UEFI/2023 인증서/TPM 2.0) fleet 실사가 2026년 하반기 IT 업무의 새 체크리스트가 될 것.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
