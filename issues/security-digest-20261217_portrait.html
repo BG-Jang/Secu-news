@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.17 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 17 (THU)</div>
+  <div class="title-meta">
+    <div><div class="n">보안 벤더 Trend Micro도 피격</div><div class="l">NemesIIS — 일본 파트너 포털, 계정·비밀번호 유출</div></div>
+    <div><div class="n">SAP CVSS 10.0 KEV 등재</div><div class="l">비밀번호 없는 임의 사용자 로그인 — 시한 12/19</div></div>
+    <div><div class="n">미 3대 보험사 연쇄 침해</div><div class="l">MetLife·Athene·Allstate — Allstate는 'AI 공격' 공식 지목</div></div>
+  </div>
+  <div class="title-foot">BleepingComputer·SecurityWeek·The Hacker News·보안뉴스·watchTowr 종합</div>
+  <div class="notes"><p>2026년 12월 17일 목요일 일일 정보보안 뉴스 다이제스트. 12월 2주차 문서에 누적 기록. Trend Micro 피격, Redis 계정 탈취, SAP 10.0, 보험사 연쇄, 개인정보위 증원을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">보안 기업 Trend Micro도 NemesIIS 피격<br>일본 파트너 포털 계정 정보 유출</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">성명·이메일·비밀번호 유출 — 벤더 포털도 표적</div>
+  <div class="blk">
+    <ul>
+      <li><strong>글로벌 보안 벤더 트렌드마이크로(Trend Micro)가 NemesIIS(CVE-2026-142748) 공격으로 일본 리전 리소스 서버(파트너 포털) 침해</strong> — 고객·파트너의 성명, 회사명, 이메일, 사용자명, 로그인 비밀번호 유출 공지 (15~16일, BleepingComputer·SecurityWeek)</li>
+      <li><strong>제품·서비스 자체에는 영향 없다지만</strong> — 탈취 비밀번호의 암호화·해시 여부와 정확한 피해 규모는 미공개. '보안을 파는 회사'의 파트너 포털조차 패치 공개 직후 AI 자동화(ARTEX 등) 가속 스캐닝의 표적</li>
+      <li><strong>교훈</strong> — 외부 노출 IIS 서버의 즉각 패치와 함께 파트너 계정 비밀번호 전면 초기화·MFA 강제가 시급. 벤더 신뢰가 곧 공격면이 되는 시점</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·SecurityWeek·Trend Micro 공지 (2026.12.15~16)</div>
+  <div class="notes"><p>NemesIIS 표적이 '일반 기업'을 넘어 보안 벤더 스스로로 확장 — 공급망 1급 표적으로 전환.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Redis 엔지니어 2명 GitHub 계정 탈취<br>리눅스 패키지 서명 키 표적</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">공급망 — 코드보다 배포 파이프라인을 노리다</div>
+  <div class="blk">
+    <ul>
+      <li><strong>레디스(Redis)가 16일 공식 성명</strong> — 소속 엔지니어 2명의 GitHub 계정 탈취로 리눅스 패키지 서명 키(Linux package-signing key) 탈취를 노린 공급망 공격 시도 확인 (The Hacker News)</li>
+      <li><strong>GitHub 감사 결과</strong> — 공격 시간대 Terraform 프로바이더 리포지토리에 악성 워크플로 푸시는 없었으나, 릴리스 v2.21.0 소스·빌드 기록 대조와 임시 브랜치 활동 조사 진행 중</li>
+      <li><strong>패턴</strong> — 최근 Bex GitHub App 탈취와 마찬가지로 공격자가 코드 자체가 아니라 CI/CD 서명 키·배포 파이프라인을 직접 표적. 서명 키하나 뚫리면 '진짜 벤더가 배포한' 악성 패키지가 전 세계로 퍼짐</li>
+      <li><strong>대응</strong> — 메인테이너 계정 하드웨어 보안키(FIDO2) 의무화+OIDC 기반 단기 서명 토큰 전환 필수</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Redis 성명 (2026.12.16)</div>
+  <div class="notes"><p>'서명 키=신뢰의 root' — 키 유출은 코드 감사만으로는 catch 불가. HSM·단기 토큰 전환이 근본 해법.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">SAP CVSS 10.0 KEV 등재 (시한 12/1)<br>24년 잠복 'Oracle24Shell'도 수정</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">비밀번호 없는 로그인 — SAP Note 3849308</div>
+  <div class="blk">
+    <ul>
+      <li><strong>SAP NetWeaver AS ABAP 암호화 서명 검증 오류(CVE-2026-120017, CVSS 10.0)</strong> — 비밀번호나 IdP 계정 없이 SAML 로그온 엔드포인트에 접근, 기존 사용자명만으로 임의 사용자 로그인 가능. CISA가 16일 KEV 등재+12월 19일 패치 시한 (watchTowr)</li>
+      <li><strong>FortiWeb 경로 탐색 인증 우회(CVE-2026-142383)</strong> — 공격자가 관리자 계정을 심고 TLS 키·저장 자격증명 탈취해 내부 확산. CISA는 VMware vCenter·VMware Tools(랜섬웨어 악용)·ONLYOFFICE Workspace 실제 악용도 경고</li>
+      <li><strong>Oracle24Shell(CVE-2026-127507, CVSS 9.8)</strong> — 오라클 12월 CSPU(305개 패치·797개 CVE)에서 수정. 24년간 잠복했던 Oracle Database XML DB(XDB) 비인증 RCE (19c·21c·23x 영향)</li>
+      <li><strong>공통점</strong> — ERP·DB·가상화·WAF 등 기업 핵심 기간망 전반에서 치명적 취약점 동시 폭발. 패치 우선순위 재조정 시점</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>watchTowr·SecurityWeek·BleepingComputer (2026.12.16)</div>
+  <div class="notes"><p>SAP 10.0은 '인증 체제 자체의 붕괴' — SAML 검증 오류는 IdP를 경유하는 모든 접근 통제를 무력화. 12/19 시한 준수 필수.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">미 3대 보험사 연쇄 침해<br>스페인 결제망 Redsys 50만 카드 노출</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Allstate 'AI 기반 사이버 공격' 공식 지목</div>
+  <div class="blk">
+    <ul>
+      <li><strong>미국 대형 보험사 3사가 이번 주 나란히 침해 공개</strong> — MetLife(미국 단체보험 포털 침해로 일부 시스템 중단), Athene(데이터 노출), Allstate(11월 중순부터 이어진 서비스 장애 원인으로 "AI 기반 사이버 공격" 공식 지목) (BleepingComputer·SecurityWeek)</li>
+      <li><strong>스페인 최대 결제 처리사 Redsys</strong> — 이커머스 결제 게이트웨이 침해로 결제 카드 50만 장 정보 노출 (BleepingComputer)</li>
+      <li><strong>공통 구조</strong> — 보험·결제망 등 대규모 금융·신원 데이터를 보유한 허브 기관이 AI 자동화 공격과 게이트웨이 침투의 집중 표적. '허브 하나 뚫림=수백 개 금융사 영향'의 연쇄 구조</li>
+      <li><strong>대응</strong> — 2차 부정결제·신원도용 모니터링과 AI 기반 이상 행위 탐지 투자 불가피. 카드 재발급 대응 계획 사전 수립</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek·BleepingComputer (2026.12.15~17)</div>
+  <div class="notes"><p>Allstate의 'AI 공격' 공식 지목은 업계 첫 사례급 — AI 자율 공격이 Fortune 500급 기업 공시 사유가 된 시점.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Policy</div>
+  <h2 class="s-title">개인정보위 조사 인력 43.2% 증원<br>금보원 20개 사 조기 관제 착수</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">37명→53명 — 16일 입법예고, 연내 의결 목표</div>
+  <div class="blk">
+    <ul>
+      <li><strong>개인정보보호위원회가 유출 신고 폭증에 대응</strong> — 유출 조사 전담 인력 37명→53명(16명, 43.2% 증원: 신규 정원 14명+내부 재배치 2명) 직제 개정안 16일 입법예고, 연내 국무회의 의결 목표 (보안뉴스)</li>
+      <li><strong>금융보안원도 같은 날</strong> — 중소 금융사 3단계 지원 설명회 열고 시급성 높은 약 20개사에 이달 중 관제 시스템 조기 구축 (보안뉴스)</li>
+      <li><strong>전환점</strong> — 사후 조사 역량 확대(개인정보위)와 취약 현장 직접 지원(금보원)이 동시에 가동. '처벌 중심'에서 '선제 지원+신속 조사'로 정책 축 이동</li>
+      <li><strong>의의</strong> — NHN·기아샵·숭실대 연쇄 이후 2주 만에 제도화 가속. 조사 역력 확대는 사고통지 지연(기아샵 7일) 같은 고질 병목의 해소가 기대</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (2026.12.16)</div>
+  <div class="notes"><p>유출 사고 '발견-조사-시정' 주기가 빨라지는 만큼, 사고 발생 조직의 통지 SLA 준수 압력도 함께 커질 전망.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">Trend Micro 피격이 말해 주는 것<br>— '보안 벤더'가 1급 표적이 된 이유</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">공급망 2단계 — 벤더 포털→고객사</div>
+  <div class="blk">
+    <ul>
+      <li><strong>표적 선별 로직</strong> — AI 자동화 스캐너(ARTEX 등)는 'IIS+미패치' 조건만 있으면 중요도 구분 없이 표적화. 보안 벤더 포털은 ① 외부 노출 ② 고객·파트너 계정 집결체 ③ 신뢰 기반 — 3박자가 갖춰진 최적의 표적</li>
+      <li><strong>2단계 연쇄 구조</strong> — 벤더 포털 유출(성명·이메일·비밀번호)은 고객사 대상 정교한 피싱의 재료. 1차 침해(벤더)가 2차 침해(고객사)의 진원지가 되는 공급망 2단계 체인</li>
+      <li><strong>미공개 항목의 리스크</strong> — 비밀번호 암호화·해시 여부 미공개는 이용자에게 '즉시 비밀번호 변경' 권유의 근거. 해시더라도 재사용 패턴 노출 위험</li>
+      <li><strong>조직 대응</strong> — ① 보안 벤더·SaaS 파트너 포털의 패치 상태 분기 관리 ② 벤더 계정 비밀번호 주기 강제 변경+MFA ③ 벤더 사고 통지 시 즉각 자격증명 회전 절차 보유</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·SecurityWeek + 자사 공급망 보안 분석</div>
+  <div class="notes"><p>'보안을 파는 회사도 뚫린다' — 벤더 선별 실사/vendor security assessment에 포털 패치 상태를 명시적 항목으로.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">엔터프라이즈 핵심망 동시 경보<br>SAP 10.0·Oracle24Shell·FortiWeb 대응 지도</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">패치 우선순위 — 시한(12/19)·영향 범위·악용 여부</div>
+  <div class="blk">
+    <ul>
+      <li><strong>최우선 (시한 있음)</strong> — SAP NetWeaver CVE-2026-120017(10.0): KEV 등재+12/19 시한. 비밀번호 없는 임의 로그인 가능 — SAML 엔드포인트 외부 노출 즉시 차단+Note 3849308 패치</li>
+      <li><strong>즉각 (악용 확인)</strong> — FortiWeb CVE-2026-142383(관리자 계정 심기+TLS 키 탈취), VMware vCenter·Tools(랜섬웨어), ONLYOFFICE Workspace. 관리 콘솔 인터넷 노출 여부 즉시 점검</li>
+      <li><strong>계획 (잠복해결)</strong> — Oracle24Shell CVE-2026-127507(9.8): 24년 잠복 후 공개. XDB 사용 여부(19c·21c·23x) 확인+12월 CSPU(797개 CVE) 일괄 적용. 장기 미패치 DB가 최다 표적</li>
+      <li><strong>공통 원칙</strong> — 'CVSS 점수'가 아니라 '시한+악용 확인+노출 여부' 3축으로 우선순위를. KEV 등재=연방 시한, 비인증 RCE=즉시, 잠복 공개=계획 패치</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>CISA KEV·watchTowr·SecurityWeek 종합</div>
+  <div class="notes"><p>SAP·Oracle·VMware·FortiWeb 동시 폭발 — '핵심 기간망은 통째로 검증'하는 분기 패치 감사 주기 권장.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>SAP 12/19 시한, Trend Micro 계정 초기화, Redsys 카드 확인</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>지금(NOW) · SAP NetWeaver 운영 조직</strong> — CVE-2026-120017 패치(SAP Note 3849308) 12/19 시한 내 적용, SAML 로그온 엔드포인트 외부 노출 즉시 차단. 미적용 시 임의 사용자 로그인 가능</li>
+      <li><strong>지금(NOW) · Trend Micro 이용 조직</strong> — 일본 리전 파트너 포털 계정 비밀번호 즉시 변경+MFA 재확인. 유출된 성명·이메일 활용한 피싱 주의 안내</li>
+      <li><strong>오늘(TODAY) · Redsys 결제 이용 조직</strong> — 결제 카드 50만 장 노출 대응: 자사 가맹점 결제 카드 재발급 계획 확인, 2차 부정결제 모니터링 강화. Allstate·MetLife 이용 직원 피해 확인</li>
+      <li><strong>지속 감시(MON)</strong> — Redis v2.21.0 빌드 검증 결과, Oracle CSPU 적용 현황, FortiWeb·VMware 추가 악용 동향, 개인정보위 직제 개정안 국무회의 의결, 금보원 20개 사 관제 구축 결과</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>SAP 10.0이 최우선 — 시한(12/19)이 있는 유일한 KEV. 주말 전 패치 완료 권장.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
