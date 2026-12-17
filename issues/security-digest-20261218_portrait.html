@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.18 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 18 (FRI)</div>
+  <div class="title-meta">
+    <div><div class="n">PHP 20년 잠복 RCE 2건</div><div class="l">mod_php UAF — 비인증 원격 실행, 15개 취약점 패치</div></div>
+    <div><div class="n">구글 '제미나이 티타늄' 공개</div><div class="l">방어 특화 AI — 신뢰 조직 한정 제공</div></div>
+    <div><div class="n">Hostile Harbor 18초 계정 장악</div><div class="l">AitM 자동화 — 265개 조직 2,890건 로그인 탈취</div></div>
+  </div>
+  <div class="title-foot">BleepingComputer·Dynatrace·The Hacker News·보안뉴스·CEO경제신문 종합</div>
+  <div class="notes"><p>2026년 12월 18일 금요일 일일 정보보안 뉴스 다이제스트. 12월 2주차 문서에 누적 기록. PHP RCE, 제미나이 티타늄, DOJ 피격, Hostile Harbor, 공급망 1위를 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">PHP 20년 잠복 RCE 2건<br>— mod_php UAF 결함, 비인증 원격 실행</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-151113·150630 (CVSS 9.2) — 15개 취약점 패치</div>
+  <div class="blk">
+    <ul>
+      <li><strong>PHP 프로젝트가 12월 17일(현지시간) 총 15개 취약점(치명적 등급 5건: CVSS v4.0 9.2~9.3)을 수정한 보안 릴리스 배포</strong> — 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 (Dynatrace)</li>
+      <li><strong>핵심 결함: Apache 모듈(mod_php/apache2handler)의 UAF 메모리 손상 2건</strong> — CVE-2026-151113은 Apache가 내부 리다이렉트(400 Bad Request 등) 처리 시 첫 번째 요청이 참조 중인 메모리를 두 번째 요청이 해제하는 결함. 비인증 공격자가 조작된 업로드 요청 1회만으로 워커 크래시 또는 원격 명령 실행(RCE) 가능. CVE-2026-150630은 virtual()/SSI로 포함된 스크립트 중단 시 메모리 오염 유발</li>
+      <li><strong>20년 이상 잠복</strong> — PHP 4.3~5.0 시절부터 존재해 온 버그. PHP-FPM·CGI 환경은 영향받지 않음</li>
+      <li><strong>추가 취약점</strong> — MySQL gb18030 SQL 인젝션(CVE-2026-151070), 레거시 멀티바이트 로캘 명령 주입(CVE-2026-128988), OPcache JIT 결함(CVE-2026-150691) 함께 수정</li>
+      <li><strong>대응</strong> — 산업제어망(SCADA/HMI) 웹 포털과 노후 어플라이언스에 mod_php 레거시 서버가 광범위하게 남아 있음 → 즉각 패치+장기적으로는 PHP-FPM 전환 및 지원 종료 버전(8.1 이하) 퇴출 필수</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Dynatrace·BleepingComputer·RedTiger Security (2026.12.17)</div>
+  <div class="notes"><p>UAF는 '해제된 메모리를 참조'하는 고전적 패턴 — 20년 잠복은 코드 감사 부재의 산물. 오픈소스 유지보수 리스크 재확인.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">구글 방어 특화 AI '제미나이 티타늄'<br>신뢰 조직 한정 제공 공개</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">15분 만에 클라우드 허점 뚫은 공격형 AI에 대응</div>
+  <div class="blk">
+    <ul>
+      <li><strong>구글이 12월 16일(현지시간) 사이버 방어 업무에 특화된 AI 모델 '제미나이 티타늄(Gemini Titanium)' 발표</strong> (보안뉴스) — 취약점 탐색·패치, 모의 해킹, 악성코드 분석, 보안 관제 지원 수행</li>
+      <li><strong>이중용도(Dual-use) 악용 위험 통제</strong> — 일반 공개가 아닌 기반시설 운영사, 동맹국 정부 등 심사를 통과한 조직에만 제한적 제공. 공격 AI(ARTEX류)에 맞서 폐쇄형·신뢰 기반 방어 AI 구도로 재편</li>
+      <li><strong>배경</strong> — 크로미엄에서 새 취약점 140개·제로데이 100여 개가 발견된 흐름과 맞물려 AI 보안 생태계의 경쟁이 본격화</li>
+      <li><strong>시사점</strong> — 'AI로 AI를 막는다'는 접근의 공식화. 공격 측 ARTEX(13시간 미 정부 81대) vs 방어 측 티타늄(심사 통과 조직 한정)의 속도전 구도</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (2026.12.16)</div>
+  <div class="notes"><p>오픈소스 취약점이 'AI 탐지→AI 패치' 사이클로 순환하는 시점 — 개방형 생태계의 보안 비용이 재평가되는 중.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">미 법무부 비상경보시스템 NemesIIS 피격<br>연방 통신망 노출 정황</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">AI 동원 13시간 침투 — NASA·에너지부와 동시</div>
+  <div class="blk">
+    <ul>
+      <li><strong>미 법무부(DOJ)가 16일(현지시간) 노후 시스템에 대한 사이버 공격을 조사 중이라고 공식 확인</strong> — 이스라엘 보안업체 갬빗시큐리티 분석에 따르면 공격자는 AI를 동원해 NemesIIS(CVE-2026-142748)를 공략, 약 13시간 만에 NASA·에너지부와 함께 정부 서버들을 강타</li>
+      <li><strong>피해 범위</strong> — 법무부 비상경보(위기통신) 플랫폼 데이터베이스에 침투해 연방 법집행기관 및 공무원들의 전화번호와 문자 통신 내용에 접근한 정황 포착</li>
+      <li><strong>복구 지연</strong> — 피해 서버는 12월 13일 기준 여전히 오프라인 상태. 국가 위기 대응 통신망조차 노후 IIS 인프라 위에서 구동되다 AI 자동화 공격의 표적이 됨</li>
+      <li><strong>대응</strong> — 비핵심·노후 서버의 즉각적 폐기 및 공격 표면 축소 시급. ARTEX가 정부 표적을 우선 공략하는 패턴이 다시 입증</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>CEO경제신문 (2026.12.16)</div>
+  <div class="notes"><p>'공공 인프라=안전' 가정의 붕괴 — 정부망도 AI 공격의 '저비용 고효율' 표적으로 전환.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Hostile Harbor 피싱 키트<br>18초 만에 M365 계정 장악</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">AitM 자동화 — 2,890건 이상 로그인 탈취</div>
+  <div class="blk">
+    <ul>
+      <li><strong>MDR 기업 Huntress가 지난 9월 탐지(2월부터 활동 추정)한 AitM 피싱 키트 Hostile Harbor</strong>가 265개 파트너 조직의 286개 계정에서 2,890건 이상의 성공적 로그인을 발생시켰음을 공개 (BleepingComputer, The Hacker News)</li>
+      <li><strong>공격 메커니즘</strong> — 기존 RedLogin 인프라와 중첩되면서도 스크립트 기반 자동화로 진화. 피해자가 자격증명과 MFA를 통과하는 순간부터 단 18초 만에 지속성 접근 권한을 심음</li>
+      <li><strong>전통적 방어의 한계</strong> — SMS/TOTP MFA는 초 단위로 무력화. FIDO2 패스키 등 피싱 저항형 인증과 이상 세션 토큰 즉각 회수 체계로 전환해야</li>
+      <li><strong>공급망 관점</strong> — '파트너 조직' 대상 공격은 공급망 침투의 표준 경로. 엠로클라우드 사례(공급사 정보 유출→거래처 사칭)와 동일한 구조</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Huntress·BleepingComputer·The Hacker News (2026.12.17)</div>
+  <div class="notes"><p>18초는 '인간 반응 시간'보다 빠른 기계적 우월성 — MFA를 '인증'이 아니라 '지연 장치'로 봐야 하는 시대.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">2026년 국내 침해사고 결산<br>1위는 '공급망 침해' — AI 시대 기본 보안 강조</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">최재호 SK쉴더스: "AI가 대응 속도의 격차를 벌린다"</div>
+  <div class="blk">
+    <ul>
+      <li><strong>보안뉴스가 SK쉴더스 분석과 함께 2026년 주요 침해사고 결산</strong> — 외부 솔루션·클라우드 하나가 뚫려 수십 개 기업이 동시에 피해를 입는 '공급망 침해'가 올해 사고 유형 1위 (보안뉴스)</li>
+      <li><strong>최재호 SK쉴더스 사이버기술센터장 진단</strong> — 웹 취약점·접근통제 미흡·인증정보 노출 등 기본 보안 허점이 AI 자동화와 결합해 대응 속도의 격차를 벌리고 있음</li>
+      <li><strong>권고</strong> — 상시 취약점 점검과 침해 시 신속히 복구하는 사이버 회복력(Cyber Resilience) 내재화</li>
+      <li><strong>연쇄 사례</strong> — NHN클라우드→페이코→기아샵→숭실대→엠로클라우드→현대카드→예탁결제원→알뜰폰→우리은행. 10월 이후 금융권·공공·교육을 가리지 않은 '외곽 시스템 표적화' 흐름이 결산 데이터로 확인</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (2026.12.18)</div>
+  <div class="notes"><p>'해킹 도미노'는 이제 예외가 아니라 기본값 — 공급망 실사와 다층 방어가 조직의 새 생존 조건.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">PHP UAF 결함의 20년 역사<br>— 잠복 코드가 부른 연쇄 사고</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">동일 코드베이스의 반복 재발 패턴</div>
+  <div class="blk">
+    <ul>
+      <li><strong>UAF(Use-After-Free)의 본질</strong> — 메모리 해제 후에도 참조를 유지하는 고전적 결함. PHP 4.3.4(2003)에서 유래한 CVE-2026-150630은 virtual()/SSI 스크립트 중단 시 오염되는 메모리를 재사용하면서 RCE로 연결</li>
+      <li><strong>감사 공백의 실증</strong> — NemesIIS(2026년 발견)와 달리 PHP UAF는 20년째 미발견. 기존 도구(정적 분석·페이로더)가 '의도된 경로'만 검사하는 한, '예상하지 못한 리다이렉트 조합'은 놓치기 쉬움</li>
+      <li><strong>레거시 포털의 리스크</strong> — SCADA/HMI 웹 포털은 수천 대의 mod_php 서버가 구동 중. 신규 기능 추가가 어려운 환경에서 '패치 없이 동작'이 기본 전제 → AI 공격의 최적 표적</li>
+      <li><strong>교훈</strong> — 오픈소스 보안은 '유지보수 인력'이 아니라 '감사 자동화'로 해결. AI 기반 코드 감사(티타늄류) 도입이 현실적인 대안</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>RedTiger Security·Dynatrace 종합 분석</div>
+  <div class="notes"><p>'20년 잠복'은 우연이 아니라 구조적 문제 — 자동 감사 없는 오픈소스는 '미래의 NemesIIS'를 품고 있다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">18초 AitM 공격의 설계<br>— MFA 우회를 '속도'로 압도하다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">기존 방어 체계의 시간적 한계</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공격 타임라인</strong> — 자격증명 입력(1초) → MFA 통과(1초) → 세션 토큰 가로채기(0.5초) → 지속성 권한 심기(15.5초) = 총 18초. 인간이 '위험 신호'를 인지하기 전에 완료되는 기계적 우월성</li>
+      <li><strong>RedLogin 중첩 전략</strong> — 기존 피싱 인프라(RedLogin)와 결합해 '신뢰 경로' 유지. 공격자가 '합법적 서비스 이용 중'이라는 착각을 유도하는 정교한 설계</li>
+      <li><strong>방어 전환점</strong> — SMS/TOTP는 '지연'은 주지만 '차단'은 못 함. FIDO2 패스키(피싱 저항) + 세션 토큰 회수 자동화 + 다중 채널 이상 탐지가 3중 방어</li>
+      <li><strong>조직 관점</strong> — '파트너 조직' 공격 패턴은 공급망 침투의 표준.엠로클라우드(공급사 정보) → 거래처 사칭(BEC) → 내부망 확산의 3단 구조가 반복되고 있음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Huntress 보고서 + 자사 분석</div>
+  <div class="notes"><p>AI 시대의 MFA 재정의 — '인증'이 아니라 '시간 지연 장치'로 봐야 할 때. 다음 단계는 '속도 자체를 막는' 구조적 통제.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 확인할 것 —<br>PHP 버전 확인, FIDO2 전환, 공급망 감사</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · PHP 운영 조직</strong> — 8.1 이하 지원 종료 버전 사용 여부 확인 → PHP-FPM 전환 또는 최신 버전(8.6.1) 패치. 모드가 Apache2handler면 즉시 업그레이드</li>
+      <li><strong>NOW · 보안팀</strong> — M365 사용자 FIDO2 패스키 등록 현황 점검, 세션 토큰 회수 자동화 스크립트 도입. AitM 탐지 규칙(18초 이내 연속 로그인) 추가</li>
+      <li><strong>오늘(TODAY) · 공급망 관리팀</strong> — 자사 외부 솔루션(제휴·포털·클라우드) 목록 감사. 12월 사고 유형 1위인 '공급망 침해'에 대비해 다층 방어(WAF+IDS+계정 정책) 적용 여부 확인</li>
+      <li><strong>지속 감시(MON)</strong> — DOJ 복구 진행, 티타늄 심사 신청 동향, PHP 8.6.1 이후 릴리스, SK쉴더스 결산 보고서 후속(회복력 내재화 사례), 우리은행 보상 기준 발표</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>공급망 감사 우선 — 외부 솔루션 하나가 연쇄 사고의 시발점이 된 사례가 2주 내 8건 이상. 12월 3주차에도 동일 흐름 이어질 가능성 높음.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
