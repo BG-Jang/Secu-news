@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.17 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">우리은행 제휴서비스 시스템 해킹<br>— AI 공격으로 1만 4,175건 유출</h1>
+  <div class="title-date">2026. 12. 17 (THU)</div>
+  <div class="title-meta">
+    <div><div class="n">1만 4,175건 유출 — 직원 13,437+신청인 738</div><div class="l">성명·ID·전화번호·이메일 — 주민번호·금융정보 제외</div></div>
+    <div><div class="n">AI 해킹, 남미·유럽 IP 관여</div><div class="l">뱅킹 시스템이 아닌 '외부 제휴서비스 신청 시스템'이 표적</div></div>
+    <div><div class="n">시스템 폐쇄·점검, 보상 예정</div><div class="l">16일 밤 최초 보도 → 17일 오전 공식 확인, 2차 피해는 현재까지 없음</div></div>
+  </div>
+  <div class="title-foot">연합뉴스(종합)·서울신문·한국경제·중앙일보·한경닷컴 보도 종합 — 2026.12.16~17</div>
+  <div class="notes"><p>2026년 12월 17일 목요일. 축: 우리은행 제휴서비스 신청 시스템 AI 해킹 — 10월 이후 이어진 금융권 해킹 도미노의 시중은행 확산 사례.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Overview</div>
+  <h2 class="s-title">무엇이 터졌나<br>— '제휴서비스 신청 시스템'이라는 측문</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">1만 4,175건 — 성명·ID·전화번호·이메일</div>
+  <div class="blk">
+    <ul>
+      <li><strong>17일 금융권 확인</strong> — 우리은행의 제휴서비스 신청 시스템이 해킹돼 제휴서비스 신청인 738건, 은행 직원 1만 3,437건 등 총 1만 4,175건의 개인정보 유출. 유출 항목은 성명·사용자 ID·전화번호·이메일 주소 — 주민등록번호·금융정보는 유출되지 않음</li>
+      <li><strong>표적의 성격</strong> — 은행 내 뱅킹 시스템이 아닌 '외부 제휴서비스 신청 시스템'. 은행 고객이 아닌 제휴서비스 신청 업체 관계자가 피해자 — 그러나 직원 1만 3천여 건이 포함됐다는 점이 핵심</li>
+      <li><strong>AI 해킹으로 파악</strong> — 앞선 금융권 해킹 사례와 마찬가지로 AI 기술이 활용된 것으로 파악. 공격에 사용된 IP는 남미와 유럽 소재 — IP 위장·분산 공격 정황</li>
+      <li><strong>시계열</strong> — 16일 20시 08분 중앙일보 속보 최초 보도 → 17일 13시 연합뉴스 종합(공식 확인). 우리은행은 해당 시스템 폐쇄+외부 접속 시스템 전반 점검 중, 피해 당사자 안내메일 발송+추후 보상 예정, 현재까지 2차 피해 없음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스·서울신문·한국경제·중앙일보 (2026.12.16~17)</div>
+  <div class="notes"><p>'제휴서비스 신청 시스템'은 은행 핵심망과 분리된 외곽 시스템 — 그러나 직원 계정 정보가여기에 있어 외곽≠무해.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Context</div>
+  <h2 class="s-title">10월 이후 금융권 도미노의<br>시중은행 확산 지점</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">우리은행도 '10월 시도' 있었으나 IPS 차단 발표</div>
+  <div class="blk">
+    <ul>
+      <li><strong>10월부터 주요 시중은행 등 금융권 전반에서 해킹 사태 지속</strong> — 우리은행은 당시 외부 비인가자의 해킹 시도가 있었으나 자체 침입 방지 시스템(IPS)이 정상 작동해 유출 피해는 없다고 밝힌 바 있음. 2개월 만의 재시도에 뚫린 셈</li>
+      <li><strong>연쇄 계보</strong> — NHN클라우드(11/29 침입) → 페이코 606만 → 기아샵 90만 → 숭실대 → 엠로클라우드 → 현대카드 80만 → 예탁결제원 → 알뜰폰 21개사 점검 → 그리고 시중은행(우리은행). '외곽 시스템→핵심→계열사→고객사'의 침투 지점이 계속 이동</li>
+      <li><strong>정책 대응과 đồng time</strong> — 금융위 '선 계좌동결'·망분리 상시 완화, 금융감독원 '디지털금융보안국' 신설 추진, 개인정보위 조사 인력 43.2% 증원 입법예고 — 사고가 정책을 밀어 올리는 속도</li>
+      <li><strong>AI 공격의 보편화</strong> — 금융보안원 '침투→유출 30분' 경고, 미 17개 주 실업급여 AI 공격, Allstate 'AI 공격' 공시가 이어지는 가운데 국내 시중은행으로 확산</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스·보안뉴스 종합 (2026.12)</div>
+  <div class="notes"><p>'IPS가 막았다'는 발표 2개월 만의 재시도 침투 — 일회성 방어가 아니라 상시 가정을 전제로 한 재설계가 필요한 국면.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">유출 데이터의 실제 위험<br>— '사소한 정보'가 표적의 재료가 된다</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">성명+전화+이메일+ID = 정밀 피싱 4종 세트</div>
+  <div class="blk">
+    <ul>
+      <li><strong>'주민번호·금융정보 제외'의 안일한 해석 경계</strong> — 성명+사용자 ID+전화번호+이메일 4종은 보이스피싱·스미싱·계정 탈취의 정확도를 결정하는 핵심 조합. '돈이 직접 대응하지 않는다'는 기준이 아니라 '어떤 사기에 쓰이는가'로 봐야</li>
+      <li><strong>직원 13,437건의 추가 위험</strong> — 은행 직원 개인정보 유출은 ① 금융사칭 보이스피싱의 '내부자 목록'으로 악용 ② 직원 계정credential 재사용 공격의 표적 ③ 제3자(제휴사) 사칭의 신뢰 재료 — 고객 유출보다 2차 피해 경로가 넓음</li>
+      <li><strong>제휴사 738건의 공급망 의미</strong> — 제휴서비스 신청 업체 관계자 정보는 B2B 사기(BEC)의 재료. 엠로클라우드 사례처럼 '거래처 사칭 계좌 변경' 시도의 진원지가 될 수 있음</li>
+      <li><strong>2차 피해 대응</strong> — 우리은행의 안내메일+보상 예정은 기본이나, 당사자는 ① '우리은행을 사칭하는 전화/메일' 주의 ② 안내메일의 발신 도메인 확인 ③ 금융사칭 보이스피싱(계좌 증빙·잔고 조회 사칭) 각별 경계</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>유출 항목 분석 + 자사 보안 평가</div>
+  <div class="notes"><p>'무엇이 빠졌나'가 아니라 '무엇으로 쓰이는가' — 유출 데이터의 위험은 조합과 경로에서 나온다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">AI 해킹의 시그니처<br>— 남미·유럽 IP와 '분산 표적화'</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">IP 위장·분산 — 기존 차단 체계의 한계</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공격 경로 정황</strong> — 남미·유럽 소재 IP 사용. 단일 출처가 아닌 분산 IP는 ① IP 기반 차단(화이트리스트/블랙리스트) 무력화 ②geographic 추적 불가 ③ 다수 국가 경유 포렌식 난항 — 기존 perimeter 방어 모델의 전제를 흔들음</li>
+      <li><strong>AI 활용의 의미</strong> — 'AI 기술이 활용된 것으로 파악'된 금융권 사고는 ARTEX(13시간 미 정부 81대), 페이코 관련 아르텍스 흔적, 금융보안원 '30분 풀체인'과 같은 맥락. 취약점 스캐닝→활용→데이터 반출까지 AI가 단축</li>
+      <li><strong>외곽 시스템의 재정의</strong> — '제휴 신청 시스템'은 과거에는저위험 부속품이었으나, AI 공격의 저비용화로 '누구나 빠르게 뚫을 수 있는 진입로'로 격상. 외곽 시스템도 핵심망과 같은 보안 기준(패치 주기·WAF·IDS·계정 관리)이 요구됨</li>
+      <li><strong>차단 실패의 교훈</strong> — 10월에는 IPS가 막았으나 12월에는 뚫림. '차단 도구 존재'와 '차단 효과'는 다르다 — AI는 시뮬레이션으로 방어를 우회하는 경로를 찾아</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스 보도 정황 + 자사 분석</div>
+  <div class="notes"><p>'어제 막았으니 오늘도 막는다'는 가정이 깨진 사례 — 외곽 시스템 방어를 분기 단위로 재검증할 것.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Implication</div>
+  <h2 class="s-title">금융권 보안 거버넌스 시험대<br>— 보상 예정·점검 중 그 다음</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">금감원 현장점검·금융위 대책의 다음 테스트</div>
+  <div class="blk">
+    <ul>
+      <li><strong>기관 대응 점검</strong> — 금감원은 현대카드(80만 건)·예탁결제원에 이어 우리은행까지 현장점검 라인에. 금융위 '중소 금융사 보안강화 대책'(MFA·IP 화이트리스트·선 계좌동결)은 중소 금융사 대상이지만, 시중은행 외곽 시스템 사고는 '대형행도 외곽은 비어있다'는 인상 — 대책 범위 재논의 가능성</li>
+      <li><strong>보상의 의미</strong> — '추후 피해 보상 예정' 발표는 이례적. 과거 금융사고 보상 범위 논란(개인정보 유출만으로는 손해액 입증 곤란)을 의식한 선제표명 → 선제적표명 읽히나, 실제 보상 기준·범위는 미정</li>
+      <li><strong>공시 의무 이슈</strong> — 16일 밤매체 보도 → 17일 오전 공식 확인. 은폐는 아니나 '보도 선행 확인' 구조는 정보보호법상 사고 통지 의무(72시간) 대응 태도와 무관치 않음 — 향후 공식 발표 시계열 검증 대상</li>
+      <li><strong>industry 신호</strong> — 10월 이후 3개월간 금융권 사고 8건 이상. '개별 사고 대응'에서 '업권 차원 AI 공격 방어'로 전환하지 않으면 연쇄는 계속될 것</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보도 종합 + 자사 거버넌스 평가</div>
+  <div class="notes"><p>시중은행 외곽 시스템 사고는 '우리은행 하나 문제'가 아니라 업권 전체의 외곽 방어 기준 문제를 드러냄.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">확인할 것 —<br>직원 계정 점검, 제휴사 통지, 2차 피싱 대비</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 우리은행 거래·제휴 조직</strong> — 안내메일 도착 시 발신 도메인 확인 후 진행. '우리은행을 사칭하는 전화·문자'(유출 정보 언급형)는 공식 채널로 2차 확인 — 유출된 성명·전화·이메일을 활용한 정밀 피싱예상됨</li>
+      <li><strong>NOW · 금융권 보안팀</strong> — 자사 외곽 시스템(제휴·신청·포털류) 점검: 외부 노출 포트 감사, 계정credential 정책(재사용·공용), AI 스캐너 대응 WAF/IDS 규칙 최신화. '10월에 막혔으니 괜찮다'는 가정 폐기</li>
+      <li><strong>오늘(TODAY) · 제휴사 담당자</strong> — 우리은행 제휴서비스 신청 업체 관계자면 피해 여부 확인+안내메일 회신. 거래처를 사칭한 '제휴 관련 계좌 변경' 요청은 기존 등록 연락처로 교차 확인</li>
+      <li><strong>지속 감시(MON)</strong> — 우리은행 후속(공식 발표문·보상 기준·규제당국 조사), 금감원 현장점검 결과, 금융위 대책 범위 확대 여부, AI 해킹 기법(IOCs) 공유 동향, 2차 피해 발생 여부</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>핵심 체크 — 유출 4종(성명·ID·전화·이메일)은 2차 피싱의 연료. 안내메일을 기화로 한 사칭 시도가 가장 유력한 다음 단계.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
