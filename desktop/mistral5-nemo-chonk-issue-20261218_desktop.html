@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.18 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">NemoChonk 공개 — Mistral 5 Nano·Flash<br>1 GPU·422B로 '가성비 오픈 모델' 시대</h1>
+  <div class="title-date">2026. 12. 18 (FRI)</div>
+  <div class="title-meta">
+    <div><div class="n">Nano 95B (7B 활성) — 1 GPU 구동</div><div class="l">AA Index 35.6, Claude Haiku 5.5보다 1점 높음</div></div>
+    <div><div class="n">Flash 422B (24B 활성) — AA 40.4</div><div class="l">DeepSeek V4.1 Flash와 동급, US 오픈 모델 중 최고</div></div>
+    <div><div class="n">가격: Nano 0.30/Flash 0.60 USD (출력 1M 토큰당)</div><div class="l">수정 MIT 라이선스 — 모델 호스터·대기업만 유료</div></div>
+  </div>
+  <div class="title-foot">mistral.ai 공식 블로그 + SiliconANGLE + Artificial Analysis 종합 (2026.12.17~18)</div>
+  <div class="notes"><p>2026년 12월 18일 금요일. 축: Mistral 5 Nano·Flash(NemoChonk) — NVIDIA·네모트론 동맹과 공동 개발한 '가성비 오픈 AI'의 실증 데이터와 보안 관점 평가.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Overview</div>
+  <h2 class="s-title">Mistral 5 Nano·Flash란<br>— '파운드로 파운드' 최고 오픈 모델</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">95B/422B — 평균 푸리에 모델의 1/10 크기</div>
+  <div class="blk">
+    <ul>
+      <li><strong>파리 기반 Mistral AI가 12월 17일(현지시간) Mistral 5 가족의 첫 두 모델을 공개</strong> — Nano(95B, 7B 활성)와 Flash(422B, 24B 활성). "가중치 대비 역대 최고 오픈 모델"이라 주장 (SiliconANGLE)</li>
+      <li><strong>공통 기술적 특장점</strong> — ① 사이버 방어·취약점 패치 테스트에서 높은 성능 ② 악성 요청에 대한 업계 최고 수준의 거절률 ③ 단일 NVIDIA Hopper GPU(7B) 또는 클라우드 API(OpenRouter/Mistral 플랫폼) 구동 가능</li>
+      <li><strong>협업 구조</strong> — NVIDIA DSX AI Factory 플랫폼에서 Nemotron Coalition과 공동 개발. Mistral과 Nemotron 사전 훈련팀이 프리트레인, Mistral이 포스트트레인을 전담</li>
+      <li><strong>명명 계보</strong> — 'Chonk'은 Mistral Large 4(2026년 10월 공개, 1B 파라미터·52B 활성)의 애칭 'Le Chonk'에서 이어지는 유머러스한 네이밍 관행</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b> Mistral AI 공식 블로그·SiliconANGLE (2026.12.17)</div>
+  <div class="notes"><p>'파운드로 파운드'는 '무게 대비 성능'이라는 직역 — 오픈 모델의 '크기=성능' 공식에 도전하는 포지셔닝.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Benchmark</div>
+  <h2 class="s-title">Artificial Analysis Intelligence Index<br>— Flash 40.4, Nano 35.6으로 오픈 최상위권</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">실세계 지식 업무 종합 평가 — US 오픈 중 Flash 압도</div>
+  <div class="blk">
+    <ul>
+      <li><strong>AA Intelligence Index(실세계 업무 종합 지수)에서 Flash는 40.4점으로 오픈 모델 5위 중 2개 석차(Flash·Nano) 차지</strong> — Nano는 Claude Haiku 5.5(35.6)보다 1점 높음. 지식 업무·코딩·과학·일반 지능을 합친 복합 평가</li>
+      <li><strong>Flash의 포지션</strong> — 90%의 AI 워크로드에 최적화된 '푸리에 지능·속도·비용·신뢰성의 균형'으로, US 제작 오픈 가중 모델 중 최고. 중국 DeepSeek V4.1 Flash·GLM·Qwen과 성능 동급</li>
+      <li><strong>Nano의 차별점</strong> — Mistral Large 4보다 작은 크기에도 15배 이상 빠른 추론 속도. 사이버 방어 테스트에서 높은 거절률(악성 요청 차단)로 '신뢰 가능한 오픈 AI' 이미지 구축</li>
+      <li><strong>코딩 작업 실측</strong> — 자체 모노레포에서 200개 병합 PR을 검증 작업으로 삼은 평가에서 Devstral 2(6%) → Mistral Large 4(60%) → Flash(77%)로 해결률 상승. Flash는 10주 만에 Large 4 대비 개선된 성능</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Artificial Analysis·Mistral 공식 블로그 (2026.12.17)</div>
+  <div class="notes"><p>'77% 해결률'은 실제 개발 워크플로우에서의 효율성을 의미 — 200개 PR은 '검증 불가능한 벤치마크'를 우회한 실전 기준.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Pricing</div>
+  <h2 class="s-title">가격 정책 — Nano 0.30/Flash 0.60 USD<br>수정 MIT 라이선스로 '무료+유료' 이원화</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">출력 1M 토큰당 Nano $0.30 — GPU 1장으로 운영 가능</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Flash: 입력 $0.21 / 캐시 입력 $0.025 / 출력 $0.60 (1M 토큰당)</strong> — Nano: 입력 $0.105 / 캐시 입력 $0.0125 / 출력 $0.30 (1M 토큰당)</li>
+      <li><strong>라이선스 구조</strong> — Mistral Ecosystem Open-Weight 5(수정 MIT). '모델 호스터나 수익을 크게 내는 대기업'만 유료, 일반 사용자와 벤치마크·테스트는 무료</li>
+      <li><strong>배급 경로</strong> — ① Hugging Face에서 가중치 직접 다운로드 ② OpenRouter 경유 API ③ Mistral Vibe(유료 사용자 대상)에서 즉시 사용 ④ Forge(커스텀 모델 최적화)로 IP·민감 데이터 연동</li>
+      <li><strong>경제성 평가</strong> — Darius.wiki 분석: "출력 1M 토큰당 $0.30+단일 GPU는 PandaClaws 같은 콘텐츠 생성 백엔드와 경쟁할 만한 수준" — 온프레미스 고객에게 '자사 데이터센터 적합 모델' 제공</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b> SiliconANGLE·Darius.wiki (2026.12.17~18)</div>
+  <div class="notes"><p>'무료지만 추론 재판매 시 MIT 아님' — 라이선스 조건이 비즈니스 모델에 미치는 영향이 커지는 추세. 계약 검토 필수.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">보안 관점 평가 ①<br>AI 에이전트 거버넌스 연구의 현실화</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">"77% 해결률=검증 루프 설계 능력"의 실증</div>
+  <div class="blk">
+    <ul>
+      <li><strong>앤트로픽 연구와의 연결</strong> — Mistral 5 Flash는 12월 9일 발표된 '멀티 에이전트 거버넌스의 정치경제학' 보고서에서 지적한 '검증 루프' 원칙을 구현한 사례. PR 단위 검증(200개)과 실행-판정 분리(모델 vs 외부 평가)가 핵심</li>
+      <li><strong>공격 표면 축소 전략</strong> — 95B 크기로 단일 GPU 구동 가능한 Nano는 '에이전트 43,000개 시대에 맞는 분산형 아키텍처'를 제공. 7B 활성 파라미터는 Bex 공급망 공격에서 본 '봇 권한 남용' 리스크를 완화</li>
+      <li><strong>보안 테스트 결과</strong> — 악성 요청 거절률 업계 최고는 '프롬프트 인젝션·도구 중독' 방어에 기여. AI 에이전트용 MCP 서버의 22% 오염률(12/16 일일판) 대비 '검증된 신뢰 경로' 확보</li>
+      <li><strong>차별점</strong> — DeepSeek V4.1 Flash와 동급의 성능을 US 오픈 모델 중 최고로 유지. '중국 vs 미국' 오픈 AI 경쟁에서 기술적 우위 주장</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>앤트로픽 보고서 + 자사 보안 분석</div>
+  <div class="notes"><p>보안 팀은 '검증 루프 자동화'에 집중해야 할 시점 — 모델 크기가 아니라 '무엇을 검증했는가'가 결정적.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">보안 관점 평가 ②<br>오픈 가중 + 폐쇄형 API의 하이브리드 전략</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">"IP·민감 데이터 연동은 Forge로" — 데이터 경계 설계</div>
+  <div class="blk">
+    <ul>
+      <li><strong>가중치 공개+API 서비스의 조합</strong> — Nano/Flash는 Hugging Face에서 직접 다운로드 가능하나, API(OpenRouter/Mistral)는 $0.30/$0.60 과금. '무료 가중+유료 실행' 구조로 오픈 생태계와 수익 모델을 동시에 확보</li>
+      <li><strong>Forge의 역할</strong> — 기업 IP·민감 데이터를 평가·워크플로·프로덕션 피드백에 연결해 '주권 AI(Sovereign AI)'를 만드는 커스텀 최적화 서비스. 90% 워크로드에 최적화된 Flash를 자체 인프라에 이식 가능</li>
+      <li><strong>데이터 주권 대응</strong> — EU·미국 규제 환경에 맞춰 '자사 데이터센터 내 구동' 요구에 응답. Nano의 7B 활성 구조는 VPC 내 단일 GPU 운영을 가능케 함</li>
+      <li><strong>경쟁 구도</strong> — Google 제미나이 티타늄(폐쇄형) vs Mistral 5(오픈 가중) vs 중국 DeepSeek(GLM·Qwen). '방어 AI'와 '생산성 AI'의 시장 분화 가능성</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b> SiliconANGLE·Mistral 공식 문서</div>
+  <div class="notes"><p>보안 부서는 '오픈 모델의 신뢰성'과 'API의 통제' 사이에서 균형점을 찾아야 — 가중 공개는 감사성, API는 접근 통제를 동시에 제공.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Implication</div>
+  <h2 class="s-title">AI 보안 시장의 새 지형도<br>— '검증 가능한 오픈 AI'가 표준</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">77% PR 해결률 = '검증 루프' 설계 역량의 증명</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공격 AI vs 방어 AI 구도의 심화</strong> — ARTEX(13시간 미 정부 81대 침투)와 티타늄(심사 통과 조직 한정)의 속도전과 달리, NemoChonk은 '검증 가능한 오픈 모델'로 시장 진입. '신뢰성=검증 가능성'이라는 새로운 평가 기준</li>
+      <li><strong>오픈소스 보안 비용의 재평가</strong> — 20년 잠복 UAF(PHP), 59% 첫 리뷰부터 있던 버그(Bex) 사례가 보여주듯, 오픈소스는 '자동 감사' 없이는 유지 불가. Flash의 200개 PR 검증은 'AI 감사'의 실전 사례</li>
+      <li><strong>조직 대응 전략</strong> — ① 자사 모노레포에서 '검증 작업' 추출(200개 기준) ② Nano/Flash로 평가 자동화 ③ Forge로 민감 데이터 연동 모델 커스터마이징 ④ API 사용 시 '실행-검증 분리' 원칙 적용</li>
+      <li><strong>트렌드 감시</strong> — NVIDIA·네모트론 동맹의 확대, 2027년 Crashtral(물리 기반 모델) 오픈 가중, Keyrings 워터마킹(91~95% 탐지) 도입 동향</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>핵심 교훈 — '모델 크기'가 아니라 '검증 가능성'이 AI 보안의 새 화폐. PR 단위로 증거를 남기는 문화가 필수.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 확인할 것 —<br>GPU 활용 계획, Forge 도입, PR 검증 체계</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 인프라팀</strong> — 자사 GPU 풀(NVIDIA Hopper 등)에 Nano 7B 구동 테스트. 95B 가중치는 Hugging Face에서 다운로드 후 '1 GPU 1 모델' 정책 점검. 기존 API 비용(Nano $0.30/1M 출력)과 비교한 TCO 분석</li>
+      <li><strong>NOW · 보안팀</strong> — AI 에이전트 환경에 '검증 루프' 적용 현황 감사. Bex 공격 사례(봇 권한 남용)와 유사한 리스크가 있는지 Nano/Flash로 재검증</li>
+      <li><strong>오늘(TODAY) · 개발팀 리드</strong> — 모노레포에서 '검증 가능한 작업'(200개 기준) 추출 스크립트 작성. Flash의 77% 해결률 기준을 자사 프로젝트에 적용한 평가 체계 도입</li>
+      <li><strong>지속 감시(MON)</strong> — Crashtral 오픈 가중(2027년 1월), Keyrings 워터마킹 도입률, Mistral Workflows 정식 GA(2027년 2월), 제미나이 티타늄 심사 통과 조직 목록</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>Forge 도입이 관건 — IP·민감 데이터를 연동한 커스텀 모델이 '주권 AI'의 핵심. 데이터 경계 설계부터 착수 권장.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
