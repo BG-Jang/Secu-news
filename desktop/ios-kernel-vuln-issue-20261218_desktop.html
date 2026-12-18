@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.18 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">iOS·iPadOS 27.3 취약점 —<br>샌드박스 우회+커널 손상 공격</h1>
+  <div class="title-date">2026. 12. 18 (FRI)</div>
+  <div class="title-meta">
+    <div><div class="n">CVE-2026-132466 (8.2)</div><div class="l">FaceTime 범위 밖 쓰기 — 악성 앱이 샌드박스 탈출</div></div>
+    <div><div class="n">CVE-2026-132463 (9.1)</div><div class="l">커널 이중 해제 — 원격 DoS·메모리 손상</div></div>
+    <div><div class="n">CVE-2026-132460 (9.1)</div><div class="l">정수 언더플로 — 원격 시스템 종료</div></div>
+  </div>
+  <div class="title-foot">Apple 보안 권고 + CISA 점수 반영 (2026.12.14~18) 종합</div>
+  <div class="notes"><p>2026년 12월 18일 금요일. 축: iOS·iPadOS 27.3에서 발견된 샌드박스 우회(CVE-2026-132466)와 커널 취약점(CVE-2026-132463/132460) — 원격 공격 조건과 CISA 9.1점 부여 배경을 정리한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Overview</div>
+  <h2 class="s-title">무엇이 터졌나<br>— 3개 취약점의 공통 구조</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">원격 공격 — 인증 불필요·사용자 개입 불필요</div>
+  <div class="blk">
+    <ul>
+      <li><strong>세 가지 취약점은 모두 '커널/샌드박스' 경계를 넘어서는 문제</strong> — CVE-2026-132466은 FaceTime의 범위 밖 쓰기(CWE-787), CVE-2026-132463은 커널의 이중 해제(CWE-415), CVE-2026-132460은 정수 언더플로(CWE-191)로 각각 정의됨</li>
+      <li><strong>공격 조건은 두 종류</strong> — 샌드박스 우회(8.2점)는 '로컬+낮은 권한+사용자 개입 필요'이나, 커널 취약점(9.1점)은 '네트워크(원격)+인증 불필요+사용자 개입 불필요'로 원격 침투가 가능</li>
+      <li><strong>영향 범위</strong> — iPhone 11 이후 기종과 iPad, Mac, Apple TV, Apple Watch, Apple Vision Pro에 확산. iPad는 26 계열(iOS 26.7.4)까지, macOS는 Tahoe(26.7.4)·Sequoia(15.8.4) 계열까지 영향</li>
+      <li><strong>시계열</strong> — 12월 15일 06:21 Apple 권고 공개 시 점수 없음 → 12월 18일 06:00~06:13 CISA가 8.2/9.1/9.1점 부여. '공개 직후 점수화'는 실제 악용 우려의 신호</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Apple 보안 권고 (2026.12.14) · CISA (2026.12.18)</div>
+  <div class="notes"><p>샌드박스 우회는 '앱 격리'라는 기본 보장의 붕괴, 커널 취약점은 'OS 근간'의 위협 — 각각의 심각도가 8.2/9.1로 갈린 이유는 공격 조건(원격 vs 로컬)의 차이.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">샌드박스 우회 (8.2)<br>FaceTime이 앱 격리를 깨는 경로</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">악성 앱 설치 후 실행이 필요</div>
+  <div class="blk">
+    <ul>
+      <li><strong>범위 밖 쓰기(CWE-787)의 본질</strong> — FaceTime이 처리하는 메모리 경계 검사에 결함이 있어, 악성 앱이 샌드박스의 제한을 벗어나 다른 앱의 데이터나 시스템 자원에 직접 쓰기 가능. 샌드박스는 앱이 제 영역 밖의 데이터와 기능에 닿지 못하게 가두는 보호 장치</li>
+      <li><strong>공격 체인</strong> — ① 악성 앱 설치(사용자 클릭 필요) → ② 샌드박스 탈출 → ③ 다른 앱 데이터 접근/변조 → ④ 시스템 자원 탈취. 원격 공격이 아니라 '로컬 실행'이 전제 — 따라서 8.2점(높음) 부여</li>
+      <li><strong>영향</strong> — 기밀성·무결성·가용성 모두 '높음' 채점(CISA). 악성 앱이 샌드박스를 벗어나면 앱 간 데이터 격리가 무력화되고, 시스템 자원이 공유되어 한 앱의 오류가 다른 앱으로 전파될 위험</li>
+      <li><strong>차이점</strong> — 커널 취약점(9.1)은 원격 공격이 가능하지만, 샌드박스 우회는 사용자 개입(앱 설치)이 필요해 '즉각적 위협'이 낮음. 실제 악용 보고는 아직 없음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Apple 보안 권고 #150141 · CISA</div>
+  <div class="notes"><p> 샌드박스 우회는 '앱 신뢰성'의 전제 조건이 깨지는 사례 — 앱스토어의 검수 체계보다 '앱 실행 후 격리'가 중요하다는 교훈.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">커널 이중 해제 (9.1)<br>원격 DoS → 커널 메모리 손상</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">인증 불필요·사용자 개입 불필요</div>
+  <div class="blk">
+    <ul>
+      <li><strong>이중 해제(CWE-415)의 메커니즘</strong> — 커널이 같은 메모리를 두 번 free()로 해제하면, 두 번째 free()는 이미 해제된 메모리를 참조(Dangling Pointer). 공격자가 이 메모리를 다시 할당해 '가짜 커널 객체'를 심으면 코드 실행으로 이어질 수 있음</li>
+      <li><strong>영향 범위</strong> — 원격 공격자는 네트워크를 통해 특정 요청을 보내 시스템 종료(DoS) 또는 커널 메모리 손상을 유발. '어떤 경로의 통신'은 공개되지 않았으나, 원격 공격이 가능하다는 점이 핵심</li>
+      <li><strong>점수 차이</strong> — CISA는 무결성·가용성 영향이 '높음'이라 평가하며 9.1점 부여. 샌드박스 우회(8.2)와 달리 원격 공격 조건이 충족되어 '즉각적 위협'이 높음</li>
+      <li><strong>대응</strong> — iOS 27.3 또는 iPadOS 26.7.4로 업데이트. 커널 패치만으로는 부족할 수 있어 '재부팅'이 필수 — 메모리 손상은 프로세스 재시작으로만 복구 가능</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Apple 보안 권고 #150143 · CISA</div>
+  <div class="notes"><p>커널 취약점은 'OS 근간'의 문제 — 샌드박스와 달리 '앱 격리'가 아니라 '시스템 전체'를 위협. 원격 공격 가능성 때문에 9.1점이 부여됨.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">정수 언더플로 (9.1)<br>최솟값 아래로 내려간 계산 결과</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">원격 공격 — 3분 후 점수화</div>
+  <div class="blk">
+    <ul>
+      <li><strong>정수 언더플로(CWE-191)의 본질</strong> — 커널이 계산한 결과가 '표현 가능한 최솟값' 아래로 내려가면, 음수 값으로 해석되어 메모리 접근 오류 발생. 예를 들어 0에서 -1을 빼면 INT_MIN(-2^31)이 되어 커널이 이를 '거대한 양수'로 오인</li>
+      <li><strong>공격 경로</strong> — 원격 공격자가 특정 요청을 보내 커널의 정수 계산에 잘못된 입력을 주입 → 언더플로 발생 → 시스템 종료 또는 커널 메모리 손상. '어떤 경로의 통신'은 공개되지 않았으나 원격 공격이 가능</li>
+      <li><strong>다른 취약점과의 차이</strong> — CVE-2026-132463(이중 해제)과 영향은 같지만 원인이 다른 별개 번호. 26 계열 iPad와 macOS Tahoe(26.7.4)·Sequoia(15.8.4)까지 영향 범위가 더 넓음</li>
+      <li><strong>대응</strong> — iOS 27.3 또는 iPadOS 26.7.4로 업데이트. 정수 계산은 커널에서 직접 관리되므로 '패치+재부팅'이 필수 — 메모리 손상은 프로세스 재시작으로만 복구 가능</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Apple 보안 권고 #150142 · CISA</div>
+  <div class="notes"><p>정수 언더플로는 '숫자 조작' 공격의 대표 사례 — 커널의 '계산 결과'를 믿는 설계 자체가 위험. AI 시대에 '검증된 입력'이 더 중요해짐.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Implication</div>
+  <h2 class="s-title">보안 관점 평가<br>— 샌드박스 vs 커널의 '방어선' 차이</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">점수 8.2 vs 9.1의 의미</div>
+  <div class="blk">
+    <ul>
+      <li><strong>샌드박스 우회 (8.2)</strong> — '앱 격리'라는 기본 보장이 깨지는 사례. 공격자가 앱 설치(사용자 개입)를 통해 접근해야 하므로 '즉각적 위협'이 낮음. 그러나 샌드박스는 '앱 신뢰성'의 전제 조건이므로, 우회 발생 시 앱스토어 검수 체계 전반을 재검토해야</li>
+      <li><strong>커널 취약점 (9.1)</strong> — 'OS 근간'의 위협. 원격 공격이 가능하다는 점에서 '즉각적 위협'이 높음. 커널은 모든 앱의 공통 기반이므로, 한 번 뚫리면 '시스템 전체'가 위협받음 — 재부팅 없는 패치가 불가능한 이유</li>
+      <li><strong>AI 시대 대응</strong> — 샌드박스 우회는 '앱 실행 후 격리'의 중요성을, 커널 취약점은 '검증된 입력'의 필요성을 보여줌. AI 에이전트가 '숫자 조작' 공격에 취약하다는 점에서 '외부 검증 루프' 설계가 필수</li>
+      <li><strong>트렌드</strong> — CISA가 '공개 직후 점수화'하는 패턴은 실제 악용 우려의 신호. 다음 취약점은 '패치 전 공격'이 될 가능성 — '공개=공격 시작'의 사이클이 짧아지는 추세</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Apple 권고 + CISA 점수 분석</div>
+  <div class="notes"><p>샌드박스 vs 커널 — '앱 격리'는 '사용자 개입'으로, '커널'은 '원격'으로 방어선이 나뉘는 구조. 각각의 심각도 차이는 공격 조건(원격 vs 로컬)에서 나온다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>iOS 27.3 업데이트, iPad 26.7.4 확인, Mac 계열 구분</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · iPhone·iPad 사용자</strong> — 설정의 '소프트웨어 업데이트'에서 iOS 27.3으로 업그레이드. iPad는 26 계열(iOS 26.7.4) 여부를 확인해 맞는 버전 적용. '앞선 글을 보고 이미 올렸다면 더 할 일은 없습니다'</li>
+      <li><strong>NOW · Mac 사용자</strong> — macOS Golden Gate 27.3, Tahoe 26.7.4, Sequoia 15.8.4 중 쓰는 계열의 버전으로 업데이트. 커널 패치 후 재부팅 필수 — 메모리 손상은 프로세스 재시작으로만 복구 가능</li>
+      <li><strong>오늘(TODAY) · Apple Vision Pro 사용자</strong> — visionOS 27.3으로 업데이트. tvOS 27.3, watchOS 27.3은 해당 기기(Apple TV, Watch)에서 자동 업데이트 확인</li>
+      <li><strong>지속 감시(MON)</strong> — Apple의 다음 보안 업데이트(2027년 1월 예상), CISA의 점수 변경 동향, 커널 취약점 추가 발견 여부, AI 에이전트를 통한 공격 사례</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>iOS 27.3 업데이트가 최우선 — 샌드박스 우회는 '앱 설치'만 막으면 되지만, 커널 취약점은 '원격 공격'이 가능해 즉시 패치가 필요. 재부팅도 잊지 말 것.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
