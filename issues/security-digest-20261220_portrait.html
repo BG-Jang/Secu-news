@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>아침 정보보안 다이제스트 — 2026.12.20 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 20 (SUN)</div>
+  <div class="title-meta">
+    <div><div class="n">국내 해킹 10배 폭증</div><div class="l">작년 6곳 → 올해 최소 31곳, LG그룹 계열사 합동 조사</div></div>
+    <div><div class="n">GitHub 'AI 맞춤형 가짜 해결책' 캠페인</div><div class="l">오픈소스 리포에 PowerShell 악성 로더 유포</div></div>
+    <div><div class="n">일본 Konami 224만 계정 유출</div><div class="l">23년치 레거시 데이터 — Capcom·SEGA에 이어 연쇄</div></div>
+  </div>
+  <div class="title-foot">연합뉴스·BleepingComputer·Aviatrix·KISA 종합</div>
+  <div class="notes"><p>2026년 12월 20일 일요일 일일 정보보안 뉴스 다이제스트. 12월 2주차 문서에 누적 기록. 국내 10배 폭증, GitHub 캠페인, Konami 유출, Quest 공시, 폴란드 공격을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">국내 대기업 해킹 10배 폭증<br>LG그룹 계열사 합동 조사 착수</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">피해 기업 최소 6곳 → 31곳 (KISA 기준)</div>
+  <div class="blk">
+    <ul>
+      <li><strong>12월 첫 보름간 국내 해킹 사고가 지난해 같은 기간의 10배 수준으로 폭증</strong> — KISA가 민감 정보 노출 우려로 기업명 첫 글자만 공개한 신고 내역을 중복 제거해도 피해 기업 수가 지난해 최소 6곳에서 올해 최소 31곳으로 급증 (연합뉴스)</li>
+      <li><strong>LG에너지솔루션은 87시간 동안 국내외 생산시설 15곳 가동을 중단했다가 재개</strong> — 해킹이 정보 유출을 넘어 제조 라인 중단이라는 물리적·경제적 손실로 직결됨을 보여줌</li>
+      <li><strong>정부는 LG에너지솔루션·LG CNS·LG전자의 침해사고가 상호 연관된 것으로 보고 민관 합동 조사단 구성</strong> — 계열사 공통 IT 인프라(VDI·클라우드·인증망)를 겨냥한 측면 이동 공격이 대기업 제조망까지 타격하는 단계</li>
+      <li><strong>대응</strong> — IT/OT 망 격리 검증, 복구 시간(RTO) 단축 훈련, 그룹사 통합 SOC 관제 강화 시급</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스 (2026.12.20)</div>
+  <div class="notes"><p>'공급망 침해' 1위(12/18 결산)의 연장선 — LG 그룹 내 공통 인프라 뚫림이 제조 OT까지 전파된 첫 사례. RTO(복구 시간) 87시간은 '즉시 재가동'이 아니라 '차질 관리'의 한계.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">GitHub Issues 'AI 맞춤형 가짜 해결책'<br>오픈소스 리포에 PowerShell 악성 로더 유포</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">오류 문자열·버전 번호 정확 재인용</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공격자들이 OpenAI Codex, Anthropic Claude Code, v2rayN(스타 12.3만), Bambu Studio, Audacity 등 유명 오픈소스 리포지토리의 GitHub 이슈에 교묘한 가짜 해결책 댓글을 달아 PowerShell 악성 로더(runtime.exe, Sysinternals WinObj 위장)를 유포</strong> (BleepingComputer)</li>
+      <li><strong>공격 메커니즘</strong> — 이슈 등록 후 불과 몇 분 만에 오류 문자열과 버전 번호를 정확히 재인용한 맞춤형 답변이 등록. 중국어 v2rayN 버그 리포트의 로그 세부 내용까지 반영해 영문 답변을 생성하는 등 AI 자동화 정황 뚜렷</li>
+      <li><strong>실제 피해</strong> — claude-code 이슈에서 제보자가 명령어를 실행하고 재시작한 뒤 답글을 남긴 감염 사례 포착</li>
+      <li><strong>대응</strong> — 개발자 및 AI 코딩 에이전트 사용자가 검증되지 않은 외부 댓글의 원라이너 명령어를 실행하지 않는 습관 + 플랫폼 차원의 악성 댓글 자동 차단 체계 요구</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer (2026.12.19)</div>
+  <div class="notes"><p>'맞춤형 답변'의 위험성 — 공격자가 '사용자의 실수'를 이용. 'AI가 AI를 막는다'는 원칙이 답이 될 수 있는 분야.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">일본 Konami 224만 계정 유출<br>23년간 축적된 레거시 데이터</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">2003년 7월~2026년 12월 — 장기 보관의 역습</div>
+  <div class="blk">
+    <ul>
+      <li><strong>게임사 코나미(Konami)가 일본 공식 온라인 스토어(Konami Style) 침해로 23년간 축적된 최대 224만 개 계정 정보가 유출되었을 가능성 발표</strong> (BleepingComputer) — 성명, 생년월일, 전화번호, 주소, 이메일, 구매이력, 로그인 ID 포함(비밀번호 제외)</li>
+      <li><strong>연쇄 유출</strong> — 10월 Capcom(1,170만 계정), 11월 SEGA(220만 이메일)에 이어 일본 대형 게임사의 연쇄 유출 지속</li>
+      <li><strong>교훈</strong> — 20년 이상 파기되지 않은 휴면·레거시 데이터까지 한꺼번에 노출된 점에서 '개인정보 최소 보유 원칙'과 '보유기간 경과 데이터의 주기적 파기 자동화'가 핵심</li>
+      <li><strong>국내 시사점</strong> — 정부 종합대책(12/18)의 '매출 3% 과징금'과 '파기 자동화' 의무화가 같은 맥락. 레거시 시스템은 '오래 쓸수록 위험'이라는 역설</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer (2026.12.19)</div>
+  <div class="notes"><p>23년치 데이터 유출은 '신뢰'가 아니라 '부채'가 된 사례 — 장기 보관 데이터의 파기 주기가 규제화되는 추세.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">미국 Quest Diagnostics 245만 명 의료·SSN 유출<br>SEC 공시로 피해 규모 공식화</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">평생 변경 불가한 민감 의료기록</div>
+  <div class="blk">
+    <ul>
+      <li><strong>미국 대형 임상검사 네트워크 Quest Diagnostics가 지난 10월 인지·공시했던 침해사고의 조사 결과를 SEC Form 8-K로 제출, 약 245만 명의 피해 규모를 공식화</strong> (BleepingComputer) — 성명, 연락처, 성별, 생년월일, 사회보장번호(SSN), 검사 주문·진단 코드·검사 결과, 건강보험사명 및 회원 ID 포함</li>
+      <li><strong>공격 경로</strong> — 공격자가 의료진용 검사 결과 플랫폼(Quanum LSM)에 비인가 접근한 뒤 내부 횡적 이동으로 대량 반출 (Aviatrix)</li>
+      <li><strong>위험성</strong> — 평생 변경 불가능한 민감 의료기록과 SSN의 결합 유출은 HIPAA 대규모 과징금과 집단소송, 표적 의료사기 위험으로 이어짐</li>
+      <li><strong>대응</strong> — 의료기관은 'SSN 없는 검사 주문' 체계 도입 검토. 정부 종합대책의 '원스톱 통합지원'과 연계한 의료 데이터 주권 관리 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·Aviatrix (2026.12.18~19)</div>
+  <div class="notes"><p>245만 명 규모는 '신용 점수 조작'류 AI 공격의 준비 단계 — 다음 사고는 '의료 보험 Fraud'가 될 가능성. 검사 결과 플랫폼 외부 노출 차단 시급.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">폴란드 에너지 대기업 Orlen·Tauron 공격<br>러시아 소행 추정 — 주유소 판매 중단</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">동절기 기반시설 겨냥 지정학적 교란</div>
+  <div class="blk">
+    <ul>
+      <li><strong>폴란드 최대 에너지 기업 Orlen과 전력사 Tauron이 동시다발적 사이버 공격을 받아 주유소 결제·판매 시스템이 중단</strong> — 사내 직원들에게 추가 지시 전까지 PC를 켜지 말라는 공지가 내려졌고, 데이터 유출 가능성이 제기됨 (BleepingComputer)</li>
+      <li><strong>폴란드 에너지 장관 미워시 모티카는 Orlen이 러시아를 유력 배후로 지목</strong> — 공식 최종 귀속은 조사 중</li>
+      <li><strong>EU 제재 흐름</strong> — 최근 EU가 슈퍼마켓 냉장고(OT) 공격과 관련해 이란 해커를 제재한 직후 핵심 에너지 공급망까지 타격. '동절기 기반시설'을 겨냥한 지정학적 사이버 교란 대응이 국제적 과제로 부상</li>
+      <li><strong>국내 시사점</strong> — 정부 종합대책의 '특사경'과 '해커 무력화 협의체'가 필요한 이유. 에너지·교통 등 OT 인프라의 '분리된 방어' 체계 재점검 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer (2026.12.19)</div>
+  <div class="notes"><p>러시아 소행 추정 — '전쟁= 사이버 전쟁'의 새로운 국면. 국내 에너지 기업의 OT망 격리 수준도 다시 볼 시점.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">GitHub '맞춤형 가짜 해결책'의 심리학<br>AI 시대의 '검증' 문화 재정의</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">오류 문자열 재인용 = '공격자의 신뢰 공격'</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공격자의 전략</strong> — '당신의 버그를 이해합니다'라는 메시지를 통해 사용자의 실수(입력 오류)를 '예상'하고 '해결'해주는 것처럼 위장. AI가 생성한 맞춤형 답변은 '진짜 개발자의 응답'과 구별 불가</li>
+      <li><strong>사용자 행동 패턴</strong> — 'AI 코딩 에이전트' 사용 시 '검증되지 않은 외부 댓글'을 그대로 실행하는 습관이 문제. 'PowerShell 명령어 실행'은 '신뢰할 수 있는 소스'라 생각하지만, GitHub 이슈는 '아무나' 작성 가능</li>
+      <li><strong>플랫폼 차원 대응</strong> — '맞춤형 답변'을 자동 차단하려면 'AI 생성 여부 판별 모델'이 필요. BleepingComputer는 '검증된 답글' 표시 기능을 제안</li>
+      <li><strong>교훈</strong> — AI 시대에 '원라이너 명령어 실행'은 '외부 신뢰'가 아니라 '내부 검증'의 문제. 'AI로 AI를 막는다'는 원칙을 '커뮤니티 차원'에서도 적용해야</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer + 자사 AI 공격 분석</div>
+  <div class="notes"><p>'몇 분 만에 등록'된 맞춤형 답변은 AI 자동화의 증거 — 공격자도 'AI로 AI를 막는' 전술을 사용하고 있음. 다음 방어는 '응답 출처 검증' 체계를 마련해야.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">Konami 23년치 데이터의 교훈<br>레거시 시스템은 '부채'다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">파기 자동화 vs 장기 보관의 역설</div>
+  <div class="blk">
+    <ul>
+      <li><strong>23년치 데이터는 '신뢰'가 아니라 '부채'</strong> — 2003년 가입한 고객이 2026년에도 정보를 유지하는 것은 '개인정보 최소 보유 원칙' 위반. '구매이력'은 '금융 거래 기록'과 달리 '법적 보존 의무'가 없음에도 방치</li>
+      <li><strong>Capcom·SEGA 사례와 비교</strong> — Capcom(1,170만 계정)은 '구매이력'만 유출됐으나 Konami는 '구매이력+주소+이메일'이 결합. '최소 보유' 원칙이 적용되지 않은 시스템이 더 위험</li>
+      <li><strong>국내 규제 동향</strong> — 정부 종합대책(12/18)의 '매출 3% 과징금'은 '장기 보관 데이터'에 대한 벌금 성격. '파기 자동화' 의무화는 'AI로 검증 가능한 파기'를 의미</li>
+      <li><strong>기술적 해법</strong> — 'AI 파기 검증 모델' 도입: "보유기간 경과 데이터"를 자동으로 찾아 '파기 가능한지' 검사. '파기 후 감사 기록'을 남기는 '검증 루프' 필수</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer + 자사 데이터 관리 분석</div>
+  <div class="notes"><p>23년치 데이터는 '고객 신뢰'를 '데이터 부채'로 전환한 사례 — 파기 자동화가 아니라 '파기 검증 AI'가 필요. 다음 단계는 '파기 이력 감사' 체계.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>GitHub 댓글 검증, 레거시 데이터 파기, OT망 격리</h2>
+  <hr class="rule-double">
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 개발팀</strong> — GitHub 이슈에 '검증되지 않은 답글'을 실행하지 말 것. 'AI 생성 여부 판별 모델' 도입 검토(외부 댓글의 '신뢰성'을 '내부 검증'으로 전환). BleepingComputer 제안 '검증된 답글' 표시 기능 활용</li>
+      <li><strong>NOW · IT팀</strong> — 자사 레거시 시스템의 '보유기간 경과 데이터' 파기 자동화 현황 점검. '파기 검증 AI' 도입을 검토해 '파기 이력 감사' 체계 구축</li>
+      <li><strong>오늘(TODAY) · OT 운영팀</strong> — 에너지·교통 등 OT망 격리 수준 재검토. 정부 종합대책의 '특사경'과 '해커 무력화 협의체' 연계한 '분리된 방어' 정책 적용</li>
+      <li><strong>지속 감시(MON)</strong> — LG그룹 합동 조사 결과, Quest Diagnostics 집단소송 진행, 폴란드 공격 귀속 조사, 국내 레거시 데이터 파기 규제 동향, AI 맞춤형 공격 대응 모델 개발</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>핵심 체크리스트 — ① GitHub 댓글 '검증' 문화 ② 레거시 데이터 '파기 자동화' ③ OT망 '격리 수준' 재점검. 'AI로 AI를 막는다'는 원칙을 '커뮤니티 차원'까지 확대해야 할 때.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
