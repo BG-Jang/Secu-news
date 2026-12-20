@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.21 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 21 (MON)</div>
+  <div class="title-meta">
+    <div><div class="n">한수원 1.7만 명</div><div class="l">전자조달 인증 취약점 침해</div></div>
+    <div><div class="n">국내 연쇄 유출</div><div class="l">한컴위드·웅진씽크빅·서울대 텝스</div></div>
+    <div><div class="n">Acronis 악용</div><div class="l">cPanel/WHM 플러그인 추가 패치</div></div>
+  </div>
+  <div class="title-foot">보안뉴스·데일리시큐·The Hacker News 종합</div>
+  <div class="notes"><p>2026년 12월 21일 월요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서에 누적 기록. 한수원 전자조달 침해, 기반시설 경고, 국내 연쇄 유출, Acronis 악용, 리눅스 커널 결함을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">한수원 전자조달 인증 취약점<br>전현직 임직원 약 1만 7,000명 정보 유출</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">이름·사번·소속부서 · 주민등록번호 피해 없음</div>
+  <div class="blk">
+    <ul>
+      <li><strong>12일 오전 8시 43분</strong> — 전자조달 웹페이지 시스템의 인증 취약점을 통한 해킹 (보안뉴스)</li>
+      <li><strong>17일 오후 7시 50분</strong> — 정부 요청 긴급 보안 점검 중 유출 사실을 인지하고 20일 공개</li>
+      <li><strong>유출 항목</strong> — 전현직 임직원 약 1만 7,000명의 이름·사번·소속부서. 주민등록번호와 원전 기술 정보 피해는 없으며 원전 제어망은 물리적 망분리로 안전하다고 한수원이 밝혔다</li>
+      <li><strong>위험</strong> — 조직도·사번·부서 정보는 정교한 스피어피싱과 내부자 사칭의 기초 자료로 악용될 수 있다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스</div>
+  <div class="notes"><p>원전 제어망 안전 여부와 별개로 대외 전자조달 포털의 인증·탐지 공백을 점검해야 한다. 공격 발생 후 닷새 뒤에야 점검을 통해 인지했다는 점도 확인 대상이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">MS 브래드 스미스 사장 경고<br>60일 내 기반시설 교란 가능</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">수도·식량 공급망·전력망 · 법적 기준 촉구</div>
+  <div class="blk">
+    <ul>
+      <li><strong>60일 내 사이버 교란 가능성</strong> — 브래드 스미스 MS 사장이 Fortune·PBS 인터뷰에서 수도·식량 공급망·전력망을 겨냥한 AI 관련 사고를 단기 위협으로 꼽았다 (보안뉴스)</li>
+      <li><strong>자율 규제의 한계</strong> — 법적 기준 마련을 촉구하며 미국·영국·EU의 제재와 입법 대응이 이어지고 있다</li>
+      <li><strong>미국 NSPM-19</strong> — 연방 민간기관에 노출 IT·OT 목록을 30일 내 작성하고 위험 평가와 노출 제거를 90일 내 완료하도록 지시</li>
+      <li><strong>국내 과제</strong> — 지자체·중소 기반시설의 OT 접근통제 사각지대. K-water 보령권지사는 공용 비밀번호를 작업자별 인증으로 바꿔 접속 이력 관리율을 0%에서 100%로 높였다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스</div>
+  <div class="notes"><p>60일은 MS 사장의 경고 시점이자 전망이며 확정된 공격 예고는 아니다. 국내에서는 작업자별 인증과 접속 이력 관리가 우선 점검 항목이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">국내 연쇄 유출 확산<br>한컴위드·웅진씽크빅·서울대 텝스</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">한컴위드 약 2.6만 건 · 텝스 약 58시간 해킹</div>
+  <div class="blk">
+    <ul>
+      <li><strong>한컴위드</strong> — 11월 26일~12월 8일 홈페이지 서버 불법 접근으로 문의글 158건, 이메일 백업 서버 해킹으로 2만 5,903건 등 총 약 2만 6,000여 건이 유출됐다</li>
+      <li><strong>웅진씽크빅</strong> — 19일 저녁 웅진주니어·인사정보·단행본 저자거리·내부 관리자 사이트 등 10개 시스템에서 추가 침해가 확인됐고 보름 사이 수정 공지만 6번 발표됐다</li>
+      <li><strong>서울대 텝스</strong> — 14일 0시 17분~16일 10시 30분 약 58시간 동안 외부 해킹으로 회원 ID·성명·생년월일·휴대전화번호 등이 유출됐다</li>
+      <li><strong>대응</strong> — 텝스는 사이트를 폐쇄하고 2027년 1월 9일 제414회 정기시험 접수 기간을 12월 27일까지 연장했다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·데일리시큐</div>
+  <div class="notes"><p>한컴위드 이메일 백업 자료는 최초 831건에서 추가 조사로 2만 5,903건까지 확대됐다. 본 서비스 외곽의 백업 서버·서브 도메인·API가 연쇄적으로 뚫린 사례다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Acronis Backup 플러그인 악용<br>cPanel/WHM 호스팅 서버 위협</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">실제 악용 · 권한 상승 2건 CVSS 8.8</div>
+  <div class="blk">
+    <ul>
+      <li><strong>기존 취약점 2건이 실제 공격에 악용</strong> — 리눅스 웹 호스팅에 널리 쓰이는 cPanel/WHM용 Acronis Backup 플러그인 (The Hacker News)</li>
+      <li><strong>CVE-2026-155513</strong> — 권한 검증 미흡, CVSS 8.8</li>
+      <li><strong>CVE-2026-152080</strong> — OS 명령 주입, CVSS 8.8. Acronis는 18일(현지시간) 추가 패치를 배포했다</li>
+      <li><strong>CVE-2026-155514</strong> — 정보 노출, CVSS 3.3, TOCTOU 경쟁 조건. 멀티테넌트 호스팅에서 권한 상승은 타 고객 데이터와 백업본 탈취로 직결될 수 있다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News</div>
+  <div class="notes"><p>기존 악용 2건과 추가 패치 3건을 구분했다. CVE 번호와 점수는 제공 브리핑 기준이며 즉각 패치가 필요하다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">리눅스 커널 결함 우회 경로 공개<br>Multipath TCP 없이도 트리거</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">실제 악용·코드 실행 사례 미보고</div>
+  <div class="blk">
+    <ul>
+      <li><strong>구글 연구진의 신규 경로</strong> — 커널 7.2.9 환경에서 KASAN을 활성화하고 200ms 지연을 주입해 Multipath TCP 없이도 치명적 결함을 트리거할 수 있다 (The Hacker News)</li>
+      <li><strong>전제 조건의 붕괴</strong> — 기존에는 Multipath TCP 사용이 필요하다고 알려졌으나 특정 기능 비활성화만으로 안전하다는 가정이 무너졌다</li>
+      <li><strong>현재 악용 현황</strong> — 실제 악용·코드 실행 사례는 아직 보고되지 않았다</li>
+      <li><strong>조치</strong> — Ubuntu(22.04·24.04·26.04 LTS), Debian(12·13), RHEL 등 주요 배포판별 커널 업데이트가 권고된다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News</div>
+  <div class="notes"><p>연구 환경의 KASAN 활성화와 지연 주입 조건을 실제 운영 환경과 혼동하면 안 된다. 배포판별 수정 버전은 다음 장에 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">외곽 자산이 뚫린 연쇄 유출<br>전수 자산 식별과 망 격리 검증</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">백업 서버·서브 도메인·API · 대외 포털</div>
+  <div class="blk">
+    <ul>
+      <li><strong>연쇄의 공통점</strong> — 한수원 전자조달 포털, 한컴위드 백업 서버, 웅진씽크빅 서브 도메인·API 등 본 서비스 외곽 자산이 차례로 뚫렸다</li>
+      <li><strong>전수 자산 식별</strong> — 사용 중인 도메인·서브 도메인·API·백업 서버를 먼저 목록화하고 주기적으로 노출 상태를 점검해야 한다</li>
+      <li><strong>백업 망 격리</strong> — 백업 서버와 본 서비스 망의 격리 상태를 정기적으로 검증해야 추가 탈취를 막을 수 있다</li>
+      <li><strong>탐지 공백</strong> — 대외 포털은 실시간 이상 조회 탐지가 필요하며 공격 발생 후 닷새 뒤에야 점검으로 인지한 한수원 사례를 되짚어야 한다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·데일리시큐 + 자사 분석</div>
+  <div class="notes"><p>유출 건수보다 어떤 자산이 연결돼 있는지가 확산 속도를 결정한다. 조직도·사번·부서 정보는 피싱과 내부자 사칭의 재료가 된다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">패치 전제가 무너지는 두 사례<br>Acronis 악용과 커널 우회 경로</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">기존 악용 2건 + 추가 패치 3건 · 커널 업데이트</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Acronis</strong> — 권한 검증 미흡 CVE-2026-155513과 OS 명령 주입 CVE-2026-152080은 모두 CVSS 8.8, 정보 노출 CVE-2026-155514는 CVSS 3.3</li>
+      <li><strong>리눅스 커널</strong> — KASAN 활성화와 200ms 지연 주입 환경에서 Multipath TCP 없이도 결함을 트리거할 수 있는 경로가 공개됐다</li>
+      <li><strong>Ubuntu 수정 버전</strong> — 22.04 LTS 5.15.0-203.213, 24.04 LTS 6.8.0-149.149, 26.04 LTS 7.0.0-43.43</li>
+      <li><strong>Debian·RHEL</strong> — Debian 12는 6.1.190-1, Debian 13은 6.12.113-1이며 RHEL 등도 배포판별 업데이트가 권고된다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News + 제공 브리핑</div>
+  <div class="notes"><p>실제 악용은 Acronis에 보고됐고 리눅스 커널 결함은 실제 악용·코드 실행 사례가 없다고 밝혔다. 수정 버전은 제공 브리핑의 배포판별 표기를 따른다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>패치·외곽 자산 점검·OT 통제</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">즉시 패치와 접속 이력 점검</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 한수원·대외 포털 운영팀</strong> — 전자조달 인증과 이상 조회 탐지를 점검하고 유출 임직원을 대상으로 한 피싱·사칭에 대비한다</li>
+      <li><strong>NOW · 호스팅 운영팀</strong> — Acronis Backup 플러그인의 3개 CVE 패치를 적용하고 백업본 접근 권한을 점검한다</li>
+      <li><strong>TODAY · IT·OT 운영팀</strong> — Ubuntu·Debian·RHEL 커널을 업데이트하고 지자체·중소 기반시설의 OT 접근통제와 접속 이력을 점검한다</li>
+      <li><strong>MON · 보안팀</strong> — 한컴위드·웅진씽크빅 추가 조사, 텝스 시험 접수 연장 일정, 기반시설 대응을 위한 법적 기준과 제재 동향을 감시한다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>즉시 패치 1건, 커널 업데이트 1건, 외곽 자산·OT 통제 점검 1건, 후속 조사 감시 1건으로 우선순위를 정리했다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
