@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.22 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 22 (TUE)</div>
+  <div class="title-meta">
+    <div><div class="n">Ivanti ITSM 중단</div><div class="l">고객 M365 무단 접근 정황</div></div>
+    <div><div class="n">현대차증권 10개 항목</div><div class="l">비로그인 조회 침해</div></div>
+    <div><div class="n">ATS 39건 패치</div><div class="l">CVSS 10.0 2건 포함</div></div>
+  </div>
+  <div class="title-foot">The Hacker News·보안뉴스·SecurityWeek 종합</div>
+  <div class="notes"><p>2026년 12월 22일 화요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서 끝에 누적 기록. Ivanti 클라우드 ITSM 중단, 현대차증권 유출, K-water 탈취 주장, HMRC 유출, ATS 패치와 Guitar Center 사고를 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Ivanti 클라우드 ITSM 중단<br>연동 자격증명 탈취로 고객 M365 접근</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">오프라인 전환 · 복구 시점 미정</div>
+  <div class="blk">
+    <ul>
+      <li><strong>연동 자격증명 탈취</strong> — 이메일·디렉터리 자격증명이 탈취돼 공격자가 고객의 Microsoft 365 환경에 무단 접근한 정황 확인 (The Hacker News)</li>
+      <li><strong>전격 오프라인 전환</strong> — Ivanti가 호스팅형 ITSM 서비스를 중단. 복구 시점은 미정이며 재해복구 인프라 전환도 불가능하다고 안내</li>
+      <li><strong>권한 축소와 토큰 폐기</strong> — 서드파티 연동 앱의 Mail.ReadWrite·Mail.Send·User.Read.All·Directory.Read.All 권한을 최소화하고 토큰을 즉시 폐기해야 한다</li>
+      <li><strong>헌팅</strong> — 12월 17일 이후 비정상 앱 로그인과 Microsoft Graph 활동을 점검하고 Nomios가 공개한 23개 악성 의심 IP를 대조</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Nomios</div>
+  <div class="notes"><p>SaaS 벤더 침해가 고객사의 M365·AD 장악으로 번지는 2차 공급망 확산이 현실화됐다. 재해복구 인프라 전환이 불가능하다는 안내는 회사 발표 기준이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">현대차증권 비로그인 조회 해킹<br>개인정보 10개 항목 유출</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">IP 차단·서비스 중단 · 보상 추진</div>
+  <div class="blk">
+    <ul>
+      <li><strong>19일 오후 3시경</strong> — 홈페이지 비로그인 조회 서비스에서 반복적 비정상 접속을 통한 고객 개인정보 유출 확인</li>
+      <li><strong>21일 사과문</strong> — 배형근 대표이사 명의 공지를 게재하고 IP 차단과 서비스 중단 조치</li>
+      <li><strong>유출 항목</strong> — ID·계좌번호·성명·생년월일·휴대전화·이메일·주소 및 암호화 실명번호·계좌비밀번호 등 10개 항목</li>
+      <li><strong>대응</strong> — 보상안 마련 중. 금융사 사칭 스미싱·보이스피싱 위험에 대비해 계좌비밀번호 변경 권고</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스</div>
+  <div class="notes"><p>회사는 유출 정보만으로 별도 금융거래는 불가능하다고 설명했지만 2차 피해 위험은 남는다. 비로그인 엔드포인트의 입력값 검증·요청량 제한·탐지 체계를 점검해야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">한전 152만 명 해킹 'Noiem'<br>K-water 내부 데이터 탈취 주장</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">탈취 주장 · 진위 추가 검증 필요</div>
+  <div class="blk">
+    <ul>
+      <li><strong>한전 152만 명 유출</strong> — 한 달 전 한국전력에서 152만 명의 개인정보를 유출했던 해커</li>
+      <li><strong>다크포럼 게시글</strong> — Noiem 유저 활동과 연관된 해커가 한국수자원공사 내부 데이터를 탈취했다고 주장</li>
+      <li><strong>연속 공격 우려</strong> — 최근 한수원 전자조달 침해(임직원 약 1.7만 명)에 이어 에너지·수자원 공기업을 겨냥</li>
+      <li><strong>확인 필요</strong> — 실제 탈취 진위와 범위는 추가 검증이 필요하며 확정된 피해로 단정하지 않음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스</div>
+  <div class="notes"><p>다크포럼 게시글은 주장일 뿐 실제 탈취로 확정할 수 없다. 공공·기반시설 협력망 전반의 위협 정보 공유가 필요하다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">영국 국세청 850만 명 연락처 유출<br>2017년 미패치 WebLogic 결함</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2017-10271 · ICO 견책</div>
+  <div class="blk">
+    <ul>
+      <li><strong>2023년 해킹</strong> — 영국 국세청(HMRC)이 이미 인지하고도 패치하지 않은 Oracle WebLogic 취약점(CVE-2017-10271)을 통해 해킹</li>
+      <li><strong>850만 명 연락처 유출</strong> — HMRC가 공식 확인</li>
+      <li><strong>ICO 견책</strong> — 영국 정보위원회(ICO)는 피해자들에게도 알리지 않은 점을 문제 삼아 HMRC에 견책 처분</li>
+      <li><strong>교훈</strong> — AI 공격과 제로데이가 많아도 초대형 사고는 수년 전 공개된 미패치 취약점에서 비롯될 수 있다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek·Ground News</div>
+  <div class="notes"><p>패치 SLA 준수와 피해자 통지의 투명성이 핵심 거버넌스 척도다. 기존에 공개된 취약점도 업데이트 대상에서 빠지면 큰 사고로 이어진다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Apache Traffic Server 39건 패치<br>Guitar Center 440만 명 카드 노출</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">ATS CVSS 10.0 2건 포함 · 즉시 업그레이드</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Apache Traffic Server</strong> — 최고 위험도 CVSS 10.0 2건을 포함해 총 39개 취약점 수정. 9.2.17·10.2.2 권고 (SecurityWeek)</li>
+      <li><strong>대상 버전</strong> — 9.0.0~9.2.16, 10.0.0~10.1.5, 10.2.0~10.2.1 사용자는 즉시 업그레이드</li>
+      <li><strong>ACL 점검</strong> — IP 기반 ACL(proxy.config.acl.subjects) 설정도 확인</li>
+      <li><strong>Guitar Center</strong> — 미국 악기 유통사가 오리건 법무부에 결제 카드 정보가 노출된 약 440만 명 규모의 침해사고를 신고</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek</div>
+  <div class="notes"><p>연말 쇼핑 시즌 리테일 결제망의 부정사용 모니터링을 강화해야 한다. ATS는 수정 버전과 ACL 설정을 함께 점검한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">SaaS 침해가 고객 M365로 번지는 길<br>연동 앱 권한과 토큰 관리</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">서드파티 연동 · 고권한 앱 · 토큰 폐기</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공급망 확산</strong> — Ivanti의 연동 자격증명 탈취가 고객사의 Microsoft 365 테넌트 접근으로 번지는 2차 공급망 확산</li>
+      <li><strong>고권한 앱</strong> — Mail.ReadWrite·Mail.Send·User.Read.All·Directory.Read.All 같은 권한은 즉시 최소화</li>
+      <li><strong>토큰 폐기</strong> — 서드파티 연동 앱의 토큰을 즉시 폐기하고 재발급 절차를 마련</li>
+      <li><strong>헌팅</strong> — 비정상 앱 로그인·Microsoft Graph 활동과 의심 IP를 상시 대조</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Nomios + 자사 분석</div>
+  <div class="notes"><p>서드파티 연동 앱은 고객 환경의 신뢰 경계다. 권한을 최소화하고 토큰이 탈취됐을 때 즉시 폐기할 수 있는 절차가 필요하다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">미패치 취약점과 인증 없는 API<br>두 가지 방어 공백</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">패치 SLA · 입력값 검증 · 요청량 제한</div>
+  <div class="blk">
+    <ul>
+      <li><strong>HMRC</strong> — 2017년 공개된 CVE-2017-10271을 패치하지 않아 2023년 해킹으로 850만 명 연락처 유출</li>
+      <li><strong>현대차증권</strong> — 비로그인 조회 엔드포인트의 반복 접속이 개인정보 유출로 이어짐</li>
+      <li><strong>점검</strong> — 입력값 검증·요청량 제한·비정상 접속 탐지를 금융권 대외 API 전반에 적용</li>
+      <li><strong>거버넌스</strong> — 패치 SLA 준수와 피해자 통지 투명성이 핵심</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·SecurityWeek·Ground News + 자사 분석</div>
+  <div class="notes"><p>오래된 취약점을 방치하는 문제와 인증 없이 노출된 조회 기능을 방치하는 문제는 서로 다른 방어 공백이다. 둘을 함께 점검해야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>토큰 폐기·즉시 패치·2차 피해 대비</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">권한 축소 · ATS 업그레이드 · 주장 검증</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 클라우드 운영팀</strong> — Ivanti 연동 앱 권한 축소, 토큰 폐기, M365·Graph 이상 로그인 헌팅</li>
+      <li><strong>NOW · 호스팅·네트워크팀</strong> — ATS를 9.2.17 또는 10.2.2로 업그레이드하고 IP ACL 점검</li>
+      <li><strong>TODAY · 금융·리테일</strong> — 현대차증권 고객 계좌비밀번호 변경 권고, Guitar Center 결제 카드 부정사용 모니터링</li>
+      <li><strong>MON · 공공·보안팀</strong> — K-water 탈취 주장 검증, HMRC 후속 통지, 한수원·한전·수자원 협력망 위협 정보 공유</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>즉시 토큰 폐기와 ATS 패치, 비로그인 API 점검, K-water 주장 검증을 우선순위로 정리했다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
