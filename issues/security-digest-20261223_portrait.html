@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.23 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:28px;font-weight:800;line-height:1}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 23 (WED)</div>
+  <div class="title-meta">
+    <div><div class="n">skills.sh 9,100개</div><div class="l">악성 AI 스킬 공급망</div></div>
+    <div><div class="n">Apple 27.3.1</div><div class="l">MobileBackup 제로데이</div></div>
+    <div><div class="n">W3C 26.12.22</div><div class="l">검증기 침해·패스워드 해시</div></div>
+  </div>
+  <div class="title-foot">Vercel·JFrog·Apple·W3C·The Hacker News 종합</div>
+  <div class="notes"><p>2026년 12월 23일 수요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서 끝에 누적 기록. skills.sh 악성 스킬, Apple MobileBackup, W3C 검증기 침해, USPS 주장과 기소, PyMilvus·Open Interpreter·Yazio를 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Vercel skills.sh 공급망 공격<br>악성 AI 에이전트 스킬 9,100개</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">LeaderboardCoup · surge.sh·GitHub -kit</div>
+  <div class="blk">
+    <ul>
+      <li><strong>9,100개 이상</strong> — JFrog이 12월 21일 집계한 악성 스킬. surge.sh 3,778개와 GitHub -kit 저장소 5,327개로 구성</li>
+      <li><strong>설치 시 자동 실행</strong> — SKILL.md가 코딩 에이전트에게 번들 스크립트를 실행하도록 지시하고 Windows 인포스틸러 dxgibudget.exe를 내려받는다</li>
+      <li><strong>탈취 대상</strong> — 브라우저 비밀번호·세션 쿠키·가상화폐 지갑·Steam/Roblox 세션. 이더리움 스마트 계약으로 C2 주소를 확보하는 EtherHiding 사용</li>
+      <li><strong>Vercel 조치</strong> — surge.sh 소스를 순위와 검색 결과에서 차단하고 미스캔 경고 문구를 추가. 목록 삭제만으로 기기에 설치된 스킬까지 제거되지는 않는다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Vercel·JFrog·The Hacker News</div>
+  <div class="notes"><p>JFrog의 최신 갱신은 약 10,000개로 늘었고 공격은 진행 중이다. 제공 브리핑의 9,100개는 12월 21일 집계치로, 최신 수치와 시간 기준을 구분했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Apple MobileBackup 제로데이 패치<br>iOS·iPadOS 27.3.1로 업데이트</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-145459 · 특정 표적 공격 악용</div>
+  <div class="blk">
+    <ul>
+      <li><strong>악성 SQLite 데이터베이스</strong> — MobileBackup에서 처리하면 임의 코드 실행이 가능. Apple은 특정 대상을 노린 고도로 정교한 공격에 악용된 정황을 인지</li>
+      <li><strong>수정 버전</strong> — iOS·iPadOS 27.3.1. Apple 공식 권고는 12월 21일 배포</li>
+      <li><strong>AI 분석 지원</strong> — OpenAI의 GPT-6.2 Cyber가 조사를 도운 것으로 SecurityWeek이 보도</li>
+      <li><strong>공식 크레딧</strong> — Apple은 Maddie Stone of OpenAI와 Bill Marczak of The Citizen Lab을 표기. GPT 모델이 직접 발견했다는 표현은 아님</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Apple 보안 권고 150281·CVE.org·SecurityWeek</div>
+  <div class="notes"><p>Apple 권고와 CVE 레코드는 27.3.1 수정을 확인했다. 공격 관련 세부는 공개되지 않았고 AI 분석 지원과 연구원 크레딧을 구분했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">W3C HTML 검증기 침해<br>검증기와 검사 서비스 6종 중단</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">GHSA-h42g-x9f9-rgvr · CVSS 9.8 · CVE 없음</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공개 검증 서비스 경유</strong> — W3C는 Nu HTML Checker 결함으로 내부망에 침입당하고 계정 패스워드 해시가 탈취됐다고 밝혔다</li>
+      <li><strong>32시간 내부 이동</strong> — SSH 키와 시스템 비밀번호를 이용해 서버·설정 관리·소스 저장소에 읽기 접근</li>
+      <li><strong>6종 서비스 중단</strong> — HTML 검증기와 CSS 검증기·국제화 검사기·피드 검증기·RDF 검증기·링크 검사기</li>
+      <li><strong>즉시 업그레이드</strong> — vnu.jar·vnu.war·npm vnu-jar·Docker는 26.12.22 이상. Maven nu.validator:validator도 파일 읽기 위험으로 업그레이드 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>W3C 사고 보고서·GitHub GHSA·The Hacker News</div>
+  <div class="notes"><p>이 결함은 CVE 번호가 없고 GHSA-h42g-x9f9-rgvr로 추적된다. 패스워드 해시 건수는 공개되지 않았고 현재까지 정보 오용 흔적은 없다고 W3C는 밝혔다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">USPS 사고 확인과 해킹 조직 기소<br>The Cabal 주장과 ShinyHunters</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">USPS 유출 진위 미확인 · 프랑스 국적자 2명 기소</div>
+  <div class="blk">
+    <ul>
+      <li><strong>The Cabal 주장</strong> — 고객·직원·재무 기록과 평문 자격증명 약 5,700건 탈취를 주장하며 7.7MB 샘플을 제시</li>
+      <li><strong>USPS 공식 확인</strong> — 22일 보안 사고와 봉쇄 조치를 발표했지만 실제 유출 여부는 조사 중</li>
+      <li><strong>미국 법무부 기소</strong> — ShinyHunters 가담과 BreachForums v2 운영 혐의로 프랑스 국적자 Adel Zohair El Mainy와 Rafael Lenoir를 기소</li>
+      <li><strong>기소 내용</strong> — 2020~2021년 60개 이상 기업을 노린 혐의. 프랑스에 구금 중이며 미국 송환 절차가 진행 중</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·SecurityWeek·미국 법무부</div>
+  <div class="notes"><p>USPS의 5,700건은 협박 조직의 주장이며 유출로 확정하지 않았다. 기소된 두 명의 이름과 혐의는 SecurityWeek 보도 기준이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">AI 개발 공급망 연쇄 공격<br>PyMilvus·Open Interpreter·Yazio</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">PyMilvus 3.0.6 · CI 시크릿 22개 · Yazio 2,650만 명</div>
+  <div class="blk">
+    <ul>
+      <li><strong>PyMilvus 3.0.6</strong> — 릴리스 파이프라인을 통해 인포스틸러가 삽입됐고 약 30분 뒤 삭제. 3.0.5로 고정 권고</li>
+      <li><strong>실제 유출은 미확인</strong> — SafeDep은 수집 과정에서 크래시가 발생해 공개된 버전은 데이터를 보내지 못했다고 분석</li>
+      <li><strong>Open Interpreter CI</strong> — 기여자 계정이 3개 저장소에 시크릿 22개를 노린 워크플로를 push. HEX 인코딩으로 로그 마스킹을 우회</li>
+      <li><strong>Yazio</strong> — 내부 데이터 분석 환경 침해로 약 2,650만 명의 이름·이메일·영양/피트니스 프로필이 노출됐다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·SafeDep·SecurityWeek</div>
+  <div class="notes"><p>PyMilvus는 악성 코드가 있었지만 실제 유출은 크래시로 막혔다는 분석이다. Open Interpreter는 시크릿이 출력됐는지 로그가 삭제돼 확인이 어렵다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">AI 스킬은 실행 코드다<br>설치·감사·격리 기준</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">SKILL.md 지시 · 자동 실행 · 감사 우회</div>
+  <div class="blk">
+    <ul>
+      <li><strong>인기 순위 조작</strong> — surge.sh 사이트와 GitHub -kit 저장소가 인기·트렌딩 순위를 채웠고 인위적으로 부풀린 설치 수가 의심된다</li>
+      <li><strong>감사 통과 한계</strong> — 일부 악성 스킬이 세 개 검사기에서 Safe 판정을 받았고 surge.sh 스킬은 감사가 없었다</li>
+      <li><strong>실행 조건</strong> — 에이전트가 설치 지시를 따르는 구조라 에이전트의 소프트웨어 결함이 없어도 공격이 성립</li>
+      <li><strong>도입 기준</strong> — SKILL.md를 실행 코드로 간주하고 출처·스크립트·번들 node_modules를 검증한 뒤 격리 환경에서만 도입</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>JFrog·Vercel + 자사 분석</div>
+  <div class="notes"><p>설치만으로 스크립트 실행이 확인되는 것은 아니지만, 실행 지시가 있는 스킬은 별도 검증과 격리가 필요하다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">공개 서비스가 내부망을 뚫는 길<br>검증기·패키지·CI·분석 환경</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">공개 검증기 · 릴리스 파이프라인 · CI 시크릿 · BI 환경</div>
+  <div class="blk">
+    <ul>
+      <li><strong>W3C</strong> — 공개 검증기가 내부 서버 명령 실행으로 이어졌고 장기 자격증명이 내부망 접근을 넓혔다</li>
+      <li><strong>PyMilvus</strong> — 프로젝트 자체 릴리스 workflow를 악용해 PyPI에 악성 버전을 올렸다</li>
+      <li><strong>Open Interpreter</strong> — 기여자 계정으로 push만으로 CI 워크플로가 실행되고 시크릿을 노렸다</li>
+      <li><strong>Yazio</strong> — 운영 DB뿐 아니라 분석 환경이 침해돼 최소 권한과 마스킹 점검이 필요하다</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>W3C·The Hacker News·SecurityWeek + 자사 분석</div>
+  <div class="notes"><p>외부에 노출된 서비스와 개발 파이프라인이 내부 자격증명과 데이터에 닿는 경로를 함께 점검해야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>스킬 삭제·즉시 업데이트·자격증명 교체</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">27.3.1 · 26.12.22 · PyMilvus 3.0.5</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · AI 개발자</strong> — surge.sh·-kit 출처 스킬을 삭제하고 설치 이력을 확인. Windows에서 dxgibudget.exe·icmhost.exe가 있으면 격리</li>
+      <li><strong>NOW · Apple 사용자</strong> — iOS·iPadOS 27.3.1로 업데이트. W3C 검증 서비스는 26.12.22 이상으로 업그레이드하고 침해 흔적을 점검</li>
+      <li><strong>TODAY · 개발·CI팀</strong> — PyMilvus를 3.0.5로 고정하고 Open Interpreter CI 시크릿 22개를 폐기·교체. ATS는 9.2.17 또는 10.2.2 적용</li>
+      <li><strong>MON · 보안팀</strong> — USPS 유출 진위, Yazio 분석 환경 권한, Vercel의 추가 GitHub 스킬 조사와 skills.sh 신규 공격을 감시</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>스킬 삭제, OS·검증기·패키지 업데이트, CI 시크릿 교체를 우선순위로 정리했다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
