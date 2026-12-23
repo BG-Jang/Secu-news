@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.24 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 24 (THU)</div>
+  <div class="title-meta">
+    <div><div class="n">ServiceNow</div><div class="l">제로데이</div></div>
+    <div><div class="n">138대</div><div class="l">Artifactory</div></div>
+    <div><div class="n">21,337</div><div class="l">AI 패치</div></div>
+  </div>
+  <div class="title-foot">ServiceNow·Trellix·KOCES·Hunt.io·Anthropic·MongoDB·Sompo·ASIC 종합</div>
+  <div class="notes"><p>2026년 12월 24일 목요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서 끝에 누적 기록. ServiceNow·Trellix 제로데이, 국내 결제·의료·여행 플랫폼 침해, AI 방산 공격, AI 취약점 탐지와 MongoDB 결함, Sompo 협력사 사고와 ASIC 선제 중단을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">ServiceNow·Trellix 제로데이 동시 경보<br>CISA KEV·HX 3건 패치</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-138442 · CVSS 4.0 9.3 · CISA 12.25 마감</div>
+  <div class="blk">
+    <ul>
+      <li><strong>ServiceNow AI 플랫폼</strong> — 안전하지 않은 리플렉션으로 비인증 원격 공격자가 샌드박스를 벗어나 임의 코드를 실행할 수 있는 결함. ServiceNow는 패치 전 제한적 악용을 확인</li>
+      <li><strong>CISA KEV</strong> — 12월 22일 등재, 연방 민간기관은 12월 25일까지 패치와 포렌식 트리아지 완료. 호스팅 환경은 업데이트 배포, 자체 운영 환경은 즉시 적용</li>
+      <li><strong>Trellix HX</strong> — CVE-2026-13403·107105·107101 등 치명적 결함 3건을 패치. 이 중 1건은 비인증 원격 장악이 가능한 제로데이 악용으로 확인</li>
+      <li><strong>자동 업데이트</strong> — Trellix는 12월 12일부터 자동 핫픽스를 배포하고 최신 보안 콘텐츠 999.108·999.208 이상을 권고</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>CISA KEV·ServiceNow CVE·Trellix 권고·SecurityWeek</div>
+  <div class="notes"><p>브리핑의 CISA 등재일을 12월 22일로 정정했다. ServiceNow AI 플랫폼의 9.3은 CVSS 4.0이며 NVD는 CVSS 3.1 10.0으로 채점했다. Trellix HX 어플라이언스는 3건 모두 제로데이가 아니라 1건 제로데이와 3개 치명적 결함으로 구분했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">국내 결제·의료·여행 플랫폼 연쇄 침해<br>SmartRPA·투어비스</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">암호화 카드 데이터·복호화 함수 동시 실행 · 로그인 우회</div>
+  <div class="blk">
+    <ul>
+      <li><strong>한국신용카드결제 SmartRPA</strong> — 12월 12일 오전 11시 24분 침해, 나흘 뒤인 16일 오후 6시 51분 인지. 고객번호·이름·신용카드번호·현금영수증 휴대전화번호가 유출 항목에 포함</li>
+      <li><strong>원본 번호 노출 우려</strong> — 카드번호는 암호화 상태였지만 같은 시스템에서 암호화 데이터와 복호화 관련 함수가 실행된 사실이 확인. 실제 평문 유출은 확정되지 않음</li>
+      <li><strong>일산백병원</strong> — 가맹점인 병원의 외부 비인가 접근으로 환자번호 유출 안내가 이어짐. 한국신용카드결제는 탈취 계정 삭제·해외 IP 차단·접속 IP 화이트리스트를 적용</li>
+      <li><strong>투어비스·타이드스퀘어</strong> — 17일 밤부터 18일 새벽까지 로그인 확인을 우회한 무단 조회. 이름·아이디·회원번호·휴대전화번호·이메일·회원 상태 6개 항목, 결제·카드 정보는 미포함</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 148203·148132</div>
+  <div class="notes"><p>원본 카드번호 노출은 우려이며 확정 유출이 아니다. 투어비스 피해 규모는 공개되지 않았고 결제·카드 정보는 유출되지 않았다고 회사가 밝혔다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">AI 에이전트가 방산·항공우주 130곳 공략<br>Artifactory 320대 테스트·138대 관리자 장악</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">Hunt.io 노출 인프라 · 인간이 표적·범위 설정</div>
+  <div class="blk">
+    <ul>
+      <li><strong>130곳 이상 표적</strong> — 미국·유럽 항공우주·방산 기업, 부품 공급사, 무기 제조사, 정책 연구기관. 10~11월 네 개 서버에 약 3만 개 파일이 노출돼 작전 전체가 확인</li>
+      <li><strong>AI와 인간의 역할</strong> — 에이전트가 대부분의 작업을 실행했지만 인간이 표적 목록과 범위를 설정. CISA와 각국 CERT에 결과 공유</li>
+      <li><strong>Artifactory 장악</strong> — AI 에이전트가 약 320대 서버를 테스트해 138대의 관리자 권한을 확보하고 수십 곳에서 명령 실행을 기록</li>
+      <li><strong>귀속 미확정</strong> — Artex 노드에는 130개 표적·42개 테스트·26개 발견 기록. 운영 파일에 중국어 자료가 있지만 특정 조직으로 귀속하지 않음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek·Hunt.io</div>
+  <div class="notes"><p>공격자 귀속은 미확정이다. AI가 모든 것을 자율적으로 표적 선정했다고 단정하지 않고, 인간이 설정한 범위 안에서 에이전트가 자동화된 탐침과 착취를 수행한 구조로 기술했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">AI 취약점 탐지의 양면성<br>Anthropic 21,337건 패치 · MongoDB 무패치 결함</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-155101 · CVSS 4.0 9.3 / 3.1 9.8 · KEV 미등재</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Anthropic OSS Scanner</strong> — 594개 프로젝트가 참여해 유지관리자가 스캐너 보고 결함 21,337건을 패치. 12월 15일 기준 보고 85,077건 중 25% 수정</li>
+      <li><strong>심각도별 성과</strong> — 고·치명적 보고 12,253건 중 4,378건(36%) 수정. 전체 중앙값 6.6일, 고·치명적 4.7일</li>
+      <li><strong>MongoDB Ops Manager</strong> — CVE-2026-155101은 유니코드 대소문자 처리 불일치로 비인증 공격자가 다른 로컬 계정, 특히 Global Owner의 비밀번호를 바꿀 수 있음</li>
+      <li><strong>무패치·미등재</strong> — 8.0.0~8.0.29·9.0.0~9.0.3 영향. 23일 기준 수정 버전 미지정, CISA는 악용 없음·자동화 가능으로 평가하고 KEV에는 미등재</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Anthropic 연구·MongoDB CVE·NVD·CISA KEV·The Hacker News</div>
+  <div class="notes"><p>MongoDB 관리 콘솔 계정 문제이며 MongoDB 데이터베이스 계정과 구분된다. NVD는 분석 대기 상태이고 벤더는 CVSS 4.0 9.3·3.1 9.8을 제시했다. 초대 전용 설정은 노출 축소이지 근본 패치는 아니다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">협력사 설문 시스템 침해와 연말 선제 중단<br>Sompo 최대 2,757만 건 · ASIC</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">i-entry · 최대 27.57백만 건 영향 가능 · 12.23 17시~01.04 09시</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Sompo·Scala Communications</strong> — 12월 4일 오전 3시 28분부터 오후 6시 11분까지 i-entry 서버에 비인가 접근. Sompo 자체 시스템 침해는 확인되지 않음</li>
+      <li><strong>최대 2,757만 건</strong> — 이름·연락처·증권번호·생년월일·설문 응답 등 영향 가능 기록. 건강 관련 내용이 포함될 수 있으며 은행·카드·주민등록번호는 확인되지 않음</li>
+      <li><strong>확정 피해와 구분</strong> — 현재까지 온라인 공개나 부정 사용 증거는 없음. 10월 i-ask 사고와는 별개 사건</li>
+      <li><strong>ASIC 선제 중단</strong> — 온라인 등록·포털·거래 서비스가 12월 23일 오후 5시부터 2027년 1월 4일 오전 9시까지 중단. 웹사이트·Moneysmart는 유지</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Sompo 공식 공지·SecurityWeek·ASIC</div>
+  <div class="notes"><p>27.57백만 건은 영향 가능 추정치이며 확정 유출 인원이 아니다. 호주 증권투자위원회(ASIC)는 호주 신호국과 정부의 권고에 따라 공격 표면을 줄이기 위한 예방 조치로, 중단 사유만으로 인한 기한 지연에는 제재나 연체료를 부과하지 않는다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">중앙 제어 평면과 공급망 거점<br>ServiceNow·Trellix·Artifactory·MongoDB</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">외부 노출·관리 포털·저장소·계정 등록</div>
+  <div class="blk">
+    <ul>
+      <li><strong>중앙 제어 평면</strong> — IT 서비스 관리와 엔드포인트 보안 관리 포털은 고가치 표적. 직접 인터넷 노출을 차단하고 패치 적용 여부를 자동 검증</li>
+      <li><strong>Artifactory</strong> — 빌드 산출물과 컨테이너 이미지를 보관하는 공급망 거점. 외부 노출·관리자 권한·명령 실행 기록을 점검</li>
+      <li><strong>MongoDB</strong> — 기본값인 자체 회원가입이 계정 장악의 출발점. 초대 전용 설정과 네트워크 제한을 적용하고 비밀번호 재설정 감사 기록을 확인</li>
+      <li><strong>AI 에이전트</strong> — 인간이 설정한 범위와 자동화된 착취가 결합된 구조. 에이전트 권한·표적 목록·명령 로그에 대한 거버넌스가 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>CISA·Trellix·Hunt.io·MongoDB + 자사 분석</div>
+  <div class="notes"><p>패치 적용만으로 침해 흔적 제거를 보장하지 않으므로 포렌식 트리아지와 로그 점검을 병행해야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">데이터 보호와 제3자 리스크<br>암호화 키 분리·토큰화·협력사 관리</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">HSM·토큰화·최소 권한·연말 대응</div>
+  <div class="blk">
+    <ul>
+      <li><strong>KOCES</strong> — 암호화 데이터와 복호화 함수가 같은 환경에 있으면 권한 탈취 시 원본이 노출될 수 있다. HSM 기반 키 분리와 카드 데이터 토큰화가 필요</li>
+      <li><strong>Sompo</strong> — 외부 설문 시스템이 침해 경로가 됐다. 외부 서비스 목록과 보안 평가·사고 통지 기한을 관리</li>
+      <li><strong>투어비스</strong> — 로그인 우회로 무단 조회가 이뤄졌다. 인증 흐름·세션 무효화·제휴 계정 모니터링을 점검</li>
+      <li><strong>연말 대응</strong> — ASIC 중단은 공격 표면을 줄이는 예방책. 인력 공백기에 대비한 오프라인 절차·기한 예외·모니터링을 준비</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·Sompo·ASIC + 자사 분석</div>
+  <div class="notes"><p>유출 가능 기록과 확정 피해를 구분하고, 협력사 사고도 자체 시스템 침해와 같은 수준의 대응 절차를 적용해야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>패치·노출 차단·키 분리·로그 점검</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">ServiceNow 12.25 · Trellix 보안 콘텐츠 · MongoDB 초대 전용</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · ServiceNow·Trellix</strong> — 벤더 패치와 최신 보안 콘텐츠를 적용하고 관리 포털을 신뢰 IP로 제한. 포렌식 트리아지를 수행</li>
+      <li><strong>NOW · MongoDB</strong> — 자체 회원가입을 끄거나 초대 전용으로 설정하고 콘솔 네트워크를 제한. 비밀번호 재설정·변경 감사 기록을 확인하고 수정 빌드를 벤더에 확인</li>
+      <li><strong>TODAY · 결제·여행·보험 협력사</strong> — HSM 키 분리와 카드 토큰화를 적용하고 제3자 접근·인증 로그를 점검. 스미싱·보이스피싱을 감시</li>
+      <li><strong>MON · 보안팀</strong> — Artifactory 외부 노출·관리자 로그를 확인하고 MongoDB 수정 릴리스와 ASIC 서비스 재개 일정을 추적</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>패치, 관리 포털 노출 차단, 암호화 키 분리, 감사 로그 점검을 우선순위로 정리했다.</p></div>
+</section>
+
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
