@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.25 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 25 (FRI)</div>
+  <div class="title-meta">
+    <div><div class="n">PaperCut</div><div class="l">12.28 패치 전 차단</div></div>
+    <div><div class="n">SMB 7.4</div><div class="l">RDMA 주의</div></div>
+    <div><div class="n">50GB</div><div class="l">커리어넷 주장</div></div>
+  </div>
+  <div class="title-foot">PaperCut·Microsoft·Samba·커리어넷·Trellix·Movable Type·Sansec 종합</div>
+  <div class="notes"><p>2026년 12월 25일 금요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서 끝에 누적 기록. PaperCut, Windows SMB, 커리어넷, Trellix·Movable Type, 결제 스크립트 공급망 공격을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">PaperCut NG/MF AI 지원 공격<br>12.28 패치 전 인터넷 차단</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">26.0.8·25.0.15 · 12.28 23:00 UTC · 외부 접속 차단</div>
+  <div class="blk">
+    <ul>
+      <li><strong>PaperCut</strong> — AI 생성 다단계 공격으로 인터넷 노출 NG/MF 서버의 표적 침해를 확인. Anthropic 연구팀과 외부 전문가가 복합 착취 체인을 확인</li>
+      <li><strong>패치 일정</strong> — 26.0.8·25.0.15는 12월 28일 23:00 UTC(한국 29일 오전 8시) 배포 예정. 그전까지 방화벽·역프록시를 포함한 모든 외부 유입을 차단</li>
+      <li><strong>버전 대응</strong> — 26.0.7·25.0.14도 업그레이드 필요. 24 이전은 26으로 올린 뒤 새 패치를 적용. Hive·Pocket·Mobility Print·Print Deploy는 영향 없음</li>
+      <li><strong>미공개 사항</strong> — CVE 식별자·공격자·피해 서버 수는 공개되지 않음. 침해가 의심되면 클린 백업으로 재구축</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>PaperCut 공식 사전 공지·The Hacker News</div>
+  <div class="notes"><p>공식 일정은 12월 29일 10:00 AEDT와 12월 28일 23:00 UTC를 함께 표기한다. AI가 모든 공격을 자율 수행했다는 단정은 하지 않고 PaperCut의 'AI 생성 다단계 공격' 표현을 따른다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Windows SMB 3.1.1 무패치 결함<br>CVE-2026-126983 · RDMA는 암호화 강제</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVSS 3.1 7.4 · AES-GMAC 논스 재사용 · 블루스크린 0x27</div>
+  <div class="blk">
+    <ul>
+      <li><strong>영향 범위</strong> — Windows 11 23H2~26H2·Windows Server 2022/2025. Microsoft는 업데이트를 개발 중이며 Samba는 12월 10일 4.25.3·4.24.10·4.23.14를 선패치</li>
+      <li><strong>공격 조건</strong> — AES-GMAC 서명 세션에서 Multichannel 바인딩 시 메시지 ID가 초기화돼 같은 키·논스로 서명 2개를 수집하면 위조 가능. 서버 계정 없이 파일 읽기·수정·삭제</li>
+      <li><strong>RDMA 주의</strong> — SMB 암호화 강제만 적용. AES-CMAC 폴백은 블루스크린 0x27, Multichannel 해제는 SMB Direct 중단을 유발</li>
+      <li><strong>임시 조치</strong> — TCP 445을 신뢰 세그먼트로 제한하고 기존 세션을 점검. 암호화는 양쪽 끝이 SMB 3.0 이상이어야 함</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Microsoft ADV260003·Samba·The Hacker News</div>
+  <div class="notes"><p>Microsoft는 CVSS 3.1 7.4, Samba는 8.1로 채점했다. Windows와 Samba 패치는 별도이므로 혼합 환경은 두 경로를 모두 추적해야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">커리어넷 재피격 정황<br>건라 50GB 주장·개인회원 샘플 공개</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Gunra · DLS 샘플 6장 · 2024년 160만 명 유출</div>
+  <div class="blk">
+    <ul>
+      <li><strong>50GB 탈취 주장</strong> — 건라(Gunra)는 12월 22일 커리어넷을 피해 기업으로 등록하고 50GB 탈취를 주장한 뒤 협상 기한 경과 후 샘플을 공개</li>
+      <li><strong>샘플 공개</strong> — 다크웹 DLS에 개인회원 ID·이름·생년월일·휴대전화·이메일·주소 리스트와 내부 폴더 캡처 등 이미지 6장을 업로드</li>
+      <li><strong>반복 침해</strong> — 한국직업능력연구원 운영 플랫폼이며 2024년 인텔브로커 해킹으로 160만 명 유출을 시인한 이력</li>
+      <li><strong>확정 범위</strong> — 50GB 전체 탈취와 실제 유출 규모는 미확인. 계정·세션 무효화, 접속 로그 점검, DLS 감시와 2차 피싱 차단이 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 148240·DailySecu 210452</div>
+  <div class="notes"><p>50GB는 공격자의 주장이고 샘플 이미지만 확인된다. 2024년 160만 명은 당시 보도 기준이며 이번 사고의 확정 피해 인원은 아니다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Trellix HX·Movable Type 악용<br>KEV 범위와 수정 버전 구분</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">HX CVSS 10.0·9.2 · Movable Type KEV 2건·12.26</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Trellix HX</strong> — CVE-2026-13403(SSRF→RCE, CVSS 4.0 10.0), CVE-2026-107101(호스트 헤더 인증 우회, 9.2), CVE-2026-107105(임의 파일 업로드, 9.2)</li>
+      <li><strong>Trellix 대응</strong> — 1건 제로데이 악용을 확인하고 자동 핫픽스·보안 콘텐츠를 배포. ENISA KEV 3건, CISA KEV는 미등재</li>
+      <li><strong>Movable Type</strong> — CVE-2026-125615·144980은 CISA KEV·12월 26일 시한. CVE-2026-139968(Perl 코드 주입, CVSS 4.0 9.3)은 KEV 미등재</li>
+      <li><strong>수정 버전</strong> — 125615는 9.3.2·9.0.12·8.8.8, 144980·139968은 9.3.3·9.0.13·8.8.9·Premium 2.21</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Trellix·CVE.org·CISA KEV·SecurityWeek·Aviatrix</div>
+  <div class="notes"><p>Aviatrix는 3건을 모두 제로데이로 기술하지만 Trellix 공식 권고는 1건 제로데이와 3개 치명적 결함으로 구분한다. Movable Type 139968도 악용 경고를 받았지만 CISA KEV에는 아직 없다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">DigiCert·Barnes & Noble 결제 스크립트<br>QuickFetch 클라이언트 측 공급망 공격</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">OneLink·WebRTC·RSA 스키머 · CSP만으로 부족</div>
+  <div class="blk">
+    <ul>
+      <li><strong>QuickFetch</strong> — 12월 21일 Barnes & Noble 사이트 스크립트를 변경하고 22일 DigiCert 쇼핑 카트에 카드 스키머를 심음</li>
+      <li><strong>공격 경로</strong> — DigiCert는 번역 서비스 OneLink를 통해 로더가 유입돼 WebRTC로 공격자 서버와 연결되고 카드 정보를 RSA로 암호화해 전송</li>
+      <li><strong>탐지 한계</strong> — 스키머는 파일로 남지 않아 HTTP 요청 감시만으로 찾기 어렵고 CSP connect-src도 WebRTC를 차단하지 않음</li>
+      <li><strong>확산</strong> — Gap·Lowe's 등 리테일·티켓 사이트로 확대. SRI·스크립트 무결성 감시·알 수 없는 도메인 차단·결제 페이지 로그 점검이 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Sansec</div>
+  <div class="notes"><p>서버가 안전해도 브라우저에서 실행되는 외부 스크립트가 침해되면 결제 데이터가 실시간 유출될 수 있다. CSP만으로는 WebRTC 경로를 막을 수 없다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">패치 공백기의 노출 관리<br>PaperCut·SMB·Trellix·Movable Type</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">차단·암호화·KEV·수정 버전</div>
+  <div class="blk">
+    <ul>
+      <li><strong>PaperCut</strong> — 패치 전까지 인터넷 노출을 차단하고 침해 지표를 점검. 패치 후에도 침해 흔적을 확인</li>
+      <li><strong>SMB</strong> — AES-GMAC 협상 여부와 RDMA 사용 여부를 먼저 목록화하고 RDMA는 암호화 강제만 선택</li>
+      <li><strong>Trellix</strong> — 관리 콘솔을 신뢰 IP로 제한하고 자동 업데이트와 침해 지표 기반 포렌식을 병행</li>
+      <li><strong>Movable Type</strong> — KEV 2건과 비KEV 139968을 구분해 수정 버전을 적용하고 지원 종료 버전은 지원 버전으로 전환</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>공식 권고·CVE·CISA KEV + 자사 분석</div>
+  <div class="notes"><p>패치 적용과 침해 제거는 별개이므로 패치 후 로그와 백업 상태를 함께 확인해야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">브라우저·계정·공급망의 동시 방어<br>결제 스크립트·회원 계정·제3자 스크립트</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">SRI·CSP·WebRTC·계정 무효화</div>
+  <div class="blk">
+    <ul>
+      <li><strong>결제 페이지</strong> — SRI와 스크립트 무결성 감시를 적용하고 WebRTC·비HTTP 연결을 별도 통제</li>
+      <li><strong>커리어넷</strong> — 탈취 계정과 세션을 무효화하고 회원 비밀번호 재설정·이상 로그인·DLS 공개를 감시</li>
+      <li><strong>제3자 스크립트</strong> — 공급사 변경 이력과 도메인 신규 등록을 추적하고 CSP만 신뢰하지 않음</li>
+      <li><strong>반복 침해</strong> — 근본 아키텍처와 최소 권한, 제3자 접근 통제를 개선하고 이행을 점검</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Sansec·보안뉴스 + 자사 분석</div>
+  <div class="notes"><p>클라이언트 측 공격은 서버 패치만으로 해결되지 않으며 계정과 브라우저, 공급사까지 함께 방어해야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>차단·암호화·계정 무효화·스크립트 점검</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">PaperCut 12.28 · SMB RDMA · Movable Type 12.26</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · PaperCut 운영자</strong> — 26.0.8·25.0.15 전까지 모든 외부 유입을 차단하고 침해 지표·클린 백업을 점검</li>
+      <li><strong>NOW · Windows·Samba 운영자</strong> — RDMA는 SMB 암호화 강제, 그 외는 AES-GMAC 제거 또는 Multichannel 해제를 검토하고 TCP 445을 제한</li>
+      <li><strong>TODAY · 커리어넷·결제 사이트</strong> — 회원 계정·세션 무효화, SRI·스크립트 무결성 감시, WebRTC와 알 수 없는 도메인 차단</li>
+      <li><strong>MON · 보안팀</strong> — Movable Type 12월 26일 KEV 시한과 PaperCut 12월 28일 패치를 추적하고 Trellix 침해 지표를 확인</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>패치 일정과 노출 차단, 계정·브라우저·공급사 점검을 우선순위로 정리했다.</p></div>
+</section>
+
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
