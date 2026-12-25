@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.26 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 26 (SAT)</div>
+  <div class="title-meta">
+    <div><div class="n">NKS·STS</div><div class="l">전 고객 키 비활성화</div></div>
+    <div><div class="n">86만 명</div><div class="l">세관신고 웹 유출</div></div>
+    <div><div class="n">Anacron</div><div class="l">Ubuntu 26.10 패치</div></div>
+  </div>
+  <div class="title-foot">네이버클라우드·관세청·Anacron·은행연합회·서울대병원·연세대·워드프레스 종합</div>
+  <div class="notes"><p>2026년 12월 26일 토요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서 끝에 누적 기록. 네이버클라우드 NKS, 관세청 세관신고 웹, Anacron 백도어, 국내 금융·의료·대학 침해, 워드프레스 대규모 스캔을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">네이버클라우드 NKS 침해<br>관리자 연락처 유출·STS 비활성화</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">NKS · 관리자 이메일·전화번호 · STS 전 고객 비활성화</div>
+  <div class="blk">
+    <ul>
+      <li><strong>침해 인지·신고</strong> — 22~23일 비정상 접근 시도 인지, 개인정보보호위원회·KISA 등 관계 기관에 신고</li>
+      <li><strong>유출 범위</strong> — 일부 고객사 관리자 이메일·전화번호, 해당 공공기관 대민 서비스 이용자 피해는 없다고 회사 설명</li>
+      <li><strong>긴급 조치</strong> — 외부 접근 차단·관리자 인증 수단 파기, 전체 클라우드 고객 대상 임시 인증 키(STS) 비활성화·재발급 안내</li>
+      <li><strong>공급망</strong> — NHN클라우드 12월 6일 침해·19일 유출 확인과 기술적 연관성은 확인되지 않음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스·ZDNet·보안뉴스 148245</div>
+  <div class="notes"><p>연합뉴스는 23일, ZDNet은 22일로 보도해 인지일을 22~23일로 표기한다. STS는 임시 인증 키 대상이며 기존 일반 접근 키는 별도 보안 조치 대상이 아니면 그대로 사용할 수 있다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">관세청 세관신고 웹<br>AI 활용 해킹 추정·약 86만 명 유출</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">2021~2026 축적 · 성명·생년월일·여권 앞 3자리 등 6개</div>
+  <div class="blk">
+    <ul>
+      <li><strong>경과</strong> — 22일 AI 활용 해킹으로 판단되는 비정상 접근 차단, 25일 공개, 국정원·KISA 합동 점검 요청</li>
+      <li><strong>유출 추정</strong> — 약 86만 명, 2021년 개설 후 5년간 축적된 입국자 정보</li>
+      <li><strong>항목</strong> — 성명·생년월일·여권번호 앞 3자리(뒤 6자리 마스킹)·일부 세관신고 내역·동반 가족 수·승무원 여부</li>
+      <li><strong>위험</strong> — 여권번호 전체 도용 위험은 낮지만 통관·해외직구 사칭 스미싱 악용 우려, 실제 유출 범위는 조사 중</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 148243·연합뉴스</div>
+  <div class="notes"><p>AI 활용은 관세청이 판단하는 정황이며 구체적인 활용 방식과 실제 유출 범위는 조사 중이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Anacron 숨겨진 백도어<br>CVE-2026-159651 · 로컬 root 코드 실행</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">Debian packaging 2.3-46~2.3-53 · Ubuntu 26.10 2.3-50ubuntu1.1</div>
+  <div class="blk">
+    <ul>
+      <li><strong>발견</strong> — 구글 보안 연구원 Charlie Schaezlein이 Debian 패키지 감사 중 해시 검증 코드에 숨긴 백도어 발견</li>
+      <li><strong>영향</strong> — 로컬 공격자가 /tmp에 특정 SHA-256과 일치하는 4KB 파일을 만들면 Anacron이 root로 페이로드 실행(CVSS 3.1 7.0 High)</li>
+      <li><strong>영향 범위</strong> — Debian unstable·testing·experimental, Ubuntu 26.10, Kali. Debian 13 stable·Ubuntu LTS·Red Hat은 영향 없음</li>
+      <li><strong>수정</strong> — Debian 2.3-53.1, Ubuntu 26.10 USN-9926-1의 2.3-50ubuntu1.1(25일 배포)</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Openwall oss-security·Ubuntu CVE/USN·BleepingComputer</div>
+  <div class="notes"><p>원 payload는 구글이 복구하지 못했고 추가 코드 실행을 위한 stager로 추정한다. 실제 공격 악용 여부는 불명이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">금융·의료·대학 연쇄 침해<br>국가안보실 민·관·군 비상 점검</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">은행연합회 5.9만 · 서울대병원 KPN · 연세대 재해킹</div>
+  <div class="blk">
+    <ul>
+      <li><strong>은행연합회</strong> — 대출모집인 조회 시스템 외부 공격으로 약 5만9000명 이름·주민등록번호·휴대전화·등록번호·계약 금융회사 등 유출, 22일 관제 이상 신호</li>
+      <li><strong>서울대병원</strong> — KPN SmartRPA 12월 12일 비인가 접근·23일 통보. 2026년 1~3월·8월 환자번호·암호화/마스킹 카드번호, 2014년 카드번호·유효기간. CVC·진료정보는 미유출</li>
+      <li><strong>연세대</strong> — 24일 서버 해킹 인지·경찰 신고, 대표 홈페이지·학사시스템 장애. 10월 포털 1만5000명 유출 후 두 달 만에 재발, 랜섬웨어 추정이며 피해 범위 조사 중</li>
+      <li><strong>국가안보실</strong> — 25일 송기호 3차장 KISA 방문, 크리덴셜 스터핑·비정상 로그인 감시 상향, 민·관·군 비상연락망 정비</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 148227·148241·148242·148244</div>
+  <div class="notes"><p>서울대병원 사고는 KPN의 SmartRPA 시스템 침해이며 병원 공지상 2014년 결제 카드정보도 포함된다. 연세대의 추가 유출·훼손 여부는 확인 중이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">대학 방화벽 경유 워드프레스<br>35만1000개 이상 스캔·6곳 웹셸</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">인도네시아 대학 OPNsense · 351,000+ · 5개 기관 6곳</div>
+  <div class="blk">
+    <ul>
+      <li><strong>인프라</strong> — 103.69.197.43/.44가 인도네시아 대학 네트워크의 FreeBSD OPNsense 방화벽, 12월 22일부터 공격자 작업 디렉터리·웹셸·콜백 수신기로 사용</li>
+      <li><strong>스캔</strong> — Contact Form 7 파일 업로드 플러그인 대상 351,000개 이상, 이어 Forminator 54,029개·File Manager 24,995개</li>
+      <li><strong>성공</strong> — 5개 기관 6개 사이트에 Alfa Team 웹셸 설치, 다수 대상은 이미 패치돼 문서화된 성공은 상대적으로 적음</li>
+      <li><strong>흔적</strong> — /Users/alireza/anbar/·/root/anbar/ 빌드 경로, UTC+03:30 아카이브, OpenCode 경로 참조 스캐너 7개로 AI 지원 정황. 공격자 신원 미확인</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Censys·The Hacker News</div>
+  <div class="notes"><p>UTC+03:30은 이란 표준시와 겹치지만 대학 위치와 공격자 신원을 단정하지 않는다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">공공 클라우드·대민 웹의 공급망<br>STS 로테이션·이상 행위 탐지</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">NKS·관세청 · 키 분리·레이트 리미팅</div>
+  <div class="blk">
+    <ul>
+      <li><strong>CSP</strong> — NKS 관리자 계정과 STS를 분리하고 전체 고객 키 재발급·앱 재시작을 자동화, CSAP 관제·권한 로테이션 점검</li>
+      <li><strong>공공 웹</strong> — 관세청처럼 축적 데이터가 큰 대민 웹은 AI 자동화 탐색에 대비해 레이트 리미팅·이상 행위 탐지·접근 기록 보존</li>
+      <li><strong>수탁사</strong> — 병원·결제 수탁사까지 포함한 공급망 사고를 하나의 연쇄로 보고 접근 통제와 모니터링을 공통 기준으로 점검</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>연합뉴스·ZDNet·보안뉴스 + 자사 분석</div>
+  <div class="notes"><p>두 CSP 사고의 기술적 연관성은 확인되지 않았으며 공급망 리스크 관리 차원에서 함께 본다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">패키지·플러그인 공급망의 무결성<br>Anacron 백도어·워드프레스 스캔</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">재현 가능한 빌드·플러그인 패치·웹셸 탐지</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Anacron</strong> — Debian packaging의 악성 커밋을 versions와 배포판별로 확인하고 수정 패키지 적용 후 /tmp 이상 파일과 root 실행 흔적 점검</li>
+      <li><strong>워드프레스</strong> — 업로드 플러그인과 코어를 패치하고 uploads 디렉터리 PHP 실행·.htaccess 변경·Alfa Team 웹셸을 탐지</li>
+      <li><strong>경유지</strong> — 대학 방화벽이 공격 인프라로 악용된 만큼 외부 방화벽 설정과 원격 접속 로그를 점검하고 경유지 차단</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Ubuntu·Openwall·Censys + 자사 분석</div>
+  <div class="notes"><p>백도어는 로컬 root, 워드프레스는 원격 플러그인 악용이므로 공격 표면과 대응 절차를 구분한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>키 재발급·패치·대민 웹 점검</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">NKS STS · Ubuntu 26.10 · KPN·연세대·워드프레스</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 네이버클라우드 고객</strong> — 기존 STS 재발급과 앱 재시작, 관리자 계정·접근 로그 점검, 일반 접근 키는 회사 공지 기준 유지 여부 확인</li>
+      <li><strong>NOW · Ubuntu 26.10·Kali·Debian testing</strong> — anacron 2.3-50ubuntu1.1 또는 2.3-53.1 이상으로 업데이트하고 /tmp·root 실행 흔적 점검</li>
+      <li><strong>TODAY · 관세청·은행연합회·서울대병원·연세대</strong> — 유출 대상 안내와 2차 피싱 차단, 카드·계정 이상 거래 감시, 수탁사 접근 통제 확인</li>
+      <li><strong>MON · 워드프레스·대학 네트워크</strong> — 플러그인 패치·웹셸 탐지·uploads PHP 실행 차단, 방화벽 경유지 로그 점검</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>패치와 침해 제거는 별개이므로 업데이트 후 로그와 파일 무결성을 함께 확인한다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
