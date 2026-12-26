@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.26 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">북한 AI 사회공학 vs<br>미 국방부 AI 사이버전</h1>
+  <div class="title-date">2026. 12. 26 (SAT)</div>
+  <div class="title-meta">
+    <div><div class="n">4억 달러+</div><div class="l">FaceStealer 18개월</div></div>
+    <div><div class="n">900+ 영상</div><div class="l">피해자 웹캠 영상 압수</div></div>
+    <div><div class="n">실시간 대응</div><div class="l">2026 사이버 전략</div></div>
+  </div>
+  <div class="title-foot">FBI·IC3·WSJ·Arctic Wolf·미 국방부 2026 사이버 전략 종합</div>
+  <div class="notes"><p>2026년 12월 26일 토요일 특집. 북한 연계 FaceStealer 사회공학과 미 국방부 2026 사이버 전략을 조사해 정리했다. 4억 달러는 FBI 기준 18개월치이며 TraderTraitor의 바이낸스 60억 달러와는 별개이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">페이스스틸러, 18개월 4억 달러+<br>딥페이크 화상통화 사회공학</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">FBI IC3 FLASH 11.12 · BlueNoroff · 900+ 웹캠 영상 압수</div>
+  <div class="blk">
+    <ul>
+      <li><strong>FBI</strong> — 북한 연계 BlueNoroff(APT38·UNC1069·Sapphire Sleet 등)가 암호화폐·Web3 업계와 오픈소스 유지관리자를 노려 18개월간 4억 달러 이상 탈취</li>
+      <li><strong>수법</strong> — 실제 피해자의 텔레그램·링크드인·슬랙·디스코드 계정을 장악해 위장 화상회의 초대, 녹화 영상과 딥페이크로 신뢰를 쌓음</li>
+      <li><strong>목표</strong> — 지갑·시드 문구·기업 네트워크·소프트웨어 저장소 계정 탈취, 공급망 공격으로 확산</li>
+      <li><strong>자금</strong> — 탈취 자금은 북한 무기 프로그램 자금으로 사용, 미 법무부는 TraderTraitor 관련 12억 달러 이상을 몰수·동결</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>FBI·IC3 FLASH(11.12)·The Hacker News</div>
+  <div class="notes"><p>900+ 웹캠 영상은 FBI가 압수한 것으로 후속 피해자 사칭에 쓰였다. 12억 달러는 바이낸스 TraderTraitor 사건과 별개 조치이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">피해자 A의 얼굴이 다음 미끼가 된다<br>5단계 자가 전파 구조</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">위장 Zoom·Teams · 타이포스쿼팅 · ClickFix</div>
+  <div class="blk">
+    <ul>
+      <li><strong>1 침해·비밀 녹화</strong> — 피해자 A의 기기와 텔레그램 등 계정을 장악, 화상통화 대기 중 웹캠을 몰래 녹화</li>
+      <li><strong>2 신뢰 계정으로 접근</strong> — 피해자 A의 계정으로 연락처에 투자·협업 명목 화상회의 초대, Calendly 일정 조율</li>
+      <li><strong>3 위장 회의 링크</strong> — uu01webzoom.us·teams.livemeet.us 같은 타이포스쿼팅 도메인으로 가짜 Zoom·Teams에 접속</li>
+      <li><strong>4 녹화 영상 재생</strong> — 저장된 피해자 영상과 딥페이크로 다수 참석자처럼 보이게 하고, 음성 문제 같은 기술 오류를 미끼로 링크 제공</li>
+      <li><strong>5 자기 감염·전파</strong> — ClickFix식 링크나 터미널 명령으로 악성코드를 심어 다음 피해자 A가 됨. Axios npm 유지관리자도 표적이 돼 WAVESHAPER RAT이 배포됨</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>FBI·IC3 FLASH·JUMPSEC·The Hacker News</div>
+  <div class="notes"><p>표적은 수개월에서 1년 뒤 지갑 잔액이 늘 때 현금화하기도 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">AI는 보조 도구가 아니라 범행의 업무 도구<br>단, 완전 자율은 아니다</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">WSJ 서버 기록 · 제미나이·챗GPT·클로드·그록</div>
+  <div class="blk">
+    <ul>
+      <li><strong>WSJ</strong> — 압수 서버에서 피해자 1,400여 명 파일, 약 1년간 30,000건 웹 기록, AI 챗봇 대화 기록 확보. 4종의 AI 서비스를 유료로 사용</li>
+      <li><strong>전 과정 활용</strong> — 표적 물색·심리 특성 분석 도구, 악성코드 개발 지원, 탈취 파일에서 지갑·금융 정보 선별, 안전장치 우회 연구까지</li>
+      <li><strong>정찰 확대</strong> — YouTube 인터뷰·컨퍼런스 영상을 스크랩해 유명인의 얼굴과 목소리를 수집, 직접 침해하지 않고도 딥페이크 제작</li>
+      <li><strong>한계</strong> — 마이크로소프트는 북한 연계 조직의 AI 활용이 기존 수법의 효율과 생산성을 높이는 수준이며 사람이 지휘한다고 평가</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>월스트리트저널(보안뉴스·뉴데일리 정리)·마이크로소프트·Arctic Wolf</div>
+  <div class="notes"><p>WSJ의 1,400명은 서버에 있던 피해자 파일 수이며 FBI의 4억 달러 집계와 기준이 다르다. FaceStealer와 위장 취업 중심 Contagious Interview는 별개의 캠페인이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 링크가 아니라 '아는 사람'이 위험하다<br>신뢰 전이의 구조</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">신뢰 계정 · 녹화 영상 · 지연 현금화</div>
+  <div class="blk">
+    <ul>
+      <li><strong>신뢰는 URL이 아니라 발신자다</strong> — 피해자의 실제 계정과 녹화 영상이라 보안 경고만으로는 막기 어렵다</li>
+      <li><strong>AI 딥페이크는 정찰을 넓힌다</strong> — 공개 영상으로 얼굴·목소리를 확보하면 표적을 먼저 침해하지 않아도 된다</li>
+      <li><strong>지연 현금화가 수명을 늘린다</strong> — 수개월에서 1년 뒤 지갑 잔액이 늘 때 탈취해 탐지 시간을 늦춘다</li>
+      <li><strong>방어는 인증·격리로</strong> — 화상회의 링크는 공식 도메인에서 직접 열고, 면접 과제와 다운로드 파일은 격리 가상머신에서 실행</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>FBI·IC3 FLASH·Arctic Wolf + 자사 분석</div>
+  <div class="notes"><p>조직은 모든 화상회의를 불신해야 하는 것이 아니라, 발신 계정의 세션 무효화와 격리 실행을 기본값으로 둬야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 미 국방부 2026 사이버 전략<br>침입 전 무력화, 자동화와 인간 감독</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">AI 모델·데이터·컴퓨트 보호 · 실시간 대응</div>
+  <div class="blk">
+    <ul>
+      <li><strong>위협 진단</strong> — AI가 공격 수단과 표적을 확대하고 취약점 악용을 자동화해 시간을 단축. 최첨단 AI 모델은 군사 우위의 핵심 자산이자 주요 표적</li>
+      <li><strong>보호 범위 확대</strong> — 모델뿐 아니라 학습 데이터·컴퓨팅 자원·디지털 인프라까지 함께 보호</li>
+      <li><strong>실시간 대응 전환</strong> — 침투 후 대응에서 벗어나 이상 징후 탐지·공격 예측·즉각 대응으로, 침입 이전에 위협을 무력화</li>
+      <li><strong>인력 재편</strong> — 규모 중심에서 전투 실효성 중심으로, 클라우드·최첨단 AI·운영기술(OT)·산업제어시스템(ICS) 전문 인력 양성. 자동화가 탐지·격리를 돕고 인간이 감독·판단</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>미 국방부 2026 사이버 전략 비기밀 요약본(보안뉴스 정리)</div>
+  <div class="notes"><p>DoD 원문 PDF는 이 환경에서 직접 확인하지 못해 비기밀 요약본을 정리한 보안뉴스 보도를 출처로 삼았다. 세부 이행 일정은 공개되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>화상회의 검증·격리 실행·AI 자산 보호</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">공식 도메인 직접 접속 · 격리 VM · 세션 무효화</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 개발자·암호화폐 종사자</strong> — 화상회의 링크를 공식 앱·도메인에서 직접 열고, 텔레그램·소셜 계정 2단계 인증과 세션 무효화, 시드 문구 오프라인 분리</li>
+      <li><strong>NOW · 채용·면접 담당</strong> — 면접 과제와 다운로드 파일은 격리 가상머신에서만 실행, 화면 공유 요구는 거절하고 회사 공식 채널로 재확인</li>
+      <li><strong>TODAY · 보안팀</strong> — 위장 Zoom·Teams 도메인 차단, ClickFix식 터미널 명령 차단, 화상회의 녹화 영상 유출 의심 시 계정·세션 전면 무효화</li>
+      <li><strong>MON · 국방·공공·기업</strong> — AI 모델·데이터·컴퓨트 자산을 함께 보호하고 실시간 탐지·격리 자동화에 인간 승인을 결합</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>FBI·IC3 FLASH·미 국방부 2026 사이버 전략 + 자사 분석</div>
+  <div class="notes"><p>FaceStealer 방어는 링크 필터가 아니라 발신 계정의 신뢰를 끊는 절차가 핵심이다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
