@@ -43,12 +43,12 @@
   <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
   <div class="title-date">2026. 12. 26 (SAT)</div>
   <div class="title-meta">
-    <div><div class="n">NKS·STS</div><div class="l">전 고객 키 비활성화</div></div>
-    <div><div class="n">86만 명</div><div class="l">세관신고 웹 유출</div></div>
-    <div><div class="n">Anacron</div><div class="l">Ubuntu 26.10 패치</div></div>
+    <div><div class="n">NKS</div><div class="l">STS 전 고객 키 비활성화</div></div>
+    <div><div class="n">86만 명</div><div class="l">세관신고 웹 유출 추정</div></div>
+    <div><div class="n">Anacron</div><div class="l">Ubuntu 26.10 패치 배포</div></div>
   </div>
   <div class="title-foot">네이버클라우드·관세청·Anacron·은행연합회·서울대병원·연세대·워드프레스 종합</div>
-  <div class="notes"><p>2026년 12월 26일 토요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서 끝에 누적 기록. 네이버클라우드 NKS, 관세청 세관신고 웹, Anacron 백도어, 국내 금융·의료·대학 침해, 워드프레스 대규모 스캔을 정리했다.</p></div>
+  <div class="notes"><p>2026년 12월 26일 토요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서에 누적 기록. 네이버클라우드 NKS, 관세청 세관신고 웹, Anacron 백도어, 국내 금융·의료·대학 침해, 워드프레스 대규모 스캔을 정리했다. 재제작으로 분량을 늘렸으며 기존 원문 대조 사실을 유지했다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Top Story</div>
@@ -57,45 +57,45 @@
   <div class="badge b-crit">NKS · 관리자 이메일·전화번호 · STS 전 고객 비활성화</div>
   <div class="blk">
     <ul>
-      <li><strong>침해 인지·신고</strong> — 22~23일 비정상 접근 시도 인지, 개인정보보호위원회·KISA 등 관계 기관에 신고</li>
-      <li><strong>유출 범위</strong> — 일부 고객사 관리자 이메일·전화번호, 해당 공공기관 대민 서비스 이용자 피해는 없다고 회사 설명</li>
-      <li><strong>긴급 조치</strong> — 외부 접근 차단·관리자 인증 수단 파기, 전체 클라우드 고객 대상 임시 인증 키(STS) 비활성화·재발급 안내</li>
-      <li><strong>공급망</strong> — NHN클라우드 12월 6일 침해·19일 유출 확인과 기술적 연관성은 확인되지 않음</li>
+      <li><strong>침해 인지·신고</strong> — 네이버클라우드는 공공기관용 관리형 쿠버네티스 서비스 NKS에서 외부 비정상 접근을 인지해 개인정보보호위원회와 KISA 등 관계 기관에 신고했다. 연합뉴스는 23일, ZDNet은 22일로 보도해 인지일을 22~23일로 표기한다.</li>
+      <li><strong>유출 범위</strong> — 일부 고객사 관리자 계정의 이메일과 전화번호가 유출됐다. 해당 공공기관의 대민 서비스 이용자 피해는 없다고 회사 측이 설명했으며, 노출된 연락처의 2차 피싱 활용도 함께 확인해야 한다.</li>
+      <li><strong>긴급 조치</strong> — 외부 접근 차단과 관리자 인증 수단 파기와 함께, 전체 클라우드 고객 대상 임시 인증 키(STS)를 비활성화하고 재발급과 앱 재시작을 안내했다. 기존 일반 접근 키는 별도 보안 조치 대상이 아니면 그대로 사용할 수 있다.</li>
+      <li><strong>공급망 맥락</strong> — 이달 6일 NHN클라우드 침해, 19일 유출 확인과 기술적 연관성은 확인되지 않았다. 국내 대표 CSP 2곳에서 연달아 사고가 터지며 공공 클라우드 보안인증(CSAP) 운영과 관제 기준 고도화, 고객사 키 로테이션 자동화가 과제가 됐다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>연합뉴스·ZDNet·보안뉴스 148245</div>
+  <div class="src"><b>출처</b>연합뉴스·ZDNet·보안뉴스 (제공 브리핑 기준)</div>
   <div class="notes"><p>연합뉴스는 23일, ZDNet은 22일로 보도해 인지일을 22~23일로 표기한다. STS는 임시 인증 키 대상이며 기존 일반 접근 키는 별도 보안 조치 대상이 아니면 그대로 사용할 수 있다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Top Story</div>
-  <h2 class="s-title">관세청 세관신고 웹<br>AI 활용 해킹 추정·약 86만 명 유출</h2>
+  <h2 class="s-title">관세청 세관신고 웹 AI 활용 해킹 추정<br>약 86만 명 유출</h2>
   <hr class="rule-double">
-  <div class="badge b-crit">2021~2026 축적 · 성명·생년월일·여권 앞 3자리 등 6개</div>
+  <div class="badge b-warn">2021~2026 축적 · 성명·생년월일·여권 앞 3자리 등 6개</div>
   <div class="blk">
     <ul>
-      <li><strong>경과</strong> — 22일 AI 활용 해킹으로 판단되는 비정상 접근 차단, 25일 공개, 국정원·KISA 합동 점검 요청</li>
-      <li><strong>유출 추정</strong> — 약 86만 명, 2021년 개설 후 5년간 축적된 입국자 정보</li>
-      <li><strong>항목</strong> — 성명·생년월일·여권번호 앞 3자리(뒤 6자리 마스킹)·일부 세관신고 내역·동반 가족 수·승무원 여부</li>
-      <li><strong>위험</strong> — 여권번호 전체 도용 위험은 낮지만 통관·해외직구 사칭 스미싱 악용 우려, 실제 유출 범위는 조사 중</li>
+      <li><strong>차단과 공개 경과</strong> — 관세청은 22일 여행자 휴대품 세관신고 웹에서 AI 활용 해킹으로 판단되는 비정상 접근을 차단한 뒤 25일 사실을 공개하고 국정원과 KISA에 합동 점검을 요청했다.</li>
+      <li><strong>유출 추정 규모</strong> — 약 86만 명 분이 유출된 것으로 추정되며, 2021년 개설 이후 5년간 축적된 입국자 정보다. 실제 유출 범위는 조사 중이다.</li>
+      <li><strong>유출 항목 6개</strong> — 성명, 생년월일, 여권번호 앞 3자리(뒤 6자리 마스킹), 일부 세관신고 내역, 동반 가족 수, 승무원 여부다. 여권번호 전체 도용 위험은 낮지만 통관과 해외직구 사칭 스미싱에 악용될 위험이 높다.</li>
+      <li><strong>AI 활용 정황</strong> — AI 활용은 관세청이 판단하는 정황이며 구체적인 활용 방식은 조사 중이다. 공공 대민 웹에서도 AI 기반 자동화 탐색을 차단하는 레이트 리미팅과 이상 행위 탐지가 필수다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>보안뉴스 148243·연합뉴스</div>
+  <div class="src"><b>출처</b>보안뉴스·연합뉴스 (제공 브리핑 기준)</div>
   <div class="notes"><p>AI 활용은 관세청이 판단하는 정황이며 구체적인 활용 방식과 실제 유출 범위는 조사 중이다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Top Story</div>
   <h2 class="s-title">Anacron 숨겨진 백도어<br>CVE-2026-159651 · 로컬 root 코드 실행</h2>
   <hr class="rule-double">
-  <div class="badge b-crit">Debian packaging 2.3-46~2.3-53 · Ubuntu 26.10 2.3-50ubuntu1.1</div>
+  <div class="badge b-crit">Debian 2.3-53.1 · Ubuntu 26.10 2.3-50ubuntu1.1</div>
   <div class="blk">
     <ul>
-      <li><strong>발견</strong> — 구글 보안 연구원 Charlie Schaezlein이 Debian 패키지 감사 중 해시 검증 코드에 숨긴 백도어 발견</li>
-      <li><strong>영향</strong> — 로컬 공격자가 /tmp에 특정 SHA-256과 일치하는 4KB 파일을 만들면 Anacron이 root로 페이로드 실행(CVSS 3.1 7.0 High)</li>
-      <li><strong>영향 범위</strong> — Debian unstable·testing·experimental, Ubuntu 26.10, Kali. Debian 13 stable·Ubuntu LTS·Red Hat은 영향 없음</li>
-      <li><strong>수정</strong> — Debian 2.3-53.1, Ubuntu 26.10 USN-9926-1의 2.3-50ubuntu1.1(25일 배포)</li>
+      <li><strong>구글 연구원 발견</strong> — 구글 보안 연구원 Charlie Schaezlein이 Debian 패키지 감사 중 Anacron의 스크립트 해시 검증 코드에 숨겨진 백도어를 발견했다. 원 payload는 구글이 복구하지 못했고 추가 코드 실행을 위한 stager로 추정한다.</li>
+      <li><strong>로컬 root 실행 조건</strong> — 로컬 공격자가 /tmp에 특정 SHA-256과 일치하는 4KB 파일을 만들면 Anacron이 root로 페이로드를 실행한다. CVSS 3.1 7.0 High이며 실제 공격 악용 여부는 불명이다.</li>
+      <li><strong>영향 범위</strong> — Debian unstable, testing, experimental과 Ubuntu 26.10, Kali가 영향을 받는다. Debian 13 stable과 Ubuntu LTS, Red Hat은 영향이 없다.</li>
+      <li><strong>수정 패키지</strong> — Debian은 2.3-53.1, Ubuntu 26.10은 USN-9926-1의 2.3-50ubuntu1.1이 25일 배포됐다. 수정 후 /tmp 이상 파일과 root 실행 흔적을 점검한다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>Openwall oss-security·Ubuntu CVE/USN·BleepingComputer</div>
+  <div class="src"><b>출처</b>Openwall oss-security·Ubuntu CVE/USN·The Hacker News (제공 브리핑 기준)</div>
   <div class="notes"><p>원 payload는 구글이 복구하지 못했고 추가 코드 실행을 위한 stager로 추정한다. 실제 공격 악용 여부는 불명이다.</p></div>
 </section>
 <section class="slide">
@@ -105,60 +105,78 @@
   <div class="badge b-crit">은행연합회 5.9만 · 서울대병원 KPN · 연세대 재해킹</div>
   <div class="blk">
     <ul>
-      <li><strong>은행연합회</strong> — 대출모집인 조회 시스템 외부 공격으로 약 5만9000명 이름·주민등록번호·휴대전화·등록번호·계약 금융회사 등 유출, 22일 관제 이상 신호</li>
-      <li><strong>서울대병원</strong> — KPN SmartRPA 12월 12일 비인가 접근·23일 통보. 2026년 1~3월·8월 환자번호·암호화/마스킹 카드번호, 2014년 카드번호·유효기간. CVC·진료정보는 미유출</li>
-      <li><strong>연세대</strong> — 24일 서버 해킹 인지·경찰 신고, 대표 홈페이지·학사시스템 장애. 10월 포털 1만5000명 유출 후 두 달 만에 재발, 랜섬웨어 추정이며 피해 범위 조사 중</li>
-      <li><strong>국가안보실</strong> — 25일 송기호 3차장 KISA 방문, 크리덴셜 스터핑·비정상 로그인 감시 상향, 민·관·군 비상연락망 정비</li>
+      <li><strong>은행연합회 5.9만 명</strong> — 대출모집인 조회 시스템 외부 공격으로 약 5만 9,000명의 이름, 주민등록번호, 휴대전화, 등록번호, 계약 금융회사 등이 유출됐다. 22일 관제 이상 신호가 포착됐다.</li>
+      <li><strong>서울대병원 결제 수탁사</strong> — KPN SmartRPA 12월 12일 비인가 접근, 23일 통보로 이어졌다. 2026년 1~3월과 8월 환자번호와 암호화, 마스킹 카드번호, 2014년 카드번호와 유효기간이 포함됐고 CVC와 진료정보는 미유출이다.</li>
+      <li><strong>연세대 재해킹 정황</strong> — 24일 서버 해킹 인지, 경찰 신고와 대표 홈페이지, 학사시스템 장애가 발생했다. 10월 포털 1만 5,000명 유출 후 두 달 만에 재발했고 랜섬웨어로 추정되며 피해 범위 조사가 진행 중이다.</li>
+      <li><strong>국가안보실 점검</strong> — 25일 송기호 국가안보실 3차장이 KISA를 방문해 크리덴셜 스터핑과 비정상 로그인 감시를 상향하고 민·관·군 비상연락망을 정비했다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>보안뉴스 148227·148241·148242·148244</div>
+  <div class="src"><b>출처</b>보안뉴스 (제공 브리핑 기준)</div>
   <div class="notes"><p>서울대병원 사고는 KPN의 SmartRPA 시스템 침해이며 병원 공지상 2014년 결제 카드정보도 포함된다. 연세대의 추가 유출·훼손 여부는 확인 중이다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Top Story</div>
-  <h2 class="s-title">대학 방화벽 경유 워드프레스<br>35만1000개 이상 스캔·6곳 웹셸</h2>
+  <h2 class="s-title">대학 방화벽 경유 워드프레스<br>35만 1,000개 이상 스캔·6곳 웹셸</h2>
   <hr class="rule-double">
   <div class="badge b-crit">인도네시아 대학 OPNsense · 351,000+ · 5개 기관 6곳</div>
   <div class="blk">
     <ul>
-      <li><strong>인프라</strong> — 103.69.197.43/.44가 인도네시아 대학 네트워크의 FreeBSD OPNsense 방화벽, 12월 22일부터 공격자 작업 디렉터리·웹셸·콜백 수신기로 사용</li>
-      <li><strong>스캔</strong> — Contact Form 7 파일 업로드 플러그인 대상 351,000개 이상, 이어 Forminator 54,029개·File Manager 24,995개</li>
-      <li><strong>성공</strong> — 5개 기관 6개 사이트에 Alfa Team 웹셸 설치, 다수 대상은 이미 패치돼 문서화된 성공은 상대적으로 적음</li>
-      <li><strong>흔적</strong> — /Users/alireza/anbar/·/root/anbar/ 빌드 경로, UTC+03:30 아카이브, OpenCode 경로 참조 스캐너 7개로 AI 지원 정황. 공격자 신원 미확인</li>
+      <li><strong>대학 방화벽 인프라 악용</strong> — 103.69.197.43, .44가 인도네시아 대학 네트워크의 FreeBSD OPNsense 방화벽으로, 12월 22일부터 공격자 작업 디렉터리, 웹셸, 콜백 수신기로 사용됐다. 대학 네트워크가 글로벌 공격의 경유지로 악용됐다.</li>
+      <li><strong>대규모 자동화 스캔</strong> — Contact Form 7 파일 업로드 플러그인 대상 35만 1,000개 이상, 이어 Forminator 54,029개, File Manager 24,995개를 스캔했다. 스캐너 7개로 AI 지원 정황이 있다.</li>
+      <li><strong>성공 6곳</strong> — 5개 기관 6개 사이트에 Alfa Team 웹셸이 설치됐다. 다수 대상 사이트가 이미 패치돼 문서화된 성공은 상대적으로 적다.</li>
+      <li><strong>흔적과 귀속 한계</strong> — /Users/alireza/anbar/, /root/anbar/ 빌드 경로와 UTC+03:30 아카이브, OpenCode 경로 참조가 확인됐다. UTC+03:30은 이란 표준시와 겹치지만 대학 위치와 공격자 신원을 단정하지 않는다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>Censys·The Hacker News</div>
+  <div class="src"><b>출처</b>Censys·The Hacker News (제공 브리핑 기준)</div>
   <div class="notes"><p>UTC+03:30은 이란 표준시와 겹치지만 대학 위치와 공격자 신원을 단정하지 않는다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Deep Dive</div>
-  <h2 class="s-title">공공 클라우드·대민 웹의 공급망<br>STS 로테이션·이상 행위 탐지</h2>
+  <h2 class="s-title">딥다이브 — 공공 클라우드·대민 웹<br>NKS와 관세청의 공급망</h2>
   <hr class="rule-double">
-  <div class="badge b-warn">NKS·관세청 · 키 분리·레이트 리미팅</div>
+  <div class="badge b-warn">STS 로테이션 · 레이트 리미팅 · CSAP 관제</div>
   <div class="blk">
     <ul>
-      <li><strong>CSP</strong> — NKS 관리자 계정과 STS를 분리하고 전체 고객 키 재발급·앱 재시작을 자동화, CSAP 관제·권한 로테이션 점검</li>
-      <li><strong>공공 웹</strong> — 관세청처럼 축적 데이터가 큰 대민 웹은 AI 자동화 탐색에 대비해 레이트 리미팅·이상 행위 탐지·접근 기록 보존</li>
-      <li><strong>수탁사</strong> — 병원·결제 수탁사까지 포함한 공급망 사고를 하나의 연쇄로 보고 접근 통제와 모니터링을 공통 기준으로 점검</li>
+      <li><strong>네이버클라우드 NKS 신뢰성 시험대</strong> — 네이버클라우드 공공기관용 NKS 침해는 일부 고객사 관리자 이메일과 전화번호 유출로 이어졌다. 25일 임시 인증 키(STS)를 전면 비활성화하고 새 키 재발급과 앱 재시작을 권고했다.</li>
+      <li><strong>CSAP 운영 기준 고도화</strong> — NHN클라우드 침해와 기술적 연관성은 없으나 국내 대표 CSP 2곳에서 연달아 사고가 터졌다. 공공 클라우드 보안인증(CSAP)의 운영과 관제 기준 고도화, 고객사 STS와 권한 로테이션 자동화가 핵심 과제가 됐다.</li>
+      <li><strong>관세청 86만 명 대민 웹</strong> — 관세청 세관신고 웹 86만 명 유출은 2021년 개설 이후 5년간 축적된 데이터가 한 번에 노출된 사례다. 여권번호 뒷자리가 마스킹돼 직접 도용 위험은 낮췄으나 해외직구와 통관 사칭 스미싱 위험이 높다.</li>
+      <li><strong>자동화 탐색 차단</strong> — 공공 대민 웹에서도 AI 기반 자동화 탐색을 차단하는 레이트 리미팅과 이상 행위 탐지가 필수다. 축적 데이터가 큰 대민 웹은 접근 기록 보존과 자동화 탐지 체계를 함께 점검해야 한다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>연합뉴스·ZDNet·보안뉴스 + 자사 분석</div>
+  <div class="src"><b>출처</b>연합뉴스·ZDNet·보안뉴스 (제공 브리핑 기준) + 자사 분석</div>
   <div class="notes"><p>두 CSP 사고의 기술적 연관성은 확인되지 않았으며 공급망 리스크 관리 차원에서 함께 본다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Deep Dive</div>
-  <h2 class="s-title">패키지·플러그인 공급망의 무결성<br>Anacron 백도어·워드프레스 스캔</h2>
+  <h2 class="s-title">딥다이브 — 패키지·플러그인 무결성<br>Anacron 백도어와 워드프레스 스캔</h2>
   <hr class="rule-double">
-  <div class="badge b-warn">재현 가능한 빌드·플러그인 패치·웹셸 탐지</div>
+  <div class="badge b-warn">재현 가능한 빌드 · 플러그인 패치 · 웹셸 탐지</div>
   <div class="blk">
     <ul>
-      <li><strong>Anacron</strong> — Debian packaging의 악성 커밋을 versions와 배포판별로 확인하고 수정 패키지 적용 후 /tmp 이상 파일과 root 실행 흔적 점검</li>
-      <li><strong>워드프레스</strong> — 업로드 플러그인과 코어를 패치하고 uploads 디렉터리 PHP 실행·.htaccess 변경·Alfa Team 웹셸을 탐지</li>
-      <li><strong>경유지</strong> — 대학 방화벽이 공격 인프라로 악용된 만큼 외부 방화벽 설정과 원격 접속 로그를 점검하고 경유지 차단</li>
+      <li><strong>리눅스 Anacron 백도어</strong> — 구글 연구진이 Ubuntu와 Debian에 탑재되는 작업 스케줄러 Anacron의 스크립트 해시 검증 코드 내부에 숨겨진 백도어 CVE-2026-159651를 발견했다. 로컬 공격자가 root 권한으로 임의 코드를 실행할 수 있다.</li>
+      <li><strong>공급망 무결성 검증</strong> — 오픈소스 리눅스 핵심 유틸리티의 공급망 무결성이 재차 위협받았다. AI 기반 코드 감사와 재현 가능한 빌드 검증 체계가 중요해지고, 배포판별로 수정 패키지를 확인해 적용해야 한다.</li>
+      <li><strong>워드프레스 35.1만 개 스캔</strong> — 대학 방화벽을 경유해 35만 1,000개 이상의 워드프레스 사이트를 스캔한 정황이 드러났다. 업로드 플러그인과 코어를 패치하고 uploads 디렉터리 PHP 실행, .htaccess 변경, Alfa Team 웹셸을 탐지한다.</li>
+      <li><strong>경유지 차단</strong> — 대학 방화벽이 공격 인프라로 악용된 만큼 외부 방화벽 설정과 원격 접속 로그를 점검하고 경유지를 차단한다. 백도어는 로컬 root, 워드프레스는 원격 플러그인 악용이므로 공격 표면과 대응 절차를 구분한다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>Ubuntu·Openwall·Censys + 자사 분석</div>
+  <div class="src"><b>출처</b>Ubuntu·Openwall·Censys (제공 브리핑 기준) + 자사 분석</div>
   <div class="notes"><p>백도어는 로컬 root, 워드프레스는 원격 플러그인 악용이므로 공격 표면과 대응 절차를 구분한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 국내 연쇄 침해<br>금융·의료·대학과 비상 점검</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">수탁사 · 재해킹 · 크리덴셜 스터핑 감시</div>
+  <div class="blk">
+    <ul>
+      <li><strong>국내 금융·의료·대학 연쇄</strong> — 은행연합회 대출모집인 5만 9,000명 유출과 서울대병원 외부 결제 수탁업체 사고, 연세대 재해킹 정황이 같은 날 이어졌다. 결제와 조회, 포털이라는 서로 다른 서비스가 모두 표적이 됐다.</li>
+      <li><strong>수탁사 접근 통제</strong> — 병원과 결제 수탁사까지 포함한 공급망 사고를 하나의 연쇄로 보고 접근 통제와 모니터링을 공통 기준으로 점검해야 한다. 수탁사 사고도 자체 시스템 침해와 같은 수준의 대응 절차가 필요하다.</li>
+      <li><strong>재해킹과 반복 침해</strong> — 연세대는 10월 1만 5,000명 유출 이후 불과 두 달 만에 재해킹 정황과 대표 홈페이지 마비를 겪었다. 이전 침해의 잔여 흔적과 계정, 세션을 확인하지 않으면 재침해가 반복된다.</li>
+      <li><strong>국가안보실 비상 점검</strong> — 25일 송기호 국가안보실 3차장이 KISA를 방문해 민·관·군 연말연시 비상연락망과 크리덴셜 스터핑 감시 태세를 점검했다. 연말연시 비상연락망과 비정상 로그인 감시 상향을 확인한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>연세대의 추가 유출·훼손 여부는 확인 중이다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Action Items</div>
@@ -167,10 +185,10 @@
   <div class="badge b-warn">NKS STS · Ubuntu 26.10 · KPN·연세대·워드프레스</div>
   <div class="blk">
     <ul>
-      <li><strong>NOW · 네이버클라우드 고객</strong> — 기존 STS 재발급과 앱 재시작, 관리자 계정·접근 로그 점검, 일반 접근 키는 회사 공지 기준 유지 여부 확인</li>
-      <li><strong>NOW · Ubuntu 26.10·Kali·Debian testing</strong> — anacron 2.3-50ubuntu1.1 또는 2.3-53.1 이상으로 업데이트하고 /tmp·root 실행 흔적 점검</li>
-      <li><strong>TODAY · 관세청·은행연합회·서울대병원·연세대</strong> — 유출 대상 안내와 2차 피싱 차단, 카드·계정 이상 거래 감시, 수탁사 접근 통제 확인</li>
-      <li><strong>MON · 워드프레스·대학 네트워크</strong> — 플러그인 패치·웹셸 탐지·uploads PHP 실행 차단, 방화벽 경유지 로그 점검</li>
+      <li><strong>NOW · 네이버클라우드 고객</strong> — 기존 STS를 재발급하고 앱을 재시작하며 관리자 계정과 접근 로그를 점검한다. 일반 접근 키는 회사 공지 기준 유지 여부를 확인한다.</li>
+      <li><strong>NOW · Ubuntu 26.10·Kali·Debian testing</strong> — anacron을 2.3-50ubuntu1.1 또는 2.3-53.1 이상으로 업데이트하고 /tmp와 root 실행 흔적을 점검한다.</li>
+      <li><strong>TODAY · 관세청·은행연합회·서울대병원·연세대</strong> — 유출 대상 안내와 2차 피싱 차단, 카드와 계정 이상 거래 감시, 수탁사 접근 통제를 확인하고, 피해 대상자 안내 일정까지 기록한다.</li>
+      <li><strong>MON · 워드프레스·대학 네트워크</strong> — 플러그인을 패치하고 웹셸을 탐지하며 uploads PHP 실행을 차단하고, 방화벽 경유지 로그를 점검해 외부 원격 접속 흔적까지 확인한다.</li>
     </ul>
   </div>
   <div class="src"><b>출처</b>자사 분석 종합</div>
