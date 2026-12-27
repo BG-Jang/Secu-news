@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.27 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 27 (SUN)</div>
+  <div class="title-meta">
+    <div><div class="n">성탄절 버그</div><div class="l">Coinbase 법인 자금</div></div>
+    <div><div class="n">ARTEX</div><div class="l">Orlando Health 마비</div></div>
+    <div><div class="n">Temurin</div><div class="l">17 서명 키 유출</div></div>
+  </div>
+  <div class="title-foot">Coinbase·Orlando Health·Adoptium·Nexi·Supré·Adminer·BLINDINGCAN·HAECHI-VII 종합</div>
+  <div class="notes"><p>2026년 12월 27일 일요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서 끝에 누적 기록. Coinbase 성탄절 버그, Orlando Health ARTEX, Adoptium 서명 키, Nexi·Supré 결제 유출, Adminer·BLINDINGCAN, 인터폴 HAECHI-VII를 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Coinbase 성탄절 입금 버그<br>법인 자금 탈취 · 금액은 추적자 집계</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">입금 처리 로직 · 고객 자금 영향 없음 · 패치 완료</div>
+  <div class="blk">
+    <ul>
+      <li><strong>회사 확인</strong> — 입금 처리 버그 악용으로 자사 법인 자금 일부가 탈취, 시스템·계정 접근은 없었으며 고객 자금 피해 없음. 버그 패치 후 범인 추적·자금 회수 중</li>
+      <li><strong>금액 미확인</strong> — 온체인 추적자 집계는 8,000만~8,600만 달러(40개 지갑). Coinbase는 금액과 출금과의 연결을 확인하지 않음</li>
+      <li><strong>공격 준비</strong> — 조사자는 공격 준비가 최소 2개월 전부터 시작됐을 가능성을 제기. Bybit에 입금된 60만 달러는 동결 협조</li>
+      <li><strong>연쇄 신뢰 타격</strong> — 앞서 KYC 업체 AU10TIX 침해로 고객 이름·신분증 정보·인증 이미지 링크가 노출된 직후여서 신뢰도에 타격</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·The Hacker News·Lookonchain</div>
+  <div class="notes"><p>Coinbase는 탈취액을 확인하지 않았고 출금과 버그 악용의 연결도 확정하지 않았다. 8,000만~8,600만 달러는 온체인 추적자 집계이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Orlando Health, ARTEX 공격<br>12월 20일 이후 IT 마비 · 토요일 봉쇄</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">AI 에이전트 프레임워크 · 종이 처방전 · Epic 크롬북 400대</div>
+  <div class="blk">
+    <ul>
+      <li><strong>경과</strong> — 12월 20일 저녁 일부 IT 시스템 선제 차단, 성탄절 비밀번호 재설정 요구. 토요일 업데이트에서 공격 봉쇄를 확인하고 복구 검증 중</li>
+      <li><strong>진료 대응</strong> — EHR·전화망 마비로 종이 처방전과 Epic이 지원한 크롬북 400대로 진료. MyChart는 일부 복구, 예약·청구·처방 재발급은 중단</li>
+      <li><strong>ARTEX</strong> — 2026년 7월 오픈소스 AI 침투 프레임워크로 공개. AI 에이전트가 취약점 발견·공격·권한 상승·데이터 탈취를 자동화. FBI는 11월 전 세계 공격 경고를 냄</li>
+      <li><strong>피해 범위</strong> — 침입 경로와 환자·직원 데이터 접근·유출 여부는 공개하지 않음. 복구는 수일에서 수주 소요 가능</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Orlando Health 공지·BleepingComputer</div>
+  <div class="notes"><p>제공 브리핑의 병원 28곳·응급실 15곳·임상시험 143건은 이번 원문 대조에서 확인하지 못했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Adoptium 서명 키 유출<br>Temurin 17 마켓플레이스 URL 4분 변조</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">마켓플레이스 서명 · 릴리스 파일 무변경 · 다운로드 API 오프라인</div>
+  <div class="blk">
+    <ul>
+      <li><strong>변조</strong> — adoptium-bot이 Temurin 17.0.21.1+2 Linux x64 다운로드 링크를 외부 HTTP 호스트로 교체. 약 4분간 유효한 마켓플레이스 서명과 함께 게시</li>
+      <li><strong>유출 경로</strong> — CI 시크릿이 10진수 목록으로 변환돼 GitHub Actions 공개 로그에 출력. 마켓플레이스 서명 키·Artifactory·Docker Hub·Jenkins 자격증명 등 다수 노출</li>
+      <li><strong>범위</strong> — 릴리스 파일과 체크섬은 변경되지 않아 체크섬 검증 클라이언트는 거부. API 오프라인으로 Trino 등 하위 프로젝트 CI가 HTTP 403 중단</li>
+      <li><strong>미확정</strong> — 변조 항목이 실제 서빙됐는지, 커밋 메시지의 공인 침투 테스트 주장 여부, API 복구 일정은 공개되지 않음</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·StepSecurity·SafeDep</div>
+  <div class="notes"><p>서명 키는 릴리스 GPG 서명과 별개 마켓플레이스 서명 키이다. 61건 커밋 중 일부는 공인 침투 테스트라고 표기됐으나 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">결제 데이터 연쇄 유출<br>Nexi 약 4.2만 건 · Supré 3.2만 명+</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVV 소수 노출 · WebRTC 스키머 · 제3자 스크립트</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Nexi</strong> — 12월 10일 인지. 약 4만 2,000건 거래 데이터(연간 420억 건의 0.0001%), 소수 CVV와 연락처 노출. 강력 인증(앱 알림·생체)이 있으면 데이터만으로 거래 완결은 어려움</li>
+      <li><strong>Supré</strong> — 호주 의류업체 결제 페이지에 11월 10일~12월 24일 WebRTC 스키머 상주. 3만 2,000명 이상 카드 정보 탈취 가능, KghRtc(QuickFetch) 추정</li>
+      <li><strong>공격 방식</strong> — 웹사이트 직접 침해가 아니라 jsDelivr 등 오픈소스 CDN·접근성 위젯·광고·번역 스크립트 변조로 스키머 배포. WebRTC 데이터 채널로 카드 데이터를 전송해 일반 웹 로그에 남지 않음</li>
+      <li><strong>확산</strong> — Electrolux 호주 5개 사이트 등도 같은 계열 스키머에 노출됐고, 스키머 제거 후에도 카드 이상 거래 감시가 필요</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·ABC News·Sansec</div>
+  <div class="notes"><p>Supré의 출처는 제공 브리핑의 웨스턴 일리노이 대학 센터가 아니라 ABC News·Sansec·The Hacker News로 정정한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Adminer 6.3.4 수정 · Docker는 아직<br>BLINDINGCAN 재작성 포착</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">비인증 RCE 9.8 · GHSA-ppcf-545x-q33p · X25519·ChaCha20</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Adminer</strong> — PostgreSQL 로그인 연결 코드의 비인증 RCE(유지관리자 평점 9.8, CVE 미지정). 6.3.4가 PDO 공용 코드에 NUL 검사 추가. 6.3.1~6.3.3 전부 영향</li>
+      <li><strong>Docker 주의</strong> — 공식 이미지 latest가 점검 시점 6.3.2를 가리킴. 단순 pull이 아니라 컨테이너를 재생성하고 내부 버전을 확인할 것. 공개 악용 보고는 없음</li>
+      <li><strong>BLINDINGCAN</strong> — Gen Digital 분석: 일본 기기(11월) 표적 재작성 버전. X25519·ChaCha20·LZMA·libcurl·간접 시스템 콜, 명령 체계는 유지</li>
+      <li><strong>브라우저 탈취</strong> — ChromElevator로 Chrome·Edge 앱 바운드 암호화 키를 복호화해 쿠키·저장 비밀번호 탈취. 필리핀 9월 2일 샘플이 가장 이른 관측</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Adminer 권고·Gen Digital</div>
+  <div class="notes"><p>BLINDINGCAN의 초기 침입 경로는 알려지지 않았다. Adminer 공격에는 pdo_pgsql 드라이버와 OpenSSL 3.x 엔진 지원 등 조건이 필요하다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 비즈니스 로직과 서명 키<br>침입 없이도 돈과 신뢰가 샌다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">정산 이중 검증 · HSM · 체크섬 검증</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Coinbase</strong> — 외부 침투 없이 입금 처리 로직만으로 법인 자금이 빠져나갔다. 핵심 정산 로직은 이중 검증과 이상 출금 자동 차단이 필요하다</li>
+      <li><strong>Adoptium</strong> — 서명 키가 CI 로그에 새는 사고는 10진수 인코딩이 마스킹을 우회했기 때문이다. HSM 분리 보관과 단기 토큰, 서명 커밋 의무화가 필요하다</li>
+      <li><strong>검증 우회</strong> — 릴리스 파일은 바뀌지 않았지만 API 캐시와 도구 캐시를 믿으면 변조를 놓칠 수 있다. 체크섬·GPG 검증을 강제하고 캐시를 무효화할 것</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·The Hacker News·StepSecurity + 자사 분석</div>
+  <div class="notes"><p>패치와 키 교체 후에도 변조 흔적을 확인해야 한다. 서명 검증은 경고가 아니라 차단으로 바꿔야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 결제 스크립트와 집합 대응<br>WebRTC는 CSP만으로 막지 못한다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">WebRTC 별도 통제 · HAECHI-VII 48개국 · Silver Notice</div>
+  <div class="blk">
+    <ul>
+      <li><strong>WebRTC 스키밍</strong> — CSP connect-src는 WebRTC를 차단하지 못한다. TURN 릴레이와 데이터 채널을 별도로 통제하고, 제3자 스크립트는 무결성 검증과 도메인 제한을 적용</li>
+      <li><strong>공급망 스키밍</strong> — CDN·위젯·번역 스크립트까지 공격 표면이다. 결제 페이지에서 실행되는 모든 외부 스크립트를 인벤토리화하고 변경 이력을 감시</li>
+      <li><strong>HAECHI-VII</strong> — 인터폴 주도 48개국 합동 작전(7~11월): 용의자 5,760명 특정, 약 1억 4,200만 달러 압수, 은행 계좌 16만 3,000개 차단·가상자산 지갑 50개 동결</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Sansec·INTERPOL + 자사 분석</div>
+  <div class="notes"><p>HAECHI-VII는 한국 경찰청이 자금을 지원한 일곱 번째 작전이다. Silver Notice가 상시 기능으로 정착됐다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>버전 확인·체크섬 검증·스크립트 인벤토리</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Adminer 6.3.4 · Temurin 17 · WebRTC 통제</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · Adminer 운영자</strong> — 6.3.4 이상으로 교체하고 Docker는 컨테이너 재생성 후 내부 버전 확인, 로그인 페이지를 신뢰 IP로 제한</li>
+      <li><strong>NOW · Java 운영자</strong> — Temurin 17 다운로드의 SHA-256·GPG 서명 검증, packages.adoptium.net 설치·업그레이드 일시 중단 검토</li>
+      <li><strong>TODAY · 결제 사이트</strong> — 제3자 스크립트 인벤토리와 무결성 검증, WebRTC·TURN 릴레이 별도 통제, 카드 이상 거래 감시</li>
+      <li><strong>MON · 보안팀</strong> — BLINDINGCAN IOC와 브라우저 키 복호화 지표 배포, ARTEX 관련 포트 제한·제로 트러스트 점검</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>업데이트 후 로그와 파일 무결성을 함께 확인해야 한다. 패치는 침해 제거와 별개이다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
