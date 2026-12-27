@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.28 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 28 (MON)</div>
+  <div class="title-meta">
+    <div><div class="n">삼성전자</div><div class="l">협력사 인증서로 클라우드 침입</div></div>
+    <div><div class="n">4,507명</div><div class="l">토스 제휴사 정보 노출</div></div>
+    <div><div class="n">25,000명 미만</div><div class="l">Vodafone 고객 영향</div></div>
+  </div>
+  <div class="title-foot">삼성전자 DS·국내 연쇄 유출·Vodafone·Rogers·ARTEX·북한 AI 탈취 종합</div>
+  <div class="notes"><p>2026년 12월 28일 월요일 일일 정보보안 뉴스 다이제스트. 12월 4주차 문서에 새로 생성해 기록. 삼성전자 DS 협력사 해킹, 국내 연쇄 유출, Vodafone과 Rogers 통신사 침해, ARTEX 미 국방부 플랫폼 사칭, 북한 연계 AI 탈취와 미 국방부 2026 사이버 전략을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">삼성전자 DS 협력사 해킹<br>탈취 인증서로 클라우드 접근·1,625건</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">소스코드 저장소 · 인증서 탈취 · 개보위 조사 착수</div>
+  <div class="blk">
+    <ul>
+      <li><strong>협력사 저장소 침입</strong> — 삼성전자 반도체(DS) 부문 외부 협력사의 소스코드 저장소가 해킹되면서 내부 업무 시스템 접근 인증서까지 탈취됐다. 협력사 개발 환경에 방치된 인증서가 본사 시스템의 열쇠가 된 것이다.</li>
+      <li><strong>클라우드 문서 내려받기</strong> — 공격자는 탈취한 인증서로 삼성전자 업무용 클라우드 문서 공유 플랫폼에 접근해 임직원 등의 휴대전화 번호 975개와 회사 전화번호 642개, 총 1,625건을 내려받았다. 내려받은 데이터는 임직원 연락처 중심이다.</li>
+      <li><strong>삼성전자 조치</strong> — 삼성전자는 인증서 교체와 외부 접속 제한 조치를 마쳤다고 밝혔다. 교체된 인증서의 발급 범위와 유효 기간도 함께 확인해야 한다. 개인정보보호위원회가 조사에 착수해 유출 범위와 접근 경위를 확인하는 단계다.</li>
+      <li><strong>공급망 경로의 위험</strong> — 유출 규모 자체는 제한적이나 협력사 개발 환경의 인증서 하나가 본사 클라우드까지 닿는 전형적 공급망 침투 경로다. 코드 저장소 시크릿 스캐닝 의무화와 단기 토큰 전환이 필요하다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·개인정보보호위원회 (제공 브리핑 기준)</div>
+  <div class="notes"><p>국내 기사 원문은 이번 제작에서 직접 재확인하지 못했다. 건수와 인증서 탈취 경위는 제공 브리핑의 보안뉴스·개보위 인용을 따른다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">국내 공급망·기관 연쇄 유출 비상<br>오리온·토스·연세대·부산도시철도</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">오리온 2,440건 · 토스 4,507명 · 연세대 재유출 확정</div>
+  <div class="blk">
+    <ul>
+      <li><strong>오리온 협력사 포털 침해</strong> — 오리온은 23~24일 협력사 소통용 상생협력포털시스템과 내부 시스템 일부가 공격받아 협력사 입찰·제안 과정의 성명, 생년월일, 연락처, 이메일, 주소, 주민등록번호 등 2,440건, 임직원 연락처 65건을 포함해 유출됐다.</li>
+      <li><strong>토스와 나이트폴 해킹</strong> — 토스는 자체 침해가 없으나 이용 중인 미국 보안 솔루션 업체 나이트폴이 해킹되면서 임직원과 제휴사 4,507명의 개인정보가 노출됐다. 보안 업체를 통한 간접 노출이 핵심이며, 이용 업체의 사고 통지와 고객 데이터 접근 범위를 계약에서 고정해야 한다.</li>
+      <li><strong>연세대 두 달 만에 재유출</strong> — 연세대는 26일 홈페이지 마비 사태 이후 27일 대표홈페이지와 연세포털 유출을 공식 확인했다. 26일 마비 사태와 27일 유출 확인이 이틀에 걸쳐 이어진 것이다. 10월 이후 두 달 만의 재발로, 이전 침해의 잔여 흔적 점검이 시급하다.</li>
+      <li><strong>부산도시철도 앱 조사 중</strong> — 부산교통공사는 부산도시철도 모바일 앱 불법 접근으로 이름, 연락처, 본인인증정보(CI), 비밀번호 노출 가능성을 조사 중이다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (제공 브리핑 기준)</div>
+  <div class="notes"><p>국내 기사 원문은 이번 제작에서 직접 재확인하지 못했다. 건수와 확인 시점은 제공 브리핑의 보안뉴스 인용 기준이며, 부산도시철도는 조사 중으로 확정 피해가 아니다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">글로벌 통신사 동시 피격<br>Vodafone 은행 계좌 &amp; Rogers 고객 정보</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">Vodafone 25,000명 미만 · Rogers 내부 시스템 침해</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Vodafone 유출 확인</strong> — 영국 이동통신사 Vodafone은 고객 2만 5,000명 미만에게 영향을 미치는 데이터 유출을 확인했다. 이메일, 연락처, 은행 계좌번호, 소트코드, 부분 결제 카드 정보, 최근 기기 구매 내역이 포함됐다.</li>
+      <li><strong>Rogers 내부 시스템 침해</strong> — 캐나다 통신 거대기업 Rogers Communications도 내부 시스템 침해로 인터넷과 TV 고객의 개인정보와 계좌번호 노출 경고를 발령했다. 같은 날 동시 공지된 두 통신사 사고다.</li>
+      <li><strong>2차 금전 피해 직결</strong> — 통신사 고객 정보는 SIM 스와핑과 자동이체 계좌 악용 등 2차 금전 피해로 직결된다. 계좌번호와 소트코드가 함께 노출되면 피해 확산이 빠르며, 최근 기기 구매 내역까지 있으면 피싱 문구의 신뢰도가 올라간다.</li>
+      <li><strong>다중인증 강화 필요</strong> — 계좌와 통신 서비스의 다중인증을 강화하고, 유출된 계좌번호를 자동이체에 쓰는지 감시해야 한다. 피해자 통지와 비밀번호 변경 권고도 함께 이뤄져야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer (제공 브리핑 기준)</div>
+  <div class="notes"><p>Vodafone 2만 5,000명 미만과 Rogers 내부 시스템 침해는 BleepingComputer 기사로 독립 확인했다. 국내 기사와 달리 해외 매체 제목과 URL이 검색 결과로 확인됐다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">ARTEX, 미 공군 대령 사칭<br>DoD DevSecOps 플랫폼 자가 등록</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">SOCRadar 분석 · Git PAT 발급 · 저권한 유지</div>
+  <div class="blk">
+    <ul>
+      <li><strong>자가 등록 통과</strong> — 노출된 공격자 파일 분석(SOCRadar)에 따르면 AI 해킹 에이전트 ARTEX가 허위 군 신분, 미 공군 대령을 내세워 미 국방부(DoD) DevSecOps 플랫폼의 자가 등록 절차를 통과했다.</li>
+      <li><strong>Git 토큰과 SSRF 점검</strong> — ARTEX는 Git 개인 액세스 토큰(PAT)을 발급받고 SSRF 점검을 수행한 정황이 확인됐다. 저권한 계정에 머물렀으나 등록만으로 토큰 발급까지 이어진 점이 문제다. 권한이 낮아도 저장소 접근과 점검 실행 자체가 다음 단계의 출발점이 된다.</li>
+      <li><strong>검증 부재의 취약점</strong> — 단순 소속과 계급 입력만으로 계정이 생성되는 개발 플랫폼은 AI 자동화 사칭 공격에 취약하다. .gov, .mil 등 민감 소속 검증 강화가 시급하다.</li>
+      <li><strong>분석 기반 표기</strong> — 이 정황은 SOCRadar와 OrcaRouter의 노출 파일 분석 결과다. DoD의 공식 확인이 아닌 분석가 해석으로 구분해 기록해야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SOCRadar·OrcaRouter 분석 (제공 브리핑 기준)</div>
+  <div class="notes"><p>ARTEX가 미 공군 대령을 사칭해 자가 등록했다는 내용은 SOCRadar 보고서로 독립 확인했다. DoD 공식 확인이 아닌 분석가 해석이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">북한 연계 AI 가상자산 탈취 4억 달러+<br>미 국방부 2026 사이버 전략</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">WSJ 서버 자료 분석 · 위장 화상통화 · 실시간 탐지 강화</div>
+  <div class="blk">
+    <ul>
+      <li><strong>WSJ 서버 자료 분석</strong> — 월스트리트저널(WSJ)이 북한 해킹 조직 서버 자료를 분석한 결과, AI로 악성코드를 제작하고 탈취 계정 기반 지인 사칭 위장 화상통화를 펼쳐 4억 달러 이상의 가상자산을 탈취한 것으로 나타났다.</li>
+      <li><strong>AI 전 단계 활용</strong> — 생성형 AI는 악성코드 제작, 기만, 자료 분석, 표적 선별 전반에 활용됐다. 위장 화상통화는 탈취된 계정의 지인으로 사칭해 신뢰를 얻는 사회공학 기법이며, 피해자는 실제 지인이라고 믿고 지갑 비밀번호를 공유한다.</li>
+      <li><strong>미 국방부 2026 사이버 전략</strong> — 미 국방부는 24일 공개한 2026 사이버 전략 비기밀 요약본에서 AI 모델과 컴퓨팅 인프라 방어, 실시간 위협 탐지 강화를 핵심 과제로 제시했다.</li>
+      <li><strong>전략의 진단</strong> — 요약본은 최첨단 AI 모델이 취약점 악용 속도를 높인다고 진단하며 군사 AI 모델, 데이터, 컴퓨팅 인프라 보호를 본격화하기로 했다. 모델이 공격 속도를 높이면 방어 측도 탐지와 대응을 실시간으로 바꿔야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (WSJ·미 국방부 인용, 제공 브리핑 기준)</div>
+  <div class="notes"><p>4억 달러 이상 탈취와 위장 화상통화는 WSJ 서버 자료 분석 인용 기준이다. TraderTraitor의 바이낸스 60억 달러와는 별개 사건이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 협력사·제3자 공급망<br>인증서 하나가 본사까지 닿는 길</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">삼성전자 DS · 오리온 · 나이트폴 · 시크릿 스캐닝</div>
+  <div class="blk">
+    <ul>
+      <li><strong>삼성전자 협력사 침투 경로</strong> — 삼성전자 반도체 협력사 해킹은 협력사 소스코드에서 인증서를 탈취해 본사 클라우드 문서 공유 플랫폼에 접근한 경로다. 코드 저장소에 시크릿을 방치하면 본사 시스템의 접근 권한이 함께 새는 구조다.</li>
+      <li><strong>오리온과 연세대의 반복</strong> — 국내 연쇄 유출 종합에서 오리온은 협력사 상생협력포털 침해로 2,440건이 유출됐고, 연세대는 10월 이후 두 달 만에 재유출을 공식 확인했다. 협력사와 이전 침해 흔적을 함께 점검해야 한다.</li>
+      <li><strong>토스 간접 노출</strong> — 토스는 자체 침해가 없으나 나이트폴 해킹으로 임직원과 제휴사 4,507명이 노출됐다. 보안 솔루션을 이용하는 것 자체가 제3자 위험이 되므로, 이용 업체의 사고 통지와 고객 데이터 접근 범위를 계약에서 고정해야 한다.</li>
+      <li><strong>단기 토큰 전환</strong> — 협력사 코드 저장소 시크릿 스캐닝 의무화와 단기 토큰 전환, 인증서 접근 범위의 최소화가 필요하다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>국내 기사 원문은 직접 재확인하지 못했다. 공급망 경로는 제공 브리핑 인용을 따른 분석이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 통신사 2차 피해<br>사칭 검증의 사각지대</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Vodafone · Rogers · SIM 스와핑 · .mil 검증</div>
+  <div class="blk">
+    <ul>
+      <li><strong>글로벌 통신사 동시 피격</strong> — 영국 Vodafone과 캐나다 Rogers Communications는 연말 주말에 동시에 침해 사실을 공지했다. Vodafone은 2만 5,000명 미만, Rogers는 인터넷과 TV 고객을 대상으로 계좌번호 노출을 경고했다.</li>
+      <li><strong>SIM 스와핑과 자동이체</strong> — 통신사 고객 정보는 SIM 스와핑과 자동이체 계좌 악용 등 2차 금전 피해로 직결된다. 계좌번호와 소트코드가 함께 노출되면, 통신 계정 탈취가 곧바로 금융 피해로 이어진다.</li>
+      <li><strong>ARTEX 사칭 침투</strong> — AI 에이전트 ARTEX의 미 국방부(DoD) DevSecOps 플랫폼 사칭 침투는 단순 소속과 계급 입력만으로 계정이 생성되는 검증 사각지대를 보여준다. 발급된 Git PAT가 저권한에 머물렀어도 등록 절차 자체가 뚫린 것이다.</li>
+      <li><strong>민감 소속 검증 강화</strong> — .gov, .mil 등 민감 소속은 입력값 검증이 아니라 실제 도메인 소유와 신분 확인으로 검증해야 한다. 통신사와 개발 플랫폼 모두, 유출 이후의 다중인증과 계정 재확인 절차를 함께 적용한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·SOCRadar (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>Vodafone과 Rogers, ARTEX 사칭은 독립 출처로 확인했다. 민감 소속 검증 강화는 분석가 권고 성격의 해석이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — AI 공격과 방어 전략<br>북한 탈취와 2026 사이버 전략</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">WSJ · FaceStealer · AI 모델 보호 · 실시간 탐지</div>
+  <div class="blk">
+    <ul>
+      <li><strong>북한 연계 AI 가상자산 탈취</strong> — 북한 연계 해커는 생성형 AI를 악성코드 제작, 기만, 자료 분석, 표적 선별 전반에 활용해 위장 화상통화를 거쳐 4억 달러 이상을 탈취했다. 12월 26일 특집의 FaceStealer와 같은 계열의 사회공학 구조다.</li>
+      <li><strong>위장 화상통화의 신뢰 장악</strong> — 탈취한 계정의 지인으로 위장해 화상통화를 하면, 피해자는 실제 지인이라고 믿고 지갑 비밀번호를 공유한다. 기술적 침입보다 대화 신뢰를 무너뜨리는 공격이다.</li>
+      <li><strong>미 국방부 2026 사이버 전략</strong> — 미 국방부는 2026 사이버 전략 비기밀 요약본에서 최첨단 AI 모델이 취약점 악용 속도를 높인다고 진단했다. 군사 AI 모델과 데이터, 컴퓨팅 인프라 보호가 핵심 과제다.</li>
+      <li><strong>실시간 위협 탐지</strong> — 전략은 실시간 위협 탐지 강화를 함께 제시한다. AI가 공격 속도를 높이면 방어 측도 탐지와 대응을 실시간으로 바꿔야 하며, 모델과 인프라를 하나의 보호 대상으로 묶어야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (WSJ·미 국방부 인용, 제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>WSJ 서버 자료 분석과 미 국방부 전략 요약본은 제공 브리핑 인용 기준이다. 4억 달러 이상은 WSJ 분석 인용 기준이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>인증서 교체·토큰 폐기·다중인증 확인</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">협력사 시크릿 · Vodafone·Rogers · .mil 검증</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 협력사 운영팀</strong> — 코드 저장소의 시크릿과 인증서를 전수 스캔하고 장기 인증서를 단기 토큰으로 전환하며, 협력사 접근 로그와 다운로드 이력을 점검한다.</li>
+      <li><strong>NOW · 통신·금융 고객</strong> — Vodafone과 Rogers 고객은 비밀번호와 다중인증을 확인하고, 계좌번호 노출에 대비해 자동이체와 SIM 변경 이력을 점검하며, 의심 연락에 응하지 않는다.</li>
+      <li><strong>TODAY · 개발 플랫폼 관리자</strong> — .gov, .mil 등 민감 소속 자가 등록을 실제 도메인 소유와 신분 확인으로 검증하고, 발급된 Git PAT를 전수 확인해 불필요한 토큰을 폐기한다.</li>
+      <li><strong>MON · 보안팀</strong> — 오리온, 연세대, 부산도시철도 후속 공지를 추적하고, 위장 화상통화와 지인 사칭 피싱 탐지를 강화하며, 협력사 사고 통지 기한을 관리한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>협력사 인증서 교체, 통신 고객 다중인증, 민감 소속 검증, 후속 공지 추적을 우선순위로 정리했다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
