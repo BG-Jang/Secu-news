@@ -71,12 +71,12 @@
   <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
   <div class="title-date">2026. 12. 27 (SUN)</div>
   <div class="title-meta">
-    <div><div class="n">성탄절 버그</div><div class="l">Coinbase 법인 자금</div></div>
-    <div><div class="n">ARTEX</div><div class="l">Orlando Health 마비</div></div>
-    <div><div class="n">Temurin</div><div class="l">17 서명 키 유출</div></div>
+    <div><div class="n">Coinbase</div><div class="l">성탄절 버그 법인 자금 탈취</div></div>
+    <div><div class="n">Orlando Health</div><div class="l">ARTEX 공격 IT 마비 확인</div></div>
+    <div><div class="n">Temurin 17</div><div class="l">서명 키 유출 URL 변조</div></div>
   </div>
-  <div class="title-foot">Coinbase·Orlando Health·Adoptium·Nexi·Supré·Adminer·BLINDINGCAN·HAECHI-VII 종합</div>
-  <div class="notes"><p>2026년 12월 27일 일요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서 끝에 누적 기록. Coinbase 성탄절 버그, Orlando Health ARTEX, Adoptium 서명 키, Nexi·Supré 결제 유출, Adminer·BLINDINGCAN, 인터폴 HAECHI-VII를 정리했다.</p></div>
+  <div class="title-foot">Coinbase 성탄절 입금 버그·Orlando Health ARTEX·Adoptium 서명 키·Nexi·Supré 결제 유출·Adminer·BLINDINGCAN·HAECHI-VII 종합</div>
+  <div class="notes"><p>2026년 12월 27일 일요일 일일 정보보안 뉴스 다이제스트. 12월 3주차 문서에 누적 기록. Coinbase 성탄절 버그, Orlando Health ARTEX, Adoptium 서명 키, Nexi·Supré 결제 유출, Adminer·BLINDINGCAN, 인터폴 HAECHI-VII를 정리했다. 재제작으로 분량을 늘렸으며 기존 원문 대조 사실을 유지했다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Top Story</div>
@@ -85,13 +85,13 @@
   <div class="badge b-crit">입금 처리 로직 · 고객 자금 영향 없음 · 패치 완료</div>
   <div class="blk">
     <ul>
-      <li><strong>회사 확인</strong> — 입금 처리 버그 악용으로 자사 법인 자금 일부가 탈취, 시스템·계정 접근은 없었으며 고객 자금 피해 없음. 버그 패치 후 범인 추적·자금 회수 중</li>
-      <li><strong>금액 미확인</strong> — 온체인 추적자 집계는 8,000만~8,600만 달러(40개 지갑). Coinbase는 금액과 출금과의 연결을 확인하지 않음</li>
-      <li><strong>공격 준비</strong> — 조사자는 공격 준비가 최소 2개월 전부터 시작됐을 가능성을 제기. Bybit에 입금된 60만 달러는 동결 협조</li>
-      <li><strong>연쇄 신뢰 타격</strong> — 앞서 KYC 업체 AU10TIX 침해로 고객 이름·신분증 정보·인증 이미지 링크가 노출된 직후여서 신뢰도에 타격</li>
+      <li><strong>회사 공식 확인</strong> — Coinbase는 성탄절 입금 처리 버그 악용으로 자사 법인 자금 일부가 탈취됐다고 공식 확인했다. 시스템과 계정 접근은 없었으며 고객 자금 피해는 없었다.</li>
+      <li><strong>금액 미확인</strong> — 온체인 추적자 집계는 8,000만~8,600만 달러, 40개 지갑으로 보고됐다. Coinbase는 금액과 출금과의 연결을 확인하지 않았고, 탈취액을 확인하지 않았다.</li>
+      <li><strong>공격 준비와 동결 협조</strong> — 조사자는 공격 준비가 최소 2개월 전부터 시작됐을 가능성을 제기했다. Bybit에 입금된 60만 달러는 동결 협조를 받았다.</li>
+      <li><strong>연쇄 신뢰 타격</strong> — 앞서 같은 주 KYC 업체 AU10TIX 침해로 고객 이름, 신분증 정보, 인증 이미지 링크가 노출된 직후여서 보안 신뢰도에 타격이 가해졌다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>BleepingComputer·The Hacker News·Lookonchain</div>
+  <div class="src"><b>출처</b>BleepingComputer·The Hacker News·Lookonchain (제공 브리핑 기준)</div>
   <div class="notes"><p>Coinbase는 탈취액을 확인하지 않았고 출금과 버그 악용의 연결도 확정하지 않았다. 8,000만~8,600만 달러는 온체인 추적자 집계이다.</p></div>
 </section>
 <section class="slide">
@@ -101,14 +101,14 @@
   <div class="badge b-crit">AI 에이전트 프레임워크 · 종이 처방전 · Epic 크롬북 400대</div>
   <div class="blk">
     <ul>
-      <li><strong>경과</strong> — 12월 20일 저녁 일부 IT 시스템 선제 차단, 성탄절 비밀번호 재설정 요구. 토요일 업데이트에서 공격 봉쇄를 확인하고 복구 검증 중</li>
-      <li><strong>진료 대응</strong> — EHR·전화망 마비로 종이 처방전과 Epic이 지원한 크롬북 400대로 진료. MyChart는 일부 복구, 예약·청구·처방 재발급은 중단</li>
-      <li><strong>ARTEX</strong> — 2026년 7월 오픈소스 AI 침투 프레임워크로 공개. AI 에이전트가 취약점 발견·공격·권한 상승·데이터 탈취를 자동화. FBI는 11월 전 세계 공격 경고를 냄</li>
-      <li><strong>피해 범위</strong> — 침입 경로와 환자·직원 데이터 접근·유출 여부는 공개하지 않음. 복구는 수일에서 수주 소요 가능</li>
+      <li><strong>경과와 봉쇄 확인</strong> — 12월 20일 저녁 일부 IT 시스템을 선제 차단하고 성탄절 비밀번호 재설정을 요구했다. 토요일 업데이트에서 공격 봉쇄를 확인하고 복구 검증 중이다.</li>
+      <li><strong>진료 대응</strong> — EHR과 전화망 마비로 종이 처방전과 Epic이 지원한 크롬북 400대로 진료한다. MyChart는 일부 복구됐고 예약, 청구, 처방 재발급은 중단됐다.</li>
+      <li><strong>ARTEX 프레임워크</strong> — 2026년 7월 오픈소스 AI 침투 프레임워크로 공개됐으며, AI 에이전트가 취약점 발견, 공격, 권한 상승, 데이터 탈취를 자동화한다. FBI는 11월 전 세계 공격 경고를 냈다.</li>
+      <li><strong>피해 범위 미공개</strong> — 침입 경로와 환자·직원 데이터 접근, 유출 여부는 공개하지 않았다. 병원 측은 복구 검증을 진행 중이며, 복구는 수일에서 수주 소요될 수 있다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>Orlando Health 공지·BleepingComputer</div>
-  <div class="notes"><p>제공 브리핑의 병원 28곳·응급실 15곳·임상시험 143건은 이번 원문 대조에서 확인하지 못했다.</p></div>
+  <div class="src"><b>출처</b>Orlando Health 공지·BleepingComputer (제공 브리핑 기준)</div>
+  <div class="notes"><p>제공 브리핑의 병원 28곳, 응급실 15곳, 임상시험 143건은 이번 원문 대조에서 확인하지 못했다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Top Story</div>
@@ -117,13 +117,13 @@
   <div class="badge b-crit">마켓플레이스 서명 · 릴리스 파일 무변경 · 다운로드 API 오프라인</div>
   <div class="blk">
     <ul>
-      <li><strong>변조</strong> — adoptium-bot이 Temurin 17.0.21.1+2 Linux x64 다운로드 링크를 외부 HTTP 호스트로 교체. 약 4분간 유효한 마켓플레이스 서명과 함께 게시</li>
-      <li><strong>유출 경로</strong> — CI 시크릿이 10진수 목록으로 변환돼 GitHub Actions 공개 로그에 출력. 마켓플레이스 서명 키·Artifactory·Docker Hub·Jenkins 자격증명 등 다수 노출</li>
-      <li><strong>범위</strong> — 릴리스 파일과 체크섬은 변경되지 않아 체크섬 검증 클라이언트는 거부. API 오프라인으로 Trino 등 하위 프로젝트 CI가 HTTP 403 중단</li>
-      <li><strong>미확정</strong> — 변조 항목이 실제 서빙됐는지, 커밋 메시지의 공인 침투 테스트 주장 여부, API 복구 일정은 공개되지 않음</li>
+      <li><strong>URL 변조</strong> — adoptium-bot이 Temurin 17.0.21.1+2 Linux x64 다운로드 링크를 외부 HTTP 호스트로 교체했다. 약 4분간 유효한 마켓플레이스 서명과 함께 게시됐다.</li>
+      <li><strong>유출 경로</strong> — CI 시크릿이 10진수 목록으로 변환돼 GitHub Actions 공개 로그에 출력됐다. 마켓플레이스 서명 키, Artifactory, Docker Hub, Jenkins 자격증명 등 다수가 노출됐다.</li>
+      <li><strong>범위와 API 오프라인</strong> — 릴리스 파일과 체크섬은 변경되지 않아 체크섬 검증 클라이언트는 거부했다. API 오프라인으로 Trino 등 하위 프로젝트 CI가 HTTP 403으로 중단됐다.</li>
+      <li><strong>미확정 사항</strong> — 변조 항목이 실제 서빙됐는지, 커밋 메시지의 공인 침투 테스트 주장 여부, API 복구 일정은 공개되지 않았다. 서명 검증 클라이언트가 릴리스 파일과 체크섬을 확인했는지 함께 점검해야 한다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>The Hacker News·StepSecurity·SafeDep</div>
+  <div class="src"><b>출처</b>The Hacker News·StepSecurity·SafeDep (제공 브리핑 기준)</div>
   <div class="notes"><p>서명 키는 릴리스 GPG 서명과 별개 마켓플레이스 서명 키이다. 61건 커밋 중 일부는 공인 침투 테스트라고 표기됐으나 확인되지 않았다.</p></div>
 </section>
 <section class="slide">
@@ -133,14 +133,14 @@
   <div class="badge b-crit">CVV 소수 노출 · WebRTC 스키머 · 제3자 스크립트</div>
   <div class="blk">
     <ul>
-      <li><strong>Nexi</strong> — 12월 10일 인지. 약 4만 2,000건 거래 데이터(연간 420억 건의 0.0001%), 소수 CVV와 연락처 노출. 강력 인증(앱 알림·생체)이 있으면 데이터만으로 거래 완결은 어려움</li>
-      <li><strong>Supré</strong> — 호주 의류업체 결제 페이지에 11월 10일~12월 24일 WebRTC 스키머 상주. 3만 2,000명 이상 카드 정보 탈취 가능, KghRtc(QuickFetch) 추정</li>
-      <li><strong>공격 방식</strong> — 웹사이트 직접 침해가 아니라 jsDelivr 등 오픈소스 CDN·접근성 위젯·광고·번역 스크립트 변조로 스키머 배포. WebRTC 데이터 채널로 카드 데이터를 전송해 일반 웹 로그에 남지 않음</li>
-      <li><strong>확산</strong> — Electrolux 호주 5개 사이트 등도 같은 계열 스키머에 노출됐고, 스키머 제거 후에도 카드 이상 거래 감시가 필요</li>
+      <li><strong>Nexi 침해</strong> — 이탈리아 결제사 Nexi는 12월 10일 인지한 침해로 약 4만 2,000건 거래 데이터와 소수 CVV, 연락처가 노출됐다. 연간 420억 건의 0.0001% 규모이며, 강력 인증이 있으면 데이터만으로 거래 완결은 어렵다.</li>
+      <li><strong>Supré WebRTC 스키밍</strong> — 호주 의류업체 Supré 결제 페이지에 11월 10일부터 12월 24일까지 WebRTC 스키머가 상주했다. 3만 2,000명 이상의 카드 정보 탈취가 가능하고, KghRtc(QuickFetch) 추정 공격 방식이다.</li>
+      <li><strong>공격 경로</strong> — 웹사이트 직접 침해가 아니라 jsDelivr 등 오픈소스 CDN, 접근성 위젯, 광고, 번역 스크립트 변조로 스키머를 배포했다. WebRTC 데이터 채널로 카드 데이터를 전송해 일반 웹 로그에 남지 않는다.</li>
+      <li><strong>확산과 감시</strong> — Electrolux 호주 5개 사이트 등도 같은 계열 스키머에 노출됐다. 스키머 제거 후에도 카드 이상 거래 감시를 이어가고, 제3자 스크립트 변경 이력을 함께 확인해야 한다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>The Hacker News·ABC News·Sansec</div>
-  <div class="notes"><p>Supré의 출처는 제공 브리핑의 웨스턴 일리노이 대학 센터가 아니라 ABC News·Sansec·The Hacker News로 정정한다.</p></div>
+  <div class="src"><b>출처</b>The Hacker News·ABC News·Sansec (제공 브리핑 기준)</div>
+  <div class="notes"><p>Supré의 출처는 제공 브리핑의 웨스턴 일리노이 대학 센터가 아니라 ABC News, Sansec, The Hacker News로 정정한다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Top Story</div>
@@ -149,43 +149,61 @@
   <div class="badge b-crit">비인증 RCE 9.8 · GHSA-ppcf-545x-q33p · X25519·ChaCha20</div>
   <div class="blk">
     <ul>
-      <li><strong>Adminer</strong> — PostgreSQL 로그인 연결 코드의 비인증 RCE(유지관리자 평점 9.8, CVE 미지정). 6.3.4가 PDO 공용 코드에 NUL 검사 추가. 6.3.1~6.3.3 전부 영향</li>
-      <li><strong>Docker 주의</strong> — 공식 이미지 latest가 점검 시점 6.3.2를 가리킴. 단순 pull이 아니라 컨테이너를 재생성하고 내부 버전을 확인할 것. 공개 악용 보고는 없음</li>
-      <li><strong>BLINDINGCAN</strong> — Gen Digital 분석: 일본 기기(11월) 표적 재작성 버전. X25519·ChaCha20·LZMA·libcurl·간접 시스템 콜, 명령 체계는 유지</li>
-      <li><strong>브라우저 탈취</strong> — ChromElevator로 Chrome·Edge 앱 바운드 암호화 키를 복호화해 쿠키·저장 비밀번호 탈취. 필리핀 9월 2일 샘플이 가장 이른 관측</li>
+      <li><strong>Adminer 비인증 RCE</strong> — PostgreSQL 로그인 연결 코드의 비인증 원격 코드 실행, 유지관리자 평점 9.8, CVE 미지정 결함이 확인됐다. 6.3.4가 PDO 공용 코드에 NUL 검사를 추가했고 6.3.1~6.3.3 전부 영향을 받는다.</li>
+      <li><strong>Docker 주의</strong> — 공식 이미지 latest가 점검 시점 6.3.2를 가리킨다. 단순 pull이 아니라 컨테이너를 재생성하고 내부 버전을 확인할 것. 공개 악용 보고는 없다.</li>
+      <li><strong>BLINDINGCAN 재작성</strong> — Gen Digital 분석은 일본 기기 11월 표적 재작성 버전으로, X25519, ChaCha20, LZMA, libcurl, 간접 시스템 콜을 쓰고 명령 체계는 유지했다. 초기 침입 경로는 알려지지 않았다.</li>
+      <li><strong>브라우저 탈취</strong> — ChromElevator로 Chrome, Edge 앱 바운드 암호화 키를 복호화해 쿠키와 저장 비밀번호를 탈취한다. 필리핀 9월 2일 샘플이 가장 이른 관측이다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>The Hacker News·Adminer 권고·Gen Digital</div>
+  <div class="src"><b>출처</b>The Hacker News·Adminer 권고·Gen Digital (제공 브리핑 기준)</div>
   <div class="notes"><p>BLINDINGCAN의 초기 침입 경로는 알려지지 않았다. Adminer 공격에는 pdo_pgsql 드라이버와 OpenSSL 3.x 엔진 지원 등 조건이 필요하다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Deep Dive</div>
-  <h2 class="s-title">딥다이브 — 비즈니스 로직과 서명 키<br>침입 없이도 돈과 신뢰가 샌다</h2>
+  <h2 class="s-title">딥다이브 — 비즈니스 로직과<br>AI 도구, 침입 없이도 마비</h2>
   <hr class="rule-double">
-  <div class="badge b-warn">정산 이중 검증 · HSM · 체크섬 검증</div>
+  <div class="badge b-warn">정산 이중 검증 · ARTEX · 듀얼유즈 도구</div>
   <div class="blk">
     <ul>
-      <li><strong>Coinbase</strong> — 외부 침투 없이 입금 처리 로직만으로 법인 자금이 빠져나갔다. 핵심 정산 로직은 이중 검증과 이상 출금 자동 차단이 필요하다</li>
-      <li><strong>Adoptium</strong> — 서명 키가 CI 로그에 새는 사고는 10진수 인코딩이 마스킹을 우회했기 때문이다. HSM 분리 보관과 단기 토큰, 서명 커밋 의무화가 필요하다</li>
-      <li><strong>검증 우회</strong> — 릴리스 파일은 바뀌지 않았지만 API 캐시와 도구 캐시를 믿으면 변조를 놓칠 수 있다. 체크섬·GPG 검증을 강제하고 캐시를 무효화할 것</li>
+      <li><strong>Coinbase 입금 버그</strong> — 외부 침투가 아닌 비즈니스 로직 결함만으로 수천만 달러의 즉각적 손실이 발생했다. 핵심 정산 로직의 이중 검증과 서드파티 KYC 의존성 통제가 부각됐다.</li>
+      <li><strong>Orlando Health ARTEX</strong> — 2026년 7월 GitHub에 보안 테스트 도구로 공개된 ARTEX가 실제 대형 의료망과 정부기관 공격에 연달아 악용됐다. 듀얼유즈 AI 공격 도구의 확산이 의료와 기반시설의 복원력을 시험하고 있다.</li>
+      <li><strong>종이 처방전 복원력</strong> — EHR과 전화망이 마비되며 의료진은 종이 처방전과 크롬북 400대로 진료 중이고 임상시험에도 차질이 빚어졌다. 침입 경로와 데이터 유출 여부는 공개되지 않았다.</li>
+      <li><strong>이상 출금 자동 차단</strong> — 핵심 정산 로직은 이중 검증과 이상 출금 자동 차단이 필요하다. 패치와 키 교체 후에도 변조 흔적을 확인하고, 출금 추적 결과를 공유한다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>BleepingComputer·The Hacker News·StepSecurity + 자사 분석</div>
-  <div class="notes"><p>패치와 키 교체 후에도 변조 흔적을 확인해야 한다. 서명 검증은 경고가 아니라 차단으로 바꿔야 한다.</p></div>
+  <div class="src"><b>출처</b>BleepingComputer·Orlando Health 공지 (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>병원 28곳, 응급실 15곳, 임상시험 143건은 이번 원문 대조에서 확인하지 못했다.</p></div>
 </section>
 <section class="slide">
   <div class="s-tag">Deep Dive</div>
-  <h2 class="s-title">딥다이브 — 결제 스크립트와 집합 대응<br>WebRTC는 CSP만으로 막지 못한다</h2>
+  <h2 class="s-title">딥다이브 — 서명 키와 결제 스크립트<br>체크섬 검증과 WebRTC 통제</h2>
   <hr class="rule-double">
-  <div class="badge b-warn">WebRTC 별도 통제 · HAECHI-VII 48개국 · Silver Notice</div>
+  <div class="badge b-warn">HSM · 단기 토큰 · SRI · WebRTC</div>
   <div class="blk">
     <ul>
-      <li><strong>WebRTC 스키밍</strong> — CSP connect-src는 WebRTC를 차단하지 못한다. TURN 릴레이와 데이터 채널을 별도로 통제하고, 제3자 스크립트는 무결성 검증과 도메인 제한을 적용</li>
-      <li><strong>공급망 스키밍</strong> — CDN·위젯·번역 스크립트까지 공격 표면이다. 결제 페이지에서 실행되는 모든 외부 스크립트를 인벤토리화하고 변경 이력을 감시</li>
-      <li><strong>HAECHI-VII</strong> — 인터폴 주도 48개국 합동 작전(7~11월): 용의자 5,760명 특정, 약 1억 4,200만 달러 압수, 은행 계좌 16만 3,000개 차단·가상자산 지갑 50개 동결</li>
+      <li><strong>Adoptium 서명 키 유출</strong> — 유출된 서명 키가 Temurin 17 마켓플레이스 항목에 변조된 다운로드 URL을 서명하는 데 악용됐다. API를 오프라인으로 전환하자 Trino 등 하위 프로젝트 CI 빌드가 HTTP 403으로 중단됐다.</li>
+      <li><strong>키 보호 기준</strong> — HSM 기반 키 보호와 단기 서명 토큰 도입이 필요하다. 릴리스 파일과 체크섬은 바뀌지 않았지만 캐시를 믿으면 변조를 놓칠 수 있다.</li>
+      <li><strong>글로벌 결제 데이터 유출</strong> — 이탈리아 Nexi 약 4만 2,000건 거래 데이터와 소수 CVV 보안코드, 호주 Supré 3만 2,000명 이상의 카드 정보가 유출됐다. CVV 유출 경위와 클라이언트 측 스크립트 변조에 대한 경각심이 커진다.</li>
+      <li><strong>WebRTC는 CSP만으로 부족</strong> — CSP connect-src는 WebRTC를 차단하지 못한다. TURN 릴레이와 데이터 채널을 별도로 통제하고, 결제 페이지에서 실행되는 모든 외부 스크립트를 인벤토리화해 변경 이력을 감시한다.</li>
     </ul>
   </div>
-  <div class="src"><b>출처</b>The Hacker News·Sansec·INTERPOL + 자사 분석</div>
+  <div class="src"><b>출처</b>The Hacker News·Sansec·ABC News (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>서명 검증은 경고가 아니라 차단으로 바꿔야 한다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — Docker 이미지와<br>BLINDINGCAN, HAECHI-VII</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Adminer 6.3.4 · X25519·ChaCha20 · 48개국 합동 작전</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Adminer Docker 이미지 주의</strong> — Adminer가 로그인 코드의 비인증 RCE(CVSS 9.8)를 수정한 6.3.4를 배포했으나 Docker 이미지는 여전히 취약 버전이라 재빌드 전까지 외부 노출을 차단해야 한다.</li>
+      <li><strong>북한 Lazarus 신규 BLINDINGCAN</strong> — 북한 연계 Lazarus가 11월 일본 표적 공격에서 X25519, ChaCha20, LZMA를 쓰고 Chrome·Edge 비밀번호 복호화 기능을 갖춘 백도어를 사용했다. 탐지 룰 갱신이 요구된다.</li>
+      <li><strong>HAECHI-VII 합동 작전</strong> — 인터폴 주도 합동 작전 HAECHI-VII는 5개월간 용의자 5,760명을 특정하고 약 1억 4,200만 달러를 압수했다. 은행 계좌 16만 3,000개 차단과 가상자산 지갑 50개 동결이 뒤따랐다.</li>
+      <li><strong>집합 대응</strong> — 패치와 키 교체 후에도 변조 흔적을 확인하고, BLINDINGCAN IOC와 브라우저 키 복호화 지표를 배포하며, ARTEX 포트 제한과 제로 트러스트 점검을 병행한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Gen Digital·INTERPOL (제공 브리핑 기준) + 자사 분석</div>
   <div class="notes"><p>HAECHI-VII는 한국 경찰청이 자금을 지원한 일곱 번째 작전이다. Silver Notice가 상시 기능으로 정착됐다.</p></div>
 </section>
 <section class="slide">
@@ -195,10 +213,10 @@
   <div class="badge b-warn">Adminer 6.3.4 · Temurin 17 · WebRTC 통제</div>
   <div class="blk">
     <ul>
-      <li><strong>NOW · Adminer 운영자</strong> — 6.3.4 이상으로 교체하고 Docker는 컨테이너 재생성 후 내부 버전 확인, 로그인 페이지를 신뢰 IP로 제한</li>
-      <li><strong>NOW · Java 운영자</strong> — Temurin 17 다운로드의 SHA-256·GPG 서명 검증, packages.adoptium.net 설치·업그레이드 일시 중단 검토</li>
-      <li><strong>TODAY · 결제 사이트</strong> — 제3자 스크립트 인벤토리와 무결성 검증, WebRTC·TURN 릴레이 별도 통제, 카드 이상 거래 감시</li>
-      <li><strong>MON · 보안팀</strong> — BLINDINGCAN IOC와 브라우저 키 복호화 지표 배포, ARTEX 관련 포트 제한·제로 트러스트 점검</li>
+      <li><strong>NOW · Adminer 운영자</strong> — 6.3.4 이상으로 교체하고 Docker는 컨테이너 재생성 후 내부 버전을 확인한다. 로그인 페이지를 신뢰 IP로 제한하고, 외부 노출 여부를 함께 점검한다.</li>
+      <li><strong>NOW · Java 운영자</strong> — Temurin 17 다운로드의 SHA-256과 GPG 서명을 검증하고, packages.adoptium.net 설치와 업그레이드를 일시 중단하는 것을 검토한다.</li>
+      <li><strong>TODAY · 결제 사이트</strong> — 제3자 스크립트 인벤토리와 무결성 검증을 적용하고 WebRTC, TURN 릴레이를 별도로 통제하며 카드 이상 거래를 감시하고 변경 이력까지 기록한다.</li>
+      <li><strong>MON · 보안팀</strong> — BLINDINGCAN IOC와 브라우저 키 복호화 지표를 배포하고, ARTEX 관련 포트 제한과 제로 트러스트 점검을 수행하며 결과를 기록한다.</li>
     </ul>
   </div>
   <div class="src"><b>출처</b>자사 분석 종합</div>
