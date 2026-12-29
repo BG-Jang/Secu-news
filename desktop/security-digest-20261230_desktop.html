@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.30 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 30 (WED)</div>
+  <div class="title-meta">
+    <div><div class="n">Gemini 4</div><div class="l">구글 코드 탈취 공식 확인</div></div>
+    <div><div class="n">19일</div><div class="l">Ansible Galaxy 제로데이</div></div>
+    <div><div class="n">CVSS 10.0</div><div class="l">UI-TARS 무인증 RCE</div></div>
+  </div>
+  <div class="title-foot">구글 Gemini 탈취·Ansible Galaxy·Citrix CEM·와이오밍 비상사태·UI-TARS 악용 종합</div>
+  <div class="notes"><p>2026년 12월 30일 수요일 일일 정보보안 뉴스 다이제스트. 12월 4주차 문서에 누적 기록된 브리핑을 바탕으로 제작했다. 구글의 Gemini 4 모델 코드 탈취 공식 확인과 SEC 공시, Red Hat Ansible Galaxy 제로데이 침해, Citrix CEM 클라우드 침해, 와이오밍주 사이버 비상사태, ByteDance UI-TARS 무인증 원격 명령 실행 악용과 국내 API 키 공급망 교훈을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">구글 Gemini 4 코드 탈취 공식 확인<br>성탄절 클라우드 테스트 환경 침입</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">Gemini 4 Hydrogen·Carbon · SEC Form 8-K · 12월 24~25일 침입</div>
+  <div class="blk">
+    <ul>
+      <li><strong>독립형 테스트 환경 침입</strong> — 공격자가 직원 자격증명 관련 취약점을 이용해 구글의 독립형 클라우드 테스트 환경에 침입했다. 공개된 Gemini 4 Hydrogen·Carbon 모델의 코드 사본을 복사해 간 것으로 구글은 공식 확인했다.</li>
+      <li><strong>Alphabet SEC 공시</strong> — 모회사 Alphabet은 29일 SEC Form 8-K, 항목 1.05로 중대 사이버보안 사고를 공시했다. 연구 인프라 침해가 경영 공시 단계까지 올라간 것이다.</li>
+      <li><strong>가중치 유출 징후 없음</strong> — 구글은 모델 변조나 내부자 개입, 고객·학습 데이터와 모델 가중치 유출 징후는 없다고 밝혔다. 유출 대상은 공개된 모델의 코드 사본에 한정된다고 설명했으나, 테스트 환경의 격리·권한 통제는 여전히 문제로 남는다.</li>
+      <li><strong>프런티어 연구 표적화</strong> — 연구용 클라우드도 생산 수준의 격리, 최소 권한, 직원 자격증명 보호를 적용해야 한다. 공개 모델이라도 코드 사본 유출은 후속 공격의 재료가 된다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·The Hacker News (제공 브리핑 기준)</div>
+  <div class="notes"><p>구글 Gemini 4 코드 탈취와 SEC Form 8-K 공시는 제공 브리핑의 BleepingComputer와 The Hacker News 인용 기준이다. 가중치와 고객·학습 데이터 유출 부재는 구글의 공식 설명이며, 침입 경로의 세부 사항은 확인하지 못했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Ansible Galaxy 제로데이 19일 악용<br>공개 오류 로그에 시크릿 출력</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">12월 7일 시작 · 사용자 3만 8,215명 · 토큰 6,686개 · 전면 오프라인</div>
+  <div class="blk">
+    <ul>
+      <li><strong>임포트 파이프라인 제로데이</strong> — 인프라 자동화 허브 Ansible Galaxy의 임포트 파이프라인 제로데이를 이용해 공격자가 12월 7일부터 19일간 임의 Python 코드를 실행했다. 격리되지 않은 ansible-doc 워커가 문서 조각을 실행하도록 유도한 것이 핵심 경로다.</li>
+      <li><strong>공개 로그를 유출 채널로</strong> — 공격자는 운영 시크릿을 공개 오류 로그(stderr)에 출력시키는 기법으로 데이터를 빼냈다. 비밀을 로그에 남기지 않는 설계가 무너지면, 오류 로그 자체가 유출 통로가 된다.</li>
+      <li><strong>열거된 계정 규모</strong> — 데이터베이스 조회 규모는 사용자 3만 8,215개, API 토큰 6,686개, 연동 GitHub 계정 2만 432개에 달했다. 자동화 허브의 토큰과 연동 계정이 함께 노출되면 후속 침투 범위가 크게 넓어진다.</li>
+      <li><strong>전면 오프라인과 무효화</strong> — Red Hat은 galaxy.ansible.com을 오프라인 전환하고 백엔드 자격증명을 교체했으며 모든 세션을 무효화했다. 12월 7~26일 사이에 내려받은 컬렉션의 감사가 필요한 시점이다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·WindowsForum (제공 브리핑 기준)</div>
+  <div class="notes"><p>Ansible Galaxy 침해 기간과 열거 규모, 공개 오류 로그 출력 기법은 제공 브리핑의 BleepingComputer와 WindowsForum, Lava Security 분석 인용 기준이다. 최종 피해 범위는 Red Hat 후속 공지로 달라질 수 있다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Citrix CEM 클라우드 침해<br>Apache Axis 결함으로 자격증명 탈취</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">12월 24일 악용 · AD·Entra ID 교체 권고 · 서버 재구축</div>
+  <div class="blk">
+    <ul>
+      <li><strong>알려진 결함 악용</strong> — 지난 24일 성탄절 이브, 공격자가 Citrix Endpoint Management(CEM) 클라우드 서버의 알려진 Apache Axis 취약점을 악용해 침입했다. 이미 알려진 결함이 패치 전에 악용된 사례로, 노출 기간의 위험이 다시 드러났다.</li>
+      <li><strong>자격증명과 토큰 탈취</strong> — 탈취 대상은 사용자 이름, 이메일, 기기 정보뿐 아니라 저장된 서비스 자격증명, 토큰, API 키였다. 엔드포인트 관리 서버는 기기 인증의 허브라, 여기서 새면 전체 기기 신뢰가 흔들린다.</li>
+      <li><strong>전면 교체 권고</strong> — Citrix는 서버를 재구축하고 모든 클라우드 고객에게 Active Directory와 Microsoft Entra ID 자격증명, Wi-Fi와 VPN 비밀번호 교체를 권고했다. 내부망 인증까지 함께 바꿔야 잔여 토큰의 재사용을 막을 수 있다.</li>
+      <li><strong>고객 측 조치 순서</strong> — 고객은 저장된 API 키와 토큰을 폐기하고, AD·Entra ID 비밀번호를 교체한 뒤 기기 인증 로그를 점검해야 한다. 제공사 재구축만으로 고객 측 자격증명은 안전해지지 않는다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek·BleepingComputer (제공 브리핑 기준)</div>
+  <div class="notes"><p>Citrix CEM 클라우드 침해와 Apache Axis 악용, 전면 교체 권고는 제공 브리핑의 SecurityWeek와 BleepingComputer 인용 기준이다. 취약점의 세부 식별자와 침입 범위는 확인하지 못했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">와이오밍주 사이버 비상사태 선포<br>주 방위군·CISA 합동 대응</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">12월 29일 주 전역 비상사태 · 20일·25일 파동 · AI 도구 활용 정황</div>
+  <div class="blk">
+    <ul>
+      <li><strong>연쇄 공격과 데이터 유출</strong> — 미국 와이오밍주는 12월 20일과 25일 파동 등 연쇄 사이버공격과 데이터 유출 확인 끝에 29일 주 전역에 비상사태를 선포했다. 지방정부 서비스가 마비될 수준으로 판단해 주 차원의 대응 체계를 가동한 것이다.</li>
+      <li><strong>AI 도구 활용 판단</strong> — 주 당국은 공격의 정교함과 속도로 미루어 일부에 AI 도구가 활용됐다고 판단했다. 지방정부의 위협 정보와 분석 역량이 부족하면, AI 지원 공격의 속도를 따라가기 어렵다는 진단과 맞물린다.</li>
+      <li><strong>주 방위군과 CISA 투입</strong> — 대응에는 CISA와 와이오밍 주 방위군이 합동으로 투입됐다. 연방 차원의 지원이 필요한 지방정부 사이버 사고로 격상된 것으로, 비상사태 선포는 예산과 인력 동원의 근거가 된다.</li>
+      <li><strong>지방정부 방어 공백</strong> — 연쇄 공격이 일주일 간격으로 반복됐다는 점이 문제다. 첫 파동 이후 백업·격리·패치 조치가 늦어지면 두 번째 파동에서 같은 경로가 다시 열린다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer (제공 브리핑 기준)</div>
+  <div class="notes"><p>와이오밍주 비상사태 선포와 AI 도구 활용 판단, CISA·주 방위군 합동 대응은 제공 브리핑의 BleepingComputer 인용 기준이다. 공격 주체와 침입 경로, 유출 데이터의 정확한 범위는 확인하지 못했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">UI-TARS 무인증 RCE 악용 확산<br>국내 API 키 공급망 교훈</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-81735 · CVSS 4.0 10.0 · 전면 바인딩 · KEV 미등재</div>
+  <div class="blk">
+    <ul>
+      <li><strong>인증 없는 전면 바인딩</strong> — ByteDance의 오픈소스 AI 에이전트 UI-TARS는 MCP 서버가 모든 인터페이스에 바인딩되고 인증 미들웨어가 선택 사항이라, 명령 실행과 파일 읽기 서버에 자격증명이 필요 없었다. CVE-2026-81735는 CVSS 4.0 기준 10.0점이다.</li>
+      <li><strong>실제 악용 확인</strong> — 인증 없이 임의 셸 명령 실행과 파일 읽기가 가능한 이 결함이 실제 공격에 악용되고 있다. 노출된 서버의 SSH 키와 클라우드 자격증명 교체를 먼저 해야 하며, NVD는 현재 분석 보류 상태이고 KEV에는 등재되지 않았다.</li>
+      <li><strong>국내 API 키 침투 통로</strong> — 국내에서도 외부 연동 업체에 맡긴 API 키가 침투 통로가 되어 고객 클라우드까지 뚫린 12월 연쇄 사고가 있었다. 피해 기업의 키 행위 가시성이 부족해, 침해가 커진 뒤에야 뒤늦게 알아챈 구조다.</li>
+      <li><strong>최소 권한과 이상 행위 탐지</strong> — 연동 업체 키는 최소 권한 토큰으로 발급하고, 고객 측에서 키 사용 행위를 실시간으로 감시해야 한다. 업체가 키를 쓰는지 여부를 고객이 볼 수 없으면, 공급망 침해는 탐지 자체가 불가능해진다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·보안뉴스·NVD</div>
+  <div class="notes"><p>CVE-2026-81735의 CVSS 4.0 10.0, 전면 바인딩과 인증 선택 사항, CWE-306은 NVD 레코드로 확인했다. 실제 악용과 SSH·클라우드 자격증명 교체 필요성은 제공 브리핑의 BleepingComputer 인용 기준이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 연구 인프라와 자동화 허브<br>격리 실패가 만드는 최상위 침해</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">구글 테스트 환경 · Ansible Galaxy 워커 · 공개 로그 유출</div>
+  <div class="blk">
+    <ul>
+      <li><strong>구글 테스트 환경의 격리 한계</strong> — 구글의 독립형 클라우드 테스트 환경은 직원 자격증명 관련 취약점으로 침입당했다. 자격증명 보호와 최소 권한이 생산 수준에 미치지 못하면 테스트 환경도 최상위 표적이 된다. Gemini 4 Hydrogen·Carbon 코드 사본이 빠져나간 것이 그 결과다.</li>
+      <li><strong>Galaxy 워커의 격리 부재</strong> — Ansible Galaxy는 격리되지 않은 ansible-doc 워커가 문서 조각을 실행했다. 임포트 파이프라인이 신뢰 경계 없이 코드를 돌리면 제로데이 하나가 19일간 임의 코드 실행으로 이어진다.</li>
+      <li><strong>공개 로그가 유출 채널이 된 이유</strong> — 운영 시크릿을 공개 오류 로그에 출력시키는 기법이 통한 것은 비밀을 로그에 남기는 설계와 접근 통제가 약했기 때문이다.</li>
+      <li><strong>격리와 최소 권한의 공통점</strong> — 구글과 Red Hat 사례 모두 실행 환경의 격리와 자격증명 최소 권한이 핵심이다. 워커와 테스트 환경은 신뢰 경계를 분리하고 자격증명을 분리 발급해야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·WindowsForum (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>구글과 Ansible Galaxy 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. 테스트 환경과 워커 격리의 세부 구성은 확인하지 못했고, 격리와 최소 권한 권고는 해석이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 알려진 결함과 AI 에이전트<br>패치 지연과 인증 부재의 비용</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Citrix Apache Axis · UI-TARS 전면 바인딩 · 와이오밍 AI 도구</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Citrix 알려진 결함의 악용</strong> — Citrix CEM은 이미 알려진 Apache Axis 취약점으로 12월 24일에 침해됐다. 알려진 결함은 패치와 실제 적용 사이의 지연만으로 악용된다. 탈취된 자격증명·API 키 때문에 AD·Entra ID와 Wi-Fi·VPN 비밀번호까지 전면 교체해야 한다.</li>
+      <li><strong>UI-TARS 인증 선택 사항</strong> — UI-TARS의 MCP 서버는 모든 인터페이스에 바인딩되고 인증 미들웨어를 강제하지 않았다. CVE-2026-81735는 CVSS 4.0 10.0점이다.</li>
+      <li><strong>와이오밍 AI 도구 활용</strong> — 와이오밍주는 공격의 정교함과 속도로 AI 도구 활용을 판단했다. 지방정부의 분석 역량이 부족하면 첫 파동 이후 두 번째 파동까지 막기 어렵다.</li>
+      <li><strong>기본 방어가 선행 과제</strong> — 알려진 결함 패치, 인증 강제, 외부 노출 최소화가 기본 방어에 속한다. AI 공격이 빨라질수록 기본 방어를 늦추는 비용이 커진다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>SecurityWeek·BleepingComputer·NVD (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>Citrix와 UI-TARS, 와이오밍 분석은 제공 브리핑 인용과 NVD 레코드를 바탕으로 한 자사 분석이다. Apache Axis 취약점의 식별자와 와이오밍 공격 주체는 확인하지 못했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — API 키 공급망 교훈<br>고객이 볼 수 없는 키 행위는 위험하다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">연동 업체 키 · 최소 권한 · 이상 행위 탐지 · 국내 12월 연쇄</div>
+  <div class="blk">
+    <ul>
+      <li><strong>키가 침투 통로가 된 구조</strong> — 국내 12월 연쇄 사고에서 외부 연동 업체에 맡긴 API 키가 침투 통로가 되어 고객 클라우드까지 뚫렸다. 업체 키가 고객 자원에 넓은 권한으로 접근하면, 업체 측 침해가 곧 고객 측 침해로 이어진다.</li>
+      <li><strong>가시성 부족이 탐지를 늦춘 이유</strong> — 피해 기업의 키 행위 가시성이 부족해 침해가 커진 뒤에야 뒤늦게 알아챈 것으로 재조명됐다. 키가 어떤 요청을 어디에서 얼마나 썼는지 고객이 볼 수 없으면 이상 행위를 탐지할 수 없다.</li>
+      <li><strong>UI-TARS와 같은 축</strong> — UI-TARS의 무인증 RCE도 인증과 권한의 문제다. 에이전트 서버에 인증이 없고 연동 키에 최소 권한이 없으면 공격자는 자격증명 없이 바로 내부에 들어간다.</li>
+      <li><strong>최소 권한과 실시간 감시</strong> — 연동 업체 키는 목적별 최소 권한 토큰으로 발급하고 사용량과 출처를 실시간 감시해야 한다. 이상 행위 탐지와 즉시 폐기가 가능해야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·BleepingComputer (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>국내 API 키 공급망 교훈은 제공 브리핑의 보안뉴스 인용을 바탕으로 한 자사 분석이다. 개별 사고의 업체명과 키 권한 범위는 확인하지 못했고, 최소 권한과 실시간 감시 권고는 해석이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>자격증명 교체·키 폐기·인증 강제</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Citrix AD·Entra ID · Ansible Galaxy 컬렉션 · UI-TARS 서버</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · Citrix 고객</strong> — 저장된 API 키와 토큰을 폐기하고, Active Directory와 Microsoft Entra ID 자격증명, Wi-Fi·VPN 비밀번호를 교체한다. 기기 인증 로그를 점검해 탈취된 자격증명의 재사용 여부를 확인한다.</li>
+      <li><strong>NOW · Ansible Galaxy 이용자</strong> — galaxy.ansible.com 이용자는 API 토큰과 연동 GitHub 계정을 전량 교체하고, 12월 7~26일 사이에 내려받은 컬렉션을 감사한다. 공개 오류 로그에 시크릿이 남지 않았는지 확인한다.</li>
+      <li><strong>TODAY · UI-TARS 운영자</strong> — 노출된 UI-TARS 서버를 내부망으로 격리하고 인증을 강제한다. SSH 키와 클라우드 자격증명을 교체하고, CVE-2026-81735 수정 커밋을 적용한다.</li>
+      <li><strong>MON · 연동 업체 키 관리자</strong> — 외부 업체에 발급한 API 키를 목적별 최소 권한 토큰으로 재발급하고, 키 사용량과 출처를 실시간 감시한다. 연동 업체 침해 시 통지 기한과 키 폐기 절차를 계약으로 고정한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>Citrix 자격증명 교체, Ansible Galaxy 토큰 교체와 컬렉션 감사, UI-TARS 인증 강제와 키 교체, 연동 업체 키 최소 권한화를 우선순위로 정리했다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
