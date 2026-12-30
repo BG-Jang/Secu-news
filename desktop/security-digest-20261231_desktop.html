@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2026.12.31 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2026. 12. 31 (THU)</div>
+  <div class="title-meta">
+    <div><div class="n">ASF</div><div class="l">데모 침해로 백업 노출</div></div>
+    <div><div class="n">8초</div><div class="l">NetScaler 세션 탈취</div></div>
+    <div><div class="n">44GB</div><div class="l">80분 클라우드 반출</div></div>
+  </div>
+  <div class="title-foot">ASF 침해·glibc·BunkerBuster·NetScaler·다우오피스·UniFi·SynkLoader 종합</div>
+  <div class="notes"><p>2026년 12월 31일 목요일 일일 정보보안 뉴스 다이제스트. 12월 4주차 문서에 누적 기록된 브리핑을 바탕으로 제작했다. Apache Software Foundation의 공개 데모 침해, glibc 로컬 권한 상승과 커널 IPv6 방화벽 우회, Citrix NetScaler 초고속 세션 탈취와 CISA KEV 7종, 다우오피스 그룹웨어 연계 유출 주장과 사이버안보처 추진, Ubiquiti UniFi 인증 우회와 SynkLoader 44GB 반출을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Apache 재단 데모 침해<br>백업·자격증명 노출 확인</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-149407 · 12월 8일 확인 · 소스코드 변조 정황 없음</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공개 데모가 침투 경로</strong> — Apache Software Foundation(ASF)은 30일 외부 공개된 Apache Syncope 데모 인스턴스 결함 CVE-2026-149407을 통해 내부 시스템과 백업, 저장된 자격증명에 비인가 접근이 이뤄졌다고 공개했다. 침해는 12월 8일 확인됐다.</li>
+      <li><strong>데모 서버의 통제 공백</strong> — 수백 개 오픈소스 프로젝트를 지원하는 재단의 데모 서버가 내부 백업과 자격증명에 닿을 수 있었다는 점이 핵심이다. 데모는 외부에 공개되므로, 내부 자산과 같은 수준의 통제를 적용해야 한다.</li>
+      <li><strong>자격증명 전면 교체</strong> — ASF는 소스코드와 릴리스 변조 정황은 없다고 밝혔다. 노출 가능한 자격증명을 전면 교체했고, Syncope 운영자는 4.1.5 또는 4.2.0으로 업데이트하고 CMD JAR를 제거한 뒤 Core 인스턴스를 재시작해야 한다.</li>
+      <li><strong>NVD 기록과의 구분</strong> — NVD는 CVE-2026-149407을 CVSS 3.1 7.2점으로 기록하고, ConnId CMD 번들이 커넥터 설정 테스트 시 운영체제 명령을 실행할 수 있다고 설명한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·MeteoraWeb·NVD (제공 브리핑 기준)</div>
+  <div class="notes"><p>ASF 침해 사실과 대응은 제공 브리핑의 BleepingComputer와 MeteoraWeb 인용 기준이다. NVD는 CVE-2026-149407을 CVSS 3.1 7.2점, CWE-653으로 기록하고 분석 보류 상태다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">glibc 26년 결함과 커널 12년 결함<br>로컬 root·방화벽 우회 동시 공개</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-136270 · CVSS 3.1 7.8 · BunkerBuster · WSL·DB 컨테이너</div>
+  <div class="blk">
+    <ul>
+      <li><strong>glibc 환경변수 처리 결함</strong> — GNU C 라이브러리 glibc의 OUTPUT_CHARSET 처리 결함 CVE-2026-136270은 setuid 프로그램과 결합해 로컬 root 권한을 탈취할 수 있다. NVD는 glibc 2.2부터 2.44까지를 영향 버전으로 기록하고 CVSS 3.1 7.8점을 부여했다.</li>
+      <li><strong>기본 설치본까지 영향</strong> — 주요 리눅스 기본 설치본, WSL, 일부 데이터베이스 컨테이너가 영향권에 든다. 공식 postgres와 postgis Docker 이미지도 포함돼, 컨테이너 이미지를 재빌드하지 않으면 패치가 적용되지 않는다.</li>
+      <li><strong>BunkerBuster IPv6 우회</strong> — 2014년 커널 3.13부터 존재하던 IPv6 방화벽 우회 결함 BunkerBuster도 같은 날 공개됐다. 원격 공격자가 IPv6 규칙을 우회해 SSH 등 차단된 내부 서비스에 접근할 수 있게 된다.</li>
+      <li><strong>패치와 재시작이 조건</strong> — 호스트 패치와 WSL 재시작, 컨테이너 이미지 재빌드와 커널 업데이트가 함께 필요하다. glibc는 NVD 분석 대기 상태이고 KEV에는 등재되지 않았다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·WindowsForum·NVD (제공 브리핑 기준)</div>
+  <div class="notes"><p>glibc 영향 버전과 CVSS 3.1 7.8점은 NVD 레코드 기준이다. 26년 된 결함이라는 기간 표기는 제공 브리핑 기준이며, BunkerBuster의 식별자는 확인하지 못했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">NetScaler 8초 세션 탈취<br>CISA KEV 7종 긴급 패치</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-19490 · CVSS 9.8 · KEV 9월 9일 · 94개 세션</div>
+  <div class="blk">
+    <ul>
+      <li><strong>패치된 결함의 자동화 악용</strong> — 패치가 4개월 전 배포된 Citrix NetScaler 결함 CVE-2026-19490을 자동화 도구가 악용했다. 테스트된 9,337대 중 98대가 취약했고, 그중 94대에서 단 8초, 전체 4분 안에 비인가 세션을 확보했다.</li>
+      <li><strong>KEV 등재 이력</strong> — CISA는 CVE-2026-19490을 2026년 9월 9일 KEV에 등재하고 9월 12일까지 조치를 요구했다. NVD는 CVSS 3.1 9.8점으로 기록한다.</li>
+      <li><strong>KEV 7종 추가 경보</strong> — CISA는 GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, Rocket 등 실제 악용 취약점 7종을 KEV에 추가하고 긴급 패치를 명령했다. Nu.Validator CVE-2026-161211은 12월 29일 등재돼 2027년 1월 1일까지다.</li>
+      <li><strong>패치 배포와 적용의 차이</strong> — 4개월 전 패치가 배포됐어도, 실제로 적용되지 않은 장비가 자동화 도구의 표적이 된다. 적용 여부를 전수 확인하고, 세션 도용 가능 장비는 재부팅과 세션 무효화를 해야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·SecurityWeek·NVD·CISA KEV</div>
+  <div class="notes"><p>NetScaler 94개 세션과 8초, 9,337대 중 98대는 제공 브리핑의 The Hacker News 인용 기준이다. KEV 등재일과 기한, CVE-2026-19490과 CVE-2026-161211의 점수는 NVD와 KEV 카탈로그로 확인했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">국내 기업 5곳 유출 주장<br>배후는 다우오피스 메일 데이터</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">보안뉴스 단독 · 그룹웨어 공통 데이터 · 사이버안보처 추진</div>
+  <div class="blk">
+    <ul>
+      <li><strong>공통 그룹웨어 데이터</strong> — 국내 기업 5곳을 겨냥한 랜섬웨어 유출 주장의 배후 데이터가 공통 그룹웨어인 다우오피스 고객사 직원 메일 데이터로 파악됐다. 보안뉴스 단독 보도에 따르면, 기업별 침해가 아니라 공유된 메일 데이터가 주장의 근거가 됐다.</li>
+      <li><strong>랜섬웨어 주장의 성격</strong> — 유출 주장을 곧바로 개별 기업 침해로 단정할 수 없다. 공통 데이터가 여러 주장에 재활용될 수 있으므로, 각 기업은 자사 메일과 자료가 실제로 빠져나갔는지 별도로 확인해야 한다.</li>
+      <li><strong>12월 B2B SaaS 연쇄</strong> — 이달 LG CNS G-CSS, 겟스마트, 한국신용카드결제 SmartRPA에 이어 그룹웨어까지, B2B SaaS 단일 실패 지점(SPOF) 리스크가 2026년 최대 화두로 마감됐다. 위탁 서비스 한 곳의 침해가 수십 개 고객사로 번지는 구조다.</li>
+      <li><strong>사이버안보처 추진</strong> — 해킹 급증에 대응해 국무총리실 산하에 사이버 차르 역할을 맡을 사이버안보처 구성 추진이 윤곽을 드러냈다. 부처별 분산 권한과 중복 보고 부담을 해소하겠다는 취지다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (제공 브리핑 기준)</div>
+  <div class="notes"><p>다우오피스 연계 유출 보도와 사이버안보처 추진은 제공 브리핑의 보안뉴스 단독 인용 기준이다. 원문 기사를 이번 제작에서 직접 재확인하지 못했고, 기업 5곳의 개별 침해 여부와 유출 범위는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">UniFi 인증 우회 패치<br>80분 만에 44GB 반출 경고</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">CVE-2026-162357 · CVSS 3.1 9.0 · SynkLoader · 이그레스 차단</div>
+  <div class="blk">
+    <ul>
+      <li><strong>UniFi 인증 우회</strong> — Ubiquiti는 UniFi 라우터, 방화벽, 게이트웨이에서 네트워크 접근만으로 인증을 우회할 수 있는 CVE-2026-162357 등 다수 결함을 수정했다. NVD는 CVSS 3.1 9.0점, UniFi OS의 세션 격리 결함으로 기록한다.</li>
+      <li><strong>패치 즉시 적용</strong> — 네트워크 접근만으로 인증을 우회하면, 내부망에 들어온 공격자는 게이트웨이 자체를 장악할 수 있다. 라우터와 방화벽 패치는 서버 패치보다 우선순위가 높으며, 패치 전 외부 노출을 차단해야 한다.</li>
+      <li><strong>가짜 IT 지원 공격</strong> — Palo Alto Unit 42는 가짜 IT 지원 보이스와 채팅 사회공학과 SynkLoader 악성코드를 결합한 공격이 한 기업에서 약 80분 만에 44GB 이상을 클라우드로 반출했다고 경고했다. 원격 지원이 침입의 문이 된 형태다.</li>
+      <li><strong>이그레스와 허용목록</strong> — 반출 속도를 늦추려면 대용량 이그레스 전송을 차단하고, 원격지원 도구를 허용목록으로 통제해야 한다. 사용자가 직접 허용한 원격 연결은 탐지 기준에서 빠지기 쉬우므로, 허용 목록과 기록을 함께 남겨야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>CSO Online·BleepingComputer·NVD (제공 브리핑 기준)</div>
+  <div class="notes"><p>UniFi CVE-2026-162357의 CVSS 3.1 9.0점과 세션 격리 결함은 NVD 레코드 기준이며, KEV에는 등재되지 않았다. SynkLoader 44GB 반출은 제공 브리핑의 Palo Alto Unit 42 인용 기준이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 공개 데모와 핵심 라이브러리<br>믿는 코드가 가장 위험하다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">ASF Syncope · glibc 2.2~2.44 · BunkerBuster · 컨테이너 재빌드</div>
+  <div class="blk">
+    <ul>
+      <li><strong>데모 서버의 신뢰 경계</strong> — Apache Software Foundation의 Syncope 데모는 외부에 공개돼 있지만 내부 백업과 자격증명에 닿을 수 있었다. 공개 데모는 누구나 접근할 수 있는 신뢰 경계 밖 서비스인데, 내부 자산과 같은 권한을 가진 것이 침투 경로가 됐다.</li>
+      <li><strong>glibc 장기 잠재 결함</strong> — glibc CVE-2026-136270은 2.2부터 2.44까지를 아우른다. 환경변수 하나가 setuid 프로그램의 권한을 바꾸는 결함이 수십 년 잠재하다가 공개된 것이다. 기본 라이브러리라 모든 배포본과 컨테이너에 함께 들어간다.</li>
+      <li><strong>커널 IPv6 방화벽 우회</strong> — BunkerBuster는 2014년 커널 3.13부터 있던 IPv6 방화벽 우회로, SSH 등 차단된 내부 서비스에 접근을 허용한다. 방화벽 규칙이 IPv4만 검증되면 IPv6 경로는 검증 사각지대가 된다.</li>
+      <li><strong>재빌드 없는 패치는 없다</strong> — glibc와 커널은 컨테이너 이미지에 굽혀 들어간다. 호스트를 패치해도 이미지를 재빌드하지 않으면 같은 취약점이 그대로 배포된다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·MeteoraWeb·NVD (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>공개 데모와 핵심 라이브러리 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. glibc 영향 버전과 점수는 NVD 기준이며, BunkerBuster의 정확한 식별자와 커널 버전 범위는 확인하지 못했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 패치된 결함의 초고속 악용<br>8초면 충분한 자동화 공격</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">NetScaler 9,337대 중 98대 · KEV 7종 · 패치 적용 전수 확인</div>
+  <div class="blk">
+    <ul>
+      <li><strong>4개월 전 패치, 8초 악용</strong> — NetScaler CVE-2026-19490의 패치는 4개월 전 배포됐지만, 자동화 도구는 테스트된 9,337대 중 98대의 취약점을 찾아 94대에서 8초 만에 비인가 세션을 확보했다.</li>
+      <li><strong>KEV 7종이 말하는 것</strong> — CISA가 한 번에 7종을 KEV에 추가한 것은, 실제 악용이 확인된 결함이 여러 제품에 동시에 퍼져 있다는 뜻이다. Nu.Validator CVE-2026-161211은 12월 29일 등재돼 2027년 1월 1일까지 조치해야 한다.</li>
+      <li><strong>배포와 적용의 간극</strong> — 패치가 배포됐다는 사실은 적용됐다는 뜻이 아니다. 인벤토리 기준으로 적용 여부를 전수 확인하지 않으면, 자동화 도구는 미적용 장비를 먼저 찾는다.</li>
+      <li><strong>세션 도용 장비 우선 조치</strong> — 세션 도용이 가능한 장비는 패치와 함께 기존 세션을 무효화하고 재부팅해야 한다. 패치만으로는 이미 들어온 세션이 살아남을 수 있다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·SecurityWeek·NVD·CISA KEV (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>NetScaler 수치는 제공 브리핑의 The Hacker News 인용 기준이다. KEV 등재일과 기한, CVE 점수는 NVD와 KEV 카탈로그로 확인했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — SaaS 단일 실패 지점과<br>80분 반출의 공통 교훈</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">다우오피스 · LG CNS · UniFi · SynkLoader · 이그레스 통제</div>
+  <div class="blk">
+    <ul>
+      <li><strong>그룹웨어 메일 데이터의 재활용</strong> — 기업 5곳을 겨냥한 유출 주장의 배후가 공통 그룹웨어 메일 데이터라는 것은, 개별 기업 침해가 아니라 공유 데이터의 누출이 여러 주장으로 번진 형태다. 같은 데이터가 여러 곳에서 주장되면, 주장 횟수가 곧 침해 횟수가 아니다.</li>
+      <li><strong>12월의 SPOF 반복</strong> — LG CNS G-CSS, 겟스마트, 한국신용카드결제 SmartRPA, 다우오피스에 이르기까지, B2B SaaS 한 곳의 실패가 수십 개 고객사로 번졌다. 위탁 서비스의 침해는 고객이 직접 막을 수 없는 지점에서 시작된다.</li>
+      <li><strong>80분 44GB 반출의 구조</strong> — 가짜 IT 지원과 SynkLoader 결합은 사용자가 직접 허용한 원격 연결을 통해 들어간다. 탐지 기준에서 허용된 연결은 빠지기 쉬우므로, 이그레스 대용량 전송 차단과 원격지원 허용목록이 함께 필요하다.</li>
+      <li><strong>공통 교훈은 가시성</strong> — SaaS 고객이 위탁업체의 접근을 볼 수 없고, 원격 연결이 허용 목록에 없으면 탐지는 불가능하다. 고객 측에서 키 행위와 연결 이력을 실시간으로 볼 수 있게 하는 것이 2026년의 핵심 교훈이다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스·BleepingComputer·CSO Online (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>SaaS 단일 실패 지점과 80분 반출 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. 다우오피스 연계 보도는 보안뉴스 단독 인용 기준이며 원문을 직접 재확인하지 못했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>패치 전수 확인·키 교체·이그레스 차단</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">NetScaler · glibc·BunkerBuster · UniFi · Syncope</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · NetScaler·KEV 대상</strong> — CVE-2026-19490과 KEV 7종 적용 여부를 장비 인벤토리 기준으로 전수 확인하고, 세션 도용 가능 장비는 기존 세션을 무효화한 뒤 재부팅한다. Nu.Validator는 2027년 1월 1일까지다.</li>
+      <li><strong>NOW · 리눅스·컨테이너</strong> — glibc CVE-2026-136270과 커널 BunkerBuster 패치를 적용하고, WSL을 재시작하며, postgres·postgis 등 컨테이너 이미지를 재빌드한다. IPv6 방화벽 규칙을 IPv4와 함께 검증한다.</li>
+      <li><strong>TODAY · UniFi·Syncope 운영자</strong> — UniFi 라우터와 방화벽을 즉시 패치하고, Syncope를 4.1.5 또는 4.2.0으로 올린 뒤 CMD JAR를 제거하고 Core를 재시작한다. 노출 가능한 자격증명을 교체한다.</li>
+      <li><strong>MON · 그룹웨어·원격지원 관리자</strong> — 다우오피스 고객사 메일 데이터가 유출됐는지 위탁업체에 직접 확인받고, 원격지원 도구를 허용목록으로 통제하며, 대용량 이그레스 전송 차단 규칙을 설정한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>NetScaler와 KEV 7종 전수 확인, glibc·커널 패치와 컨테이너 재빌드, UniFi·Syncope 패치, 그룹웨어 확인과 이그레스 차단을 우선순위로 정리했다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
