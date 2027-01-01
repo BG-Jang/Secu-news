@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2027.1.1 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2027. 1. 1 (FRI)</div>
+  <div class="title-meta">
+    <div><div class="n">2027년 말</div><div class="l">P-256 퇴출 시한</div></div>
+    <div><div class="n">ZeroTier</div><div class="l">Legacy Central 침해</div></div>
+    <div><div class="n">KEV 8종</div><div class="l">1월 2일 마감</div></div>
+  </div>
+  <div class="title-foot">PQC 전환 가속·ZeroTier·GitHub Actions·Anthropic 표적·CISA KEV 8종 종합</div>
+  <div class="notes"><p>2027년 1월 1일 금요일 일일 정보보안 뉴스 다이제스트. 12월 4주차 문서에 누적 기록된 브리핑을 바탕으로 제작했다. 미국 당국의 P-256과 Ed25519 퇴출 시한 앞당김과 구글의 Android PQC 배포, ZeroTier Legacy Central 침해, GitHub Actions 긴급 수정, Anthropic의 유사 공격 사전 차단, CISA KEV 8종 긴급 추가를 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">P-256 퇴출 8년 앞당겨 2027년 말<br>Android에 PQC 하이브리드 배포</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">NIST·NSA·CISA Deprecated · X25519MLKEM768 · P-384 우선 폴백</div>
+  <div class="blk">
+    <ul>
+      <li><strong>퇴출 시한 앞당김</strong> — 프런티어 AI 기업들이 기존 암호 체계를 위협하는 분석 결과를 비공개로 공유한 여파로, 미국 NIST, NSA, CISA가 P-256과 Ed25519 등 384비트 미만 타원곡선 암호를 사용 중단 처리했다. 신규 서명과 키 교환 금지 시한은 기존보다 8년 앞당긴 2027년 12월 31일이다.</li>
+      <li><strong>Android PQC 배포</strong> — 구글은 Android 12 이상 지원 기기에 하이브리드 PQC 키 교환 X25519MLKEM768과 P-384 우선 폴백 정책을 배포하기 시작했다. RSA와 P-384 이상도 2028년 말 사용 중단 예정으로, 전환 범위는 더 넓다.</li>
+      <li><strong>비공개 통보의 영향</strong> — AI 기업이 정부에 비공개로 분석 결과를 전달한 것이 정책 시한을 앞당긴 동력으로 보도됐다.</li>
+      <li><strong>CBOM 점검 필요</strong> — 국내외 기업은 2027년 상반기 중 암호자산 인벤토리(CBOM)를 점검하고 PQC 전환 로드맵을 세워야 한다. 어디에 어떤 암호가 쓰이는지 모른 채 시한만 기다리면 2027년 말에 한꺼번에 막힌다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·WIU Cybersecurity Center (제공 브리핑 기준)</div>
+  <div class="notes"><p>P-256과 Ed25519 퇴출 시한, Android PQC 배포, RSA와 P-384 이상 2028년 말 예정은 제공 브리핑의 The Hacker News와 WIU Cybersecurity Center 인용 기준이다. AI 기업 비공개 통보의 내용은 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">ZeroTier Legacy Central 침해<br>전면 재구축·MFA 재등록 권고</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">12월 18~22일 · 제로데이 의심 · 키 유출 여부 미확인</div>
+  <div class="blk">
+    <ul>
+      <li><strong>Legacy Central 침해</strong> — 가상 네트워킹 솔루션 ZeroTier는 12월 18~22일 사이 Legacy Central 플랫폼의 제로데이 의심 취약점으로 내부망, 데이터베이스, 일부 청구 정보와 코드 저장소에 접근이 이뤄졌다고 밝혔다.</li>
+      <li><strong>키 유출은 미확인</strong> — 암호화 키 접근 여부는 아직 확인되지 않았다. 다만 컨트롤러가 침해된 만큼, 키가 새지 않았어도 네트워크 전체의 신뢰를 유지할 수 없다고 판단한 것으로 보인다.</li>
+      <li><strong>전면 재구축 권고</strong> — ZeroTier는 모든 사용자에게 네트워크 전면 재구축, 기기 재마이그레이션, MFA 재등록을 강력히 권고했다. 오버레이 네트워크의 신뢰는 컨트롤러 하나에 의존하므로, 부분 패치로는 충분하지 않다.</li>
+      <li><strong>미인가 노드 감사</strong> — 사용자는 미인가 노드 접속 흔적을 감사하고, 네트워크 구성과 접근 정책을 처음부터 다시 짜야 한다. P2P와 SD-WAN 오버레이는 물리 네트워크와 달리 노드 하나가 전체 신뢰를 흔든다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·WIU Cybersecurity Center (제공 브리핑 기준)</div>
+  <div class="notes"><p>ZeroTier 침해 기간과 영향, 전면 재구축 권고는 제공 브리핑의 The Hacker News와 WIU Cybersecurity Center 인용 기준이다. 취약점의 정확한 성격과 키 유출 여부는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">GitHub Actions 긴급 수정<br>러너 지연·일시 장애 발생</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">12월 30일 패치 · 자격증명 노출 보고 없음 · 상세 보고서 예정</div>
+  <div class="blk">
+    <ul>
+      <li><strong>잠재적 보안 결함 수정</strong> — GitHub는 일부 Actions 워크플로를 침해할 수 있는 잠재적 보안 결함을 12월 30일 긴급 수정했다. 수정 과정에서 self-hosted와 표준 러너 실행 지연, 러너 그룹 업데이트 지연이 발생해 일시 장애가 났다.</li>
+      <li><strong>자격증명 노출 없음</strong> — GitHub CTO Vladimir Fedorov는 패치 완료와 정상 운영을 밝혔고, 자격증명 노출이나 토큰 교체 필요성은 없다고 전했다. 다만 상세 보고서는 추후 공개 예정이라, 결함의 범위와 악용 여부는 아직 확정되지 않았다.</li>
+      <li><strong>CI/CD 단일 장애 지점</strong> — Actions 컨트롤 플레인 하나가 수만 개 워크플로의 실행을 좌우한다. 패치 한 번이 전 세계 빌드 파이프라인을 늦추는 구조에서, 긴급 수정 자체가 공급망 위험이 된다.</li>
+      <li><strong>생태계 리스크 지속</strong> — PyMilvus와 Ansible Galaxy에 이어 CI/CD 생태계가 다시 표적이 됐다. 2027년에도 빌드 파이프라인의 접근 통제와 러너 격리가 핵심 공격 표면으로 남는다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Mallory (제공 브리핑 기준)</div>
+  <div class="notes"><p>GitHub Actions 긴급 수정과 러너 지연, 자격증명 노출 부재는 제공 브리핑의 The Hacker News와 Mallory 인용 기준이다. 결함의 정확한 성격과 상세 보고서는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Anthropic도 유사 공격 표적<br>조기 탐지·차단으로 피해 없음</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">로이터 보도 · 소스코드·고객 데이터 유출 없음 · 탐지 속도</div>
+  <div class="blk">
+    <ul>
+      <li><strong>구글 직후 표적화</strong> — 로이터 보도에 따르면 AI 기업 Anthropic 역시 이번 주 구글의 Gemini 4 모델 코드 탈취 사고와 유사한 사이버공격의 표적이 됐다. 구글 공시 직후 같은 패턴의 공격이 이어진 것이다.</li>
+      <li><strong>조기 탐지·차단 성공</strong> — Anthropic은 침입 시도를 조기에 탐지하고 차단하는 데 성공했다. 소스코드와 고객 데이터 유출 등 실질적 피해는 없었던 것으로 파악됐다.</li>
+      <li><strong>성패를 가른 탐지 속도</strong> — 구글과 Anthropic의 차이는 격리와 탐지 속도에서 갈렸다. 연구와 테스트 인프라에 침입이 닿기 전에 차단할 수 있는 조직이 피해를 막았다.</li>
+      <li><strong>연쇄 표적화의 의미</strong> — 프런티어 AI 기업이 연달아 표적이 되는 것은, 공격자가 한 번의 성공을 다른 기업에 재현하려 한다는 신호다. 모델 연구 인프라는 이제 개별 방어를 넘어 공유된 위협 정보가 필요한 표면이 됐다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·WIU Cybersecurity Center (제공 브리핑 기준)</div>
+  <div class="notes"><p>Anthropic 유사 공격 표적화와 조기 차단, 피해 부재는 제공 브리핑의 로이터와 The Hacker News 인용 기준이다. 공격 주체와 침입 경로의 상세는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">CISA KEV 8종 긴급 추가<br>1월 2일 6종·13일 2종 마감</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">Trellix·vCenter·PaperCut · CVE-2026-13403 CVSS 4.0 10.0</div>
+  <div class="blk">
+    <ul>
+      <li><strong>12월 30일 8종 등재</strong> — CISA는 12월 30일 실제 악용 중인 결함 8종을 KEV에 추가했다. Trellix HX Console 3종, VMware vCenter 1종, PaperCut NG/MF 4종이며, 6종은 1월 2일, 2종은 1월 13일까지 패치를 명령했다.</li>
+      <li><strong>Trellix 점수 스키마</strong> — CVE-2026-13403은 NVD 3.1 기준 9.8점, Trellix의 CVSS 4.0 기준 10.0점으로, 브리핑의 10.0점은 4.0 기준이다. CVE-2026-107101은 3.1 기준 10.0점, 107105는 9.1점이다.</li>
+      <li><strong>PaperCut 점수 스키마</strong> — CVE-2026-160619는 NVD 3.1 기준 9.8점, CVSS 4.0 기준 9.2점이다. 브리핑의 9.2점은 4.0 기준이며, 1월 2일 마감이다. 160616과 160618은 1월 13일 마감이다.</li>
+      <li><strong>PaperCut 흔적 점검</strong> — PaperCut 운영자는 로그에서 Scan to Archive, pcsite.local, 카드 자가 등록 흔적과 외부 IP 89.124.117[.]240 연결 여부를 즉시 점검해야 한다. 패치와 함께 악용 흔적을 확인해야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Security Affairs·NVD·CISA KEV</div>
+  <div class="notes"><p>KEV 8종의 등재일과 마감일, 제품별 구성은 KEV 카탈로그(2026.12.31)로 확인했다. CVE 점수는 NVD 레코드의 3.1과 4.0을 구분해 표기했고, PaperCut 악용 흔적 IP는 제공 브리핑 기준이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — AI 암호 분석 쇼크<br>PQC 전환은 선택이 아니다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">2027년 12월 31일 · X25519MLKEM768 · CBOM · 2028년 말 RSA</div>
+  <div class="blk">
+    <ul>
+      <li><strong>시한이 8년 앞당겨진 이유</strong> — 프런티어 AI 기업들이 현행 암호 체계의 보안에 영향을 미치는 새로운 발견을 정부에 비공개로 통보한 것이, P-256과 Ed25519의 사용 중단과 2027년 12월 31일 금지 시한의 배경으로 보도됐다.</li>
+      <li><strong>구글의 하이브리드 배포</strong> — 구글은 Android 12 이상 기기에 X25519MLKEM768 하이브리드 PQC 키 교환과 P-384 우선 폴백을 배포하고, P-256 CA 불신 정책을 준비하고 있다. 하이브리드는 기존 암호와 PQC를 함께 써서 어느 한쪽이 깨져도 다른 쪽이 버틴다.</li>
+      <li><strong>전환 범위는 2028년까지</strong> — RSA와 P-384 이상도 2028년 말 사용 중단 예정으로, 2027년 말 시한은 첫 단계다. 인증서, 서명, 키 교환을 모두 교체해야 하므로, 전환은 제품 단위가 아니라 조직 단위의 작업이다.</li>
+      <li><strong>CBOM이 첫 단계</strong> — 2027년 상반기 중 암호자산 인벤토리(CBOM)를 점검하고, 우선순위를 정해 로드맵을 세우는 것이 지금 할 일이다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·WIU Cybersecurity Center (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>PQC 전환 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. AI 기업 비공개 통보의 내용과 P-256 CA 불신 정책의 적용 범위는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 컨트롤러가 뚫리면<br>네트워크 전체가 무너진다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">ZeroTier Legacy Central · GitHub Actions · 오버레이 신뢰</div>
+  <div class="blk">
+    <ul>
+      <li><strong>ZeroTier 컨트롤러 침해</strong> — ZeroTier의 Legacy Central은 네트워크 구성과 노드 신뢰를 중앙에서 관리한다. 12월 18~22일 제로데이 의심 침해로 내부망과 데이터베이스, 일부 청구 정보에 접근이 이뤄졌다. 키 유출 여부는 아직 미확인이다.</li>
+      <li><strong>오버레이 신뢰의 단점</strong> — 오버레이 네트워크는 물리망과 달리 컨트롤러 하나가 전체 신뢰를 결정한다. 컨트롤러가 침해되면, 개별 노드를 패치해도 네트워크 구성 자체를 신뢰할 수 없어 전면 재구축과 전 단말 마이그레이션, MFA 재등록이 필요하다.</li>
+      <li><strong>GitHub Actions도 같은 구조</strong> — GitHub Actions 컨트롤 플레인 결함 긴급 수정은 러너 실행과 그룹 업데이트를 멈추게 했다. 빌드 파이프라인의 컨트롤러가 멈추면, 수만 개 워크플로가 동시에 지연된다.</li>
+      <li><strong>컨트롤러를 이중화하라</strong> — 컨트롤러는 단일 실패 지점으로 취급해야 한다. 백업 컨트롤러, 구성 변경 기록, 접근 통제를 갖추고, 컨트롤러 침해 시 재구축 절차를 미리 문서화해 두는 것이 핵심이다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Mallory (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>ZeroTier와 GitHub Actions 컨트롤러 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. ZeroTier 취약점의 정확한 성격과 키 유출 여부는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 프런티어 AI 연쇄 표적<br>탐지 속도가 피해를 가른다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">구글 Gemini 4 · Anthropic 조기 차단 · KEV 8종</div>
+  <div class="blk">
+    <ul>
+      <li><strong>구글에서 Anthropic으로</strong> — 구글의 Gemini 4 코드 탈취 공시 직후 Anthropic도 유사한 사이버공격의 표적이 됐다. 한 기업의 성공이 다른 기업에 대한 재현 시도로 이어지는 패턴으로, 프런티어 AI 연구 인프라는 연쇄 표적의 표면이 됐다.</li>
+      <li><strong>탐지 속도의 차이</strong> — Anthropic은 침입 시도를 조기에 탐지하고 차단해 소스코드와 고객 데이터 피해를 막았다. 구글은 접근을 차단했지만 코드 사본이 빠져나갔다. 격리와 탐지 속도가 결과를 갈랐다.</li>
+      <li><strong>공격 속도와 방어 속도의 경쟁</strong> — PaperCut, Trellix, vCenter의 KEV 8종이 1월 2일에 몰린 것도 같은 맥락이다. 실제 악용이 확인된 결함은 패치 배포와 동시에 표적이 된다. 방어 조직은 탐지와 패치 속도를 공격의 속도에 맞춰야 한다.</li>
+      <li><strong>공유된 위협 정보</strong> — 프런티어 AI 기업은 위협 정보를 공유하고 파트너와 협력해야 한다. 개별 방어는 한 번의 성공을 막지 못한다. 구글의 집단 방어 발언이 이 맥락에서 의미를 갖는다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·Security Affairs (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>프런티어 AI 연쇄 표적 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. Anthropic 공격의 주체와 상세 경로, 구글과 Anthropic 침해의 연결 여부는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>KEV 마감·ZeroTier 재구축·CBOM</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">1월 2일 6종 · 1월 13일 2종 · ZeroTier · PQC 인벤토리</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · KEV 8종 패치</strong> — Trellix HX, VMware vCenter, PaperCut NG/MF의 KEV 8종을 1월 2일 마감 6종부터 패치한다. PaperCut은 Scan to Archive와 pcsite.local, 외부 IP 89.124.117[.]240 연결 흔적을 로그에서 확인한다.</li>
+      <li><strong>NOW · ZeroTier 이용자</strong> — Legacy Central 네트워크를 전면 재구축하고, 전 단말을 재마이그레이션한 뒤 MFA를 재등록한다. 미인가 노드 접속 흔적을 감사한다.</li>
+      <li><strong>TODAY · GitHub Actions 운영자</strong> — GitHub의 상세 보고서를 기다리며, self-hosted 러너의 접근 통제와 워크플로 권한을 점검한다. 자격증명 노출 보고는 없지만, 토큰 범위를 최소로 유지한다.</li>
+      <li><strong>MON · PQC 전환 담당</strong> — 암호자산 인벤토리(CBOM)를 시작하고, P-256과 Ed25519 사용 위치를 전수 조사한다. 2027년 12월 31일 시한을 기준으로 우선순위를 정해 로드맵을 수립한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>KEV 8종 패치와 PaperCut 흔적 점검, ZeroTier 전면 재구축, GitHub Actions 권한 점검, CBOM 시작을 우선순위로 정리했다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
