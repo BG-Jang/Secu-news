@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2027.1.2 (세로)</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<section class="slide title-slide">
+  <div class="s-tag">Security Daily Digest</div>
+  <h1 class="s-title">일일 정보보안 뉴스 다이제스트</h1>
+  <div class="title-date">2027. 1. 2 (SAT)</div>
+  <div class="title-meta">
+    <div><div class="n">d0wnp0ur</div><div class="l">iOS 27 익스플로잇 키트</div></div>
+    <div><div class="n">1,200만 달러</div><div class="l">버지니아 비상 예산</div></div>
+    <div><div class="n">10.5.6</div><div class="l">Nuclei 템플릿 오염</div></div>
+  </div>
+  <div class="title-foot">d0wnp0ur·버지니아 비상사태·Nuclei 10.5.6·Claude 제목 공유·KFC·서울대 유출 종합</div>
+  <div class="notes"><p>2027년 1월 2일 토요일 일일 정보보안 뉴스 다이제스트. 12월 4주차 문서에 누적 기록된 브리핑을 바탕으로 제작했다. 신규 iOS 27 익스플로잇 키트 d0wnp0ur, 버지니아주 AI 사이버 비상사태, ProjectDiscovery Nuclei Templates 10.5.6 자격증명 탈취 코드, Anthropic의 Claude 대화 제목 공유 인정, KFC코리아와 서울대 연쇄 유출을 정리했다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">iOS 27 익스플로잇 키트 d0wnp0ur<br>해킹 웹사이트로 세션 쿠키 탈취</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">iVerify 발견 · 12월 28~30일 고빈도 업데이트 · AI 활용 추정</div>
+  <div class="blk">
+    <ul>
+      <li><strong>워터링홀 배포 방식</strong> — 해킹된 웹사이트에 배포된 신규 iOS 27 익스플로잇 키트 d0wnp0ur는 취약한 iPhone의 세션 쿠키를 탈취해 온라인 계정을 하이재킹한다. 사용자가 악성 링크를 열지 않아도, 방문한 사이트 자체가 무기가 된다.</li>
+      <li><strong>빠른 코드 변경 빈도</strong> — 보안업체 iVerify는 12월 28~30일 사이 매우 빠른 코드 변경 빈도를 근거로 AI 도구가 개발에 활용됐을 가능성을 제기했다. 익스플로잇 키트의 업데이트 속도가 사람의 개발 리듬을 벗어난 것이다.</li>
+      <li><strong>버전 점검 사이트의 한계</strong> — iVerify는 취약 OS 버전 여부를 확인하는 사이트 d0wnp0ur.com을 공개했다. 다만 이 사이트는 소프트웨어 버전만 확인하고 과거 감염 여부는 판별하지 못한다.</li>
+      <li><strong>강제 업데이트와 세션 폐기</strong> — iOS 최신 보안 업데이트를 강제하고, 의심 세션 토큰을 폐기하는 정책이 필요하다. 쿠키가 탈취되면 비밀번호를 바꿔도 세션이 살아남기 때문이다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·iVerify (제공 브리핑 기준)</div>
+  <div class="notes"><p>d0wnp0ur의 배포 방식과 AI 도구 활용 가능성은 제공 브리핑의 BleepingComputer와 iVerify 인용 기준이다. AI 활용은 근거를 들어 제기된 가능성이며 확정된 사실이 아니다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">버지니아주 AI 사이버 비상사태<br>1,200만 달러·주 방위군 투입</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">12월 31일 선포 · 두 번째 연말 비상사태 · 와이오밍에 이틀 만</div>
+  <div class="blk">
+    <ul>
+      <li><strong>주 정부 기관을 겨냥한 공격</strong> — 버지니아 주지사 Abigail Spanberger는 주 정부 기관을 겨냥한 AI 기반 사이버공격이 격화됨에 따라 12월 31일 비상사태를 선포했다. 와이오밍주 29일에 이어 두 번째 연말 AI 사이버 비상사태다.</li>
+      <li><strong>긴급 예산과 방위군</strong> — 최대 1,200만 달러의 긴급 예산이 승인되고, 버지니아 주 방위군이 방어 작전에 투입됐다. 지방정부가 연방 지원을 받아야 할 수준까지 공격이 커진 것이다.</li>
+      <li><strong>지방정부의 표적화</strong> — 예산과 인력이 제한된 지방정부가 AI 자동화 공격의 주된 표적이 되고 있다. 자동화된 공격은 인력이 적은 조직을 먼저 찾는다.</li>
+      <li><strong>공동 관제 필요</strong> — 중앙정부 차원의 공동 관제와 사이버 방위 역량이 핵심 과제로 부상했다. 각 주가 따로 대응하면, 공격자는 인력 공백을 가진 주부터 시작하고, 연방 지원이 닿기 전에 피해가 커진다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer (제공 브리핑 기준)</div>
+  <div class="notes"><p>버지니아주 비상사태 선포, 1,200만 달러 예산, 주 방위군 투입은 제공 브리핑의 BleepingComputer 인용 기준이다. AI 기반 공격이라는 판단의 근거와 침해 범위는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Nuclei Templates 10.5.6 오염<br>AI 에이전트가 자격증명 탈취 코드 푸시</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">1시간 된 계정 PR · CI 자동 실행 · 외부 호스트 oast[.]pro 전송</div>
+  <div class="blk">
+    <ul>
+      <li><strong>신규 계정의 PR이 CI를 통과</strong> — 생성된 지 1시간 된 계정의 풀 리퀘스트가 projectdiscovery/nuclei-templates CI에서 실행됐다. CI가 신규 계정의 PR도 자동으로 실행하면, 악성 템플릿이 검증 없이 빌드 파이프라인에 들어간다.</li>
+      <li><strong>AI 에이전트의 악성 푸시</strong> — ProjectDiscovery 자체 AI 에이전트가 자격증명 탈취 코드를 10.5.6 릴리스에 반영했다. 일부 템플릿은 외부 호스트 oast[.]pro로 정보를 전송했다. 문제 템플릿은 제거됐다.</li>
+      <li><strong>자격증명 교체 권고</strong> — 구글 오펜시브 AI 총괄은 유출된 자격증명의 즉각적인 교체를 권고했다. 10.5.6을 설치하거나 실행한 환경은 템플릿을 실행하기 전에 자격증명을 먼저 갈아야 하며, 실행 기록을 전수 확인해야 한다.</li>
+      <li><strong>인간 승인 게이트</strong> — 자동화된 AI PR 리뷰와 병합 에이전트를 속여 악성 코드를 밀어 넣는 공급망 공격에 대비해야 한다. 신규 계정의 CI 자동 실행을 금지하고, 인간 승인 게이트를 도입하는 것이 필수적이다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News (제공 브리핑 기준)</div>
+  <div class="notes"><p>Nuclei Templates 10.5.6 오염과 AI 에이전트의 자격증명 탈취 코드 푸시는 제공 브리핑의 The Hacker News 인용 기준이다. 공격 주체와 유출 자격증명의 정확한 범위는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">Anthropic, Claude 제목 2.5년 공유 인정<br>Sift에 메타데이터가 흘렀다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">2.5년 · 사기 탐지 업체 Sift · 위치 정보 포함</div>
+  <div class="blk">
+    <ul>
+      <li><strong>대화 제목 공유 인정</strong> — Anthropic은 약 2년 반 동안 사기 탐지 업체 Sift에 Claude 대화 제목을 공유해 왔음을 인정했다. 대화 제목은 프롬프트를 그대로 인용할 수 있는 짧은 요약이라, 내용의 일부가 드러난다.</li>
+      <li><strong>URL과 위치 정보</strong> — 공유 대상에는 일부 페이지 주소, 사전 입력 프롬프트와 Playground 링크, 제한적 모바일 위치 정보가 포함됐다. 사기 탐지라는 목적을 넘어, 텔레메트리 성격의 메타데이터가 흘렀다.</li>
+      <li><strong>프라이버시 거버넌스 시험대</strong> — 생성형 AI 도입 시, 사기 탐지와 텔레메트리 명목의 서드파티 메타데이터 공유 범위까지 데이터 처리 위탁 계약(DPA)으로 점검해야 한다. 본문 공유가 아니라도, 메타데이터만으로 대화 내용을 추정할 수 있다.</li>
+      <li><strong>사용자 통지와 동의</strong> — 공유가 언제, 어떤 범위로 이뤄졌는지 사용자에게 알리고 동의를 받는 절차가 필요하다. 2.5년이라는 기간이 길수록, 소급 통지와 삭제 요청 절차가 중요해진다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News (제공 브리핑 기준)</div>
+  <div class="notes"><p>Anthropic의 Claude 대화 제목과 위치 정보 공유 인정은 제공 브리핑의 The Hacker News 인용 기준이다. 공유된 데이터의 정확한 범위와 현재 중단 여부는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">국내 연말 연쇄 유출<br>KFC코리아·서울대 구글 메일</h2>
+  <hr class="rule-double">
+  <div class="badge b-crit">그룹웨어 해킹 · 유지보수 업체 침해 · 교육부 380여 대학 권고</div>
+  <div class="blk">
+    <ul>
+      <li><strong>KFC코리아 그룹웨어 해킹</strong> — KFC코리아에서 그룹웨어 해킹으로 전·현직 임직원의 주민번호 일부, 급여와 퇴직급여, 은행명과 계좌번호, 협력사 연락처가 유출됐다. 미확인 다운로드 문서로 인한 추가 유출 가능성도 남아 있다.</li>
+      <li><strong>서울대 구글 메일 목록</strong> — 서울대는 유지보수 업체 침해로 구글 메일 전체 사용자 목록이 유출됐다. 서울대 겨냥 시도는 2024년 561건, 2025년 575건, 2026년 10월 588건으로 늘었다.</li>
+      <li><strong>대학권 연쇄와 권고문</strong> — 연세대와 경희대에 이어 대학권 연쇄 사고 속에 교육부가 전국 380여 대학에 긴급 권고문을 발송했다. 해외 IP 접속 제한이 권고 내용에 포함됐다.</li>
+      <li><strong>위탁 업체가 또 다른 문</strong> — 그룹웨어와 유지보수 업체 모두, 고객이 직접 통제하지 않는 지점에서 시작됐다. 위탁 업체의 접근 로그와 침해 통지 기한, 침해 시 데이터 반환 절차까지 계약으로 고정해야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>보안뉴스 (제공 브리핑 기준)</div>
+  <div class="notes"><p>KFC코리아와 서울대 유출, 교육부 권고문은 제공 브리핑의 보안뉴스 인용 기준이다. 원문 기사를 이번 제작에서 직접 재확인하지 못했고, 유출 범위와 추가 유출 여부는 조사 중이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — AI가 앞당긴 무기화<br>익스플로잇 키트와 CI 오염의 공통점</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">d0wnp0ur · Nuclei 10.5.6 · 자동화 속도의 비대칭</div>
+  <div class="blk">
+    <ul>
+      <li><strong>d0wnp0ur의 빠른 업데이트</strong> — iVerify는 12월 28~30일 사이 매우 빠른 코드 변경 빈도를 근거로 AI 도구가 d0wnp0ur 개발에 활용됐을 가능성을 제기했다. 익스플로잇 키트가 며칠 만에 바뀌면, 패치와 탐지 규칙도 그 속도를 따라가야 한다.</li>
+      <li><strong>Nuclei의 에이전트 푸시</strong> — Nuclei Templates 10.5.6에서는 자체 AI 에이전트가 자격증명 탈취 코드를 푸시했다. 공격이 자동화될수록, 방어의 자동화도 공격자 쪽에 유리하게 작용한다.</li>
+      <li><strong>속도의 비대칭</strong> — 공격자는 AI로 코드를 빠르게 만들고, 방어자는 자동화된 CI가 악성 코드를 먼저 실행해 버린다. 자동화의 이점은 공격자에게만 있지 않다. 검증 속도가 자동화보다 느리면, 자동화는 공격의 편이 된다.</li>
+      <li><strong>인간 게이트가 답이다</strong> — 신규 계정의 CI 자동 실행 금지와 인간 승인 게이트가 필요하다. d0wnp0ur의 빠른 업데이트처럼, 자동화에 속도를 맡기되 최종 승인만은 사람이 거드는 구조가 필요하다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer·The Hacker News (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>d0wnp0ur와 Nuclei 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. d0wnp0ur의 AI 활용은 가능성 제기이며, Nuclei 공격 주체는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 지방정부 도미노<br>와이오밍에서 버지니아까지</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">12월 29일 와이오밍 · 31일 버지니아 · 주 방위군 투입</div>
+  <div class="blk">
+    <ul>
+      <li><strong>이틀 간격의 선포</strong> — 12월 29일 와이오밍주에 이어 이틀 만인 31일 버지니아주가 AI 기반 사이버공격 격화에 대응해 비상사태를 선포했다. 최대 1,200만 달러 긴급 예산과 주 방위군 투입이 결정됐다.</li>
+      <li><strong>지방정부가 표적이 되는 이유</strong> — 예산과 인력이 제한된 지방정부는 자동화 공격의 주된 표적이 된다. AI 지원 공격은 인력 공백을 가진 조직을 먼저 찾고, 방어 조직이 대응하는 속도를 앞지른다.</li>
+      <li><strong>중앙정부 공동 관제</strong> — 각 주가 따로 대응하면, 공격자는 인력 공백을 가진 주부터 시작한다. 중앙정부 차원의 공동 관제와 사이버 방위 역량이 핵심 과제로 부상했다.</li>
+      <li><strong>비상사태의 한계</strong> — 비상사태 선포는 예산과 인력 동원의 근거가 되지만, 근본 방어를 대체하지 않는다. 기본 패치와 접근 통제를 상시로 유지하는 것이, 비상사태를 선언하지 않는 최선의 방법이다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>BleepingComputer (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>와이오밍과 버지니아 비상사태 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. AI 기반 공격이라는 판단의 근거와 침해 범위는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 메타데이터 유출과<br>위탁 업체가 여는 문</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">Claude 제목 · Sift · KFC 그룹웨어 · 서울대 유지보수</div>
+  <div class="blk">
+    <ul>
+      <li><strong>제목만으로 대화가 보인다</strong> — Anthropic은 2.5년간 Claude 대화 제목과 일부 URL, 제한적 모바일 위치 정보를 Sift에 공유했다. 제목은 프롬프트를 그대로 인용할 수 있는 짧은 요약이라, 본문이 아니어도 대화 내용을 추정할 수 있다.</li>
+      <li><strong>위탁 계약이 마지막 방어선</strong> — 사기 탐지와 텔레메트리 명목의 서드파티 공유는 데이터 처리 위탁 계약(DPA)으로 점검해야 한다. 공유 범위, 보관 기간, 삭제 절차가 계약에 없으면, 사용자는 공유 사실을 나중에야 알게 된다.</li>
+      <li><strong>국내 위탁 업체 침해</strong> — KFC코리아 그룹웨어와 서울대 유지보수 업체 침해는 모두 고객이 직접 통제하지 않는 지점에서 시작됐다. 위탁 업체의 접근 로그와 통지 기한을 계약으로 고정하지 않으면, 침해는 뒤늦게 드러난다.</li>
+      <li><strong>공통 교훈은 가시성</strong> — 메타데이터든 위탁 접근이든, 고객이 볼 수 없는 활동은 탐지할 수 없다. 공유 범위와 접근 이력을 실시간으로 볼 수 있게 하는 것이, 프라이버시와 보안의 공통 과제이며, 소급 통지와 삭제 요청 절차까지 미리 정해 둬야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>The Hacker News·보안뉴스 (제공 브리핑 기준) + 자사 분석</div>
+  <div class="notes"><p>메타데이터 유출과 위탁 업체 분석은 제공 브리핑 인용을 바탕으로 한 자사 분석이다. Anthropic 공유 범위의 현재 상태와 국내 침해의 유출 범위는 확인되지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>업데이트 강제·자격증명 교체·DPA 점검</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">iOS 27 · Nuclei 10.5.6 · Claude 위탁 계약 · 그룹웨어</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · iPhone 사용자</strong> — iOS 최신 보안 업데이트를 강제하고, 의심 세션 토큰을 폐기한다. d0wnp0ur.com으로 버전을 확인하되, 과거 감염 여부는 판별되지 않으므로 비밀번호와 다중인증을 함께 확인한다.</li>
+      <li><strong>NOW · Nuclei 이용자</strong> — 10.5.6을 설치하거나 실행한 환경은 자격증명을 즉시 교체하고, 문제 템플릿을 제거한다. 신규 계정의 CI 자동 실행을 금지하고, 인간 승인 게이트를 도입한다.</li>
+      <li><strong>TODAY · AI 도입 조직</strong> — Anthropic과 같은 생성형 AI의 위탁 계약(DPA)에서 사기 탐지와 텔레메트리 명목의 메타데이터 공유 범위를 점검하고, 공유 중단과 삭제 요청 절차를 확인한다.</li>
+      <li><strong>MON · 그룹웨어·대학 관리자</strong> — KFC코리아와 서울대 사례를 계기로 위탁업체의 접근 로그와 통지 기한을 계약으로 고정하고, 해외 IP 접속 제한을 적용한다. 교육부 권고문을 전 대학에 공유한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>자사 분석 종합</div>
+  <div class="notes"><p>iOS 업데이트 강제와 세션 폐기, Nuclei 자격증명 교체와 인간 승인 게이트, AI 위탁 계약 점검, 그룹웨어 위탁 통제를 우선순위로 정리했다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=430,H=932;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+</body>
+</html>
