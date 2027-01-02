@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>일일 정보보안 다이제스트 — 2027.1.2 PC 16:9</title>
+<style>
+:root{--color-paper:oklch(98% 0.012 45);--color-paper-2:oklch(95% 0.014 45);--color-paper-3:oklch(92% 0.016 45);--color-ink:oklch(18% 0.012 45);--color-ink-2:oklch(32% 0.014 45);--color-rule:oklch(84% 0.010 45);--color-accent:oklch(42% 0.20 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(48% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(55% 0.16 75);--good:oklch(58% 0.18 145)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#14151a}body{font-family:'Inter','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}.deck{position:relative;width:100vw;height:100vh;overflow:hidden}.slide{position:absolute;inset:auto;left:50%;top:50%;width:430px;height:932px;padding:44px 40px 58px;transform:translate(-50%,-50%) scale(var(--mb-scale));transform-origin:center center;background:var(--bg);color:var(--text-1);overflow:hidden;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;flex-direction:column}.slide.is-active{opacity:1;pointer-events:auto}.s-tag{font-family:'JetBrains Mono','IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}.s-title{font-family:'Oswald','Inter','Noto Sans KR',sans-serif;font-weight:800;font-size:34px;line-height:1.14;letter-spacing:-.01em;color:var(--text-1)}.rule-double{border:none;border-top:3px solid var(--text-1);position:relative;margin:22px 0}.rule-double::after{content:"";position:absolute;top:4px;left:0;right:0;border-top:1px solid var(--text-1)}.badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid currentColor;margin-top:12px}.b-crit{color:var(--bad);background:oklch(42% 0.20 25 / .08)}.b-warn{color:var(--warn);background:oklch(68% 0.16 75 / .08)}.blk{margin-top:18px}.blk-label{font-family:'Oswald','Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-1);padding-bottom:8px;border-bottom:2px solid var(--text-1);margin-bottom:10px}.blk ul{list-style:none}.blk li{position:relative;font-size:15px;line-height:1.6;color:var(--text-1);padding-left:16px;margin-bottom:10px}.blk li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent)}.blk li strong{font-weight:700}.src{margin-top:auto;background:var(--surface-2);border-left:3px solid var(--accent);padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-2)}.src b{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:4px}.title-slide{justify-content:center;padding-top:20px;padding-bottom:34px}.title-slide .s-title{font-size:35px;line-height:1.1}.title-date{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.14em;color:var(--text-2);margin-top:20px}.title-meta{display:flex;gap:22px;margin-top:30px}.title-meta div{border-top:2px solid var(--text-1);padding-top:8px}.title-meta .n{font-family:'Oswald','Inter',sans-serif;font-size:22px;font-weight:800;line-height:1;word-break:keep-all}.title-meta .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-top:5px}.title-foot{margin-top:auto;font-size:12px;color:var(--text-3);line-height:1.6}.act-row{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--color-rule)}.act-row:last-of-type{border-bottom:none}.act-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;min-width:48px;padding-top:2px}.act-tag.t-now{color:var(--bad)}.act-tag.t-soon{color:var(--warn)}.act-tag.t-mon{color:var(--text-3)}.act-head{font-size:15px;font-weight:700;line-height:1.4}.act-sub{font-size:12.5px;line-height:1.45;color:var(--text-2);margin-top:3px}.pbar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:30;transition:width .3s ease}.counter{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--text-3);z-index:30;pointer-events:none}.hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-3);z-index:29;opacity:.9;transition:opacity .6s ease;pointer-events:none}.hint.gone{opacity:0}.notes{display:none}
+
+@media (prefers-color-scheme: dark){
+:root{--color-paper:oklch(20% 0.012 45);--color-paper-2:oklch(24% 0.014 45);--color-paper-3:oklch(28% 0.016 45);--color-ink:oklch(92% 0.012 45);--color-ink-2:oklch(78% 0.014 45);--color-rule:oklch(36% 0.010 45);--color-accent:oklch(62% 0.16 25);--bg:var(--color-paper);--surface-2:var(--color-paper-3);--text-1:var(--color-ink);--text-2:var(--color-ink-2);--text-3:oklch(62% 0.012 45);--accent:var(--color-accent);--bad:var(--color-accent);--warn:oklch(68% 0.14 75);--good:oklch(70% 0.14 145)}
+.slide{background:var(--bg);color:var(--text-1)}
+}
+
+/* DESKTOP-16:9 v2 — PC 화면 최적화 오버라이드 */
+.slide{width:1280px;height:720px;padding:44px 72px 52px}
+.s-wrap{display:flex;flex-direction:column;width:100%;height:100%;transform-origin:center center}
+.s-title{font-size:44px;line-height:1.12}
+.badge{font-size:12.5px;margin-top:14px;letter-spacing:.06em}
+.blk{margin-top:20px}
+.blk-label{font-size:16px;margin-bottom:11px}
+.blk li{font-size:17px;line-height:1.6;max-width:65ch;padding-left:17px;margin-bottom:12px}
+.slide a:focus-visible,.slide button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk li::before{top:9px}
+.src{font-size:13px;padding:11px 16px}
+.src b{font-size:11px}
+.title-date{font-size:16px;margin-top:22px}
+.title-meta{gap:34px;margin-top:30px}
+.title-meta .n{font-size:36px}
+.title-meta .l{font-size:11.5px;margin-top:6px}
+.title-foot{font-size:13px;line-height:1.65}
+.act-row{padding:12px 0;gap:13px}
+.act-head{font-size:16.5px}
+.act-sub{font-size:13px;margin-top:4px}
+.act-tag{font-size:12px;min-width:54px}
+.counter,.hint{display:none}
+.kbhint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--text-3);opacity:.55;z-index:30;pointer-events:none}
+.back-btn{position:absolute;top:14px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:7px;padding:8px 15px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:#f2f2f5;background:rgba(18,19,24,.82);border:1px solid rgba(255,255,255,.28);border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-decoration:none;opacity:.92;transition:opacity .2s,background .2s}
+.back-btn:hover{opacity:1;background:rgba(18,19,24,.95)}
+/* END DESKTOP-16:9 */
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="deck">
+<a class="back-btn" href="index.html" title="목록으로 돌아가기">&#8592; 목록</a>
+<section class="slide title-slide">
+  <div class="s-tag">Security Special Digest</div>
+  <h1 class="s-title">2027년 꼭 익혀야 할<br>AI 활용법 27가지</h1>
+  <div class="title-date">2027. 1. 2 (SAT)</div>
+  <div class="title-meta">
+    <div><div class="n">27가지</div><div class="l">로런 탄 활용법 정리</div></div>
+    <div><div class="n">xQc · Thariq</div><div class="l">12월 방송 대담 기반</div></div>
+    <div><div class="n">예시 지시문</div><div class="l">항목마다 실전 문장</div></div>
+  </div>
+  <div class="title-foot">단어 공부부터 검증 루프까지 — AI에게 정확히 시키는 27가지 방법</div>
+  <div class="notes"><p>2027년 1월 2일 토요일 특집. Threads choi.openai 타래를 전수 조사해 제작했다. 타래는 스트리머 xQc의 AI 게임 제작 방송에 로런 탄과 Thariq가 참여한 대담을 정리한 것으로, 원본 대담과 별개로 타래 저자의 정리임을 구분한다. 27개 항목은 용어 학습, 프롬프트 구조, 검증, 추론 강도, 규칙 청소, 스킬 관리로 묶었다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">누구의 말인가 — 대담에서<br>정리된 27가지</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">xQc 방송 · 로런 탄 · Thariq · choi.openai 정리</div>
+  <div class="blk">
+    <ul>
+      <li><strong>대담의 출발점</strong> — 스트리머 xQc는 12월 8일부터 코딩을 모르는 채로 방송에서 AI로 게임을 만들고 있다. 처음에는 Claude Code로 로블록스 게임을 만들었고, 지금은 Codex와 GPT-6.3 Astra로 언리얼 엔진 게임을 여러 개 동시에 만든다.</li>
+      <li><strong>두 손님의 역할 분담</strong> — 13일 방송에는 Thariq와 로런 탄이 통화로 들어왔다. Thariq는 처음 소프트웨어를 만드는 사람들이 길을 잃는다고 했고, 로런은 어떻게 만들지를 알려 주고 상담사처럼 무엇을 만들고 싶은지 묻겠다고 역할을 나눴다.</li>
+      <li><strong>로런 탄의 이력</strong> — 로런 탄은 메타에서 리액트 컴파일러를 만들었고, 지금은 SpaceXAI에서 Grok Bot을 만든다. 타래는 이 대담에서 반복된 말을 27가지와 예시 지시문으로 정리했다. 원문 대담이 아닌 타래 정리임을 구분한다.</li>
+      <li><strong>핵심 원칙 하나</strong> — 로런 탄이 거듭 강조한 말은 새로운 단어를 배우라는 것이었다. AI에게 시킬 수 있는 일은 내가 상상하고 이름 붙일 수 있는 만큼이라는 말과 같다. 이 특집은 이 원칙을 중심으로 묶었다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 전수 조사 (2027.1.2)</div>
+  <div class="notes"><p>대담 참여자와 역할, 로런 탄 이력은 타래 본문 기준이다. 타래는 원본 방송의 대본이 아니라 저자의 요약 정리이며, 예시 지시문은 타래에 실린 문장이다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">1~5 — 먼저 단어를 배워라<br>모른다고 말해도 된다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">border-radius · 코요테 타임 · 낙관적 UI · /reframe</div>
+  <div class="blk">
+    <ul>
+      <li><strong>전문 용어가 주문이다</strong> — 모서리를 둥글게 하는 border-radius라는 말을 알면 디자이너가 아니어도 원하는 모양을 정확히 주문할 수 있다. 영상 편집에서 점프 컷으로 이어 줘라고 하는 것도 마찬가지다.</li>
+      <li><strong>게임·앱 단어 사전</strong> — 게임에는 코요테 타임, 히트스톱, 임팩트 프레임, 다이제틱 UI가 있다. 앱에는 체감 지연, 낙관적 UI, 점진적 공개, 우아한 성능 저하가 있다. 개발을 몰라도 이 말을 쓰면 AI는 어디를 고쳐야 할지 바로 안다.</li>
+      <li><strong>단어를 몰라도 AI에게 통역</strong> — 로런 탄이 공개한 스킬 모음 pstack의 /reframe은 내 설명을 읽고 결과를 크게 바꿀 전문 용어 8~12개를 순서대로 알려 주고, 다른 분야의 말까지 빌려 와 내 설명을 다시 써 준다.</li>
+      <li><strong>솔직하게 모른다고 말하기</strong> — 표현할 말을 모르겠다고 털어놓으면 AI는 이미 잘 듣고 있다고 답하고, 내가 들은 것을 부르는 음악 용어를 알려 준다. 느낌부터 말하고 이름은 AI에게 물어보는 순서가 다음 작업부터 주문을 쓰게 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 1~5번 항목</div>
+  <div class="notes"><p>1~5번 항목의 용어 정의와 예시 지시문은 타래 본문 그대로다. /reframe과 pstack은 타래가 소개한 스킬이며, 실제 동작을 이번 제작에서 별도로 검증하지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">6~10 — 더 깊게, 다시 설명하게<br>프롬프트의 다섯 가지</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">/sharpen · 음성 쏟아내기 · 원인 말하지 않기 · 완료 기준</div>
+  <div class="blk">
+    <ul>
+      <li><strong>더 크게 말고 더 깊게</strong> — /sharpen 스킬은 작업 전에 네 가지를 답하게 한다. 최고 전문가라면 챙겼을 것, 빠뜨린 원자료, 사용할 방법과 도구, 결과가 맞는지 보여 줄 증거다.</li>
+      <li><strong>일을 맡기기 전 다시 설명</strong> — 코딩 에이전트를 쓰는 사람에게 줄 수 있는 최고의 팁으로 꼽은 방법은, 일을 맡기기 전에 AI의 말로 다시 설명하게 하는 것이다. 메시지 하나로 오해를 바로잡을 수 있다.</li>
+      <li><strong>음성으로 생각 쏟아내기</strong> — 글로 쓰면 다듬는 동안 이유와 배경이 빠지기 쉽다. 말로 하면 순서는 엉켜도 맥락이 훨씬 많이 담긴다.</li>
+      <li><strong>원인부터 말하지 않기</strong> — 문자 업체가 문제인 것 같아라고 하면 AI는 문자 업체부터 들여다본다. 증상만 알려 주고 AI가 원인을 정리한 다음에 내 추측을 꺼내면, 내 생각에 끌려가지 않은 의견 하나를 더 얻는다.</li>
+      <li><strong>좋은 프롬프트의 다섯 가지</strong> — 목표, 완료 기준, 보고 싶은 증거, 이미 아는 것, 지켜야 할 제약이다. 완료 기준은 통과와 실패를 나눌 수 있어야 하고, 어떻게 할지는 비워 두어야 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 6~10번 항목</div>
+  <div class="notes"><p>6~10번 항목은 타래 본문 기준이다. /sharpen은 타래가 소개한 스킬 이름이며, 실제 동작은 검증하지 않았다. 다섯 가지 요소와 완료 기준의 구분은 타래의 정리다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Top Story</div>
+  <h2 class="s-title">11~16 — 통째로 맡기고<br>증거로 확인하라</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">야심 부족 · 100배 목표 · be empirical · 확신 물어보기</div>
+  <div class="blk">
+    <ul>
+      <li><strong>질문만 하지 말고 통째로 맡기기</strong> — 피해야 할 사용법을 묻자 로런 탄은 야심이 부족한 것을 꼽았다. 새로 온 인턴에게 하듯 나와 내 일을 소개하고, 무엇을 대신할 수 있는지 물어보라고 한다.</li>
+      <li><strong>허황돼 보이는 목표</strong> — 10% 빠르게 해 달라고 하면 지금 구조를 조금 손보는 답이 나온다. 100배를 요구하면 구조부터 다시 생각해야 한다. 로런 탄은 아무것도 망가뜨리지 않고 코드를 절반으로 줄이라는 목표도 일부러 줬다.</li>
+      <li><strong>다 됐습니다를 믿지 않기</strong> — 로런 탄이 자주 쓰는 말은 실험으로 확인하라는 뜻의 be empirical이다. 코드에 오류가 없다는 것과 기능이 제대로 움직인다는 것은 다르다. 직접 실행한 화면과 저장된 숫자를 보여 달라고 해야 한다.</li>
+      <li><strong>확신과 임시방편 금지</strong> — 중요한 결정 앞에서는 얼마나 확신하는지 물어본다. 이 추천에 목숨을 걸 수 있느냐는 물음에 AI는 자기 추천을 다시 따져 보게 된다.</li>
+      <li><strong>한계까지 계산하게 하기</strong> — 두 배 빨라졌다는 보고만 들으면 잘한 것 같지만, 원래 100배까지 가능했을 수도 있다. 디스크와 네트워크 속도로 이론상 최고 속도를 계산하면 얼마나 더 빨라질 수 있는지 알 수 있다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 11~16번 항목</div>
+  <div class="notes"><p>11~16번 항목은 타래 본문 기준이다. be empirical, 100배 목표, 확신 물어보기는 타래가 인용한 로런 탄의 발언 정리이며, 원본 대담 음성을 직접 대조하지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 추론 강도와 규칙 청소<br>스킬은 기록에서 나온다</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">medium · high · max · 주석 지우기 · 대화 기록에서 스킬</div>
+  <div class="blk">
+    <ul>
+      <li><strong>강도는 난도에 맞춰</strong> — 로런 탄은 보통 medium으로 두고 어려운 일에만 high를 쓴다. max는 성능을 끝까지 써야 할 때만 켠다. 항상 최고로 두면 쉬운 일에도 시간과 토큰이 든다.</li>
+      <li><strong>뻔한 것은 버리고 시제품으로</strong> — 뻔한 디자인이 싫다면 가장 흔한 방식 10가지를 적고 전부 버리게 한 뒤, 서로 최대한 다른 시제품 5개를 만들게 한다.</li>
+      <li><strong>같은 지적 두 번이면 구조를 고쳐라</strong> — 규칙을 문서에 적어 둬도 AI가 그냥 지나치면 막을 방법이 없다. 실수할 수 없는 구조로 바꾸고, 안 되면 자동 검사로 막고, 그다음 테스트로 잡는다.</li>
+      <li><strong>오래된 주석과 규칙부터 지우기</strong> — AI가 점점 멍청해지는 것 같다면 오래된 주석과 규칙부터 지운다. 코드 주석이 에이전트에게 도망갈 구멍이 되고, 세 세대 전 모델에 맞춰 쓴 규칙이 지금 모델을 헷갈리게 한다.</li>
+      <li><strong>스킬은 지난 대화에서</strong> — 나만의 스킬은 지난 대화 기록에서 나온다. 반복해서 고친 부분이 곧 내 기준이라, 남의 스킬을 그대로 설치하는 것보다 잘 맞는다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 17~23번 항목 + 자사 분석</div>
+  <div class="notes"><p>17~23번 항목은 타래 본문 기준이다. 추론 강도 구분과 규칙 청소 순서는 타래의 정리이며, /automate-me의 동작은 검증하지 않았다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Deep Dive</div>
+  <h2 class="s-title">딥다이브 — 스킬은 약점 메우기<br>새 모델이면 끄고 시험하라</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">24~27번 · /teach · /bro · 끝나는 조건 · 눈에 보이는 말</div>
+  <div class="blk">
+    <ul>
+      <li><strong>이해될 때까지 설명하게 하기</strong> — 사람에게 설명하려면 AI도 코드를 다시 읽고 근거를 찾아야 한다. pstack의 /teach는 그림 한 장에 전부 넣지 않고 부품을 하나씩 더해 가며 여러 장으로 그린다.</li>
+      <li><strong>자는 동안 맡길 때 시간 대신 조건</strong> — 4시간 동안 해 줘라고 하면 AI는 4시간을 채울 뿐, 일이 끝났는지 확인할 방법이 없다. 목표, 끝나는 조건, 혼자 해도 되는 일, 막혔을 때 멈추는 방법을 적는다.</li>
+      <li><strong>눈에 보이는 대로 말해도 된다</strong> — 어떤 단어를 써야 할지 모르겠다면 눈에 보이는 대로 말한다. 배경이 평평한 벽처럼 보인다, 나무는 전부 너무 반듯해서 가짜 같다 같은 말이 많다. 좋아진 부분에서는 응, 이거 좋다라고 확정해 둬야 AI가 잘된 부분까지 바꾸지 않는다.</li>
+      <li><strong>새 모델이면 스킬을 모두 끄기</strong> — 스킬은 지금 모델의 약점을 메우려고 만든 것이 많아, 더 똑똑한 모델에게는 방해가 될 수 있다. 로런 탄은 처음에는 평범하게 시키고, 같은 실패가 두 번 나올 때만 스킬을 더하라고 한다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 24~27번 항목 + 자사 분석</div>
+  <div class="notes"><p>24~27번 항목은 타래 본문 기준이다. 타래는 2027년에는 설계 원칙, 프로젝트 목표, 실험으로 조사하기 세 가지 스킬이면 충분할 것이라고 내다본 로런 탄의 전망을 실었다.</p></div>
+</section>
+<section class="slide">
+  <div class="s-tag">Action Items</div>
+  <h2 class="s-title">오늘 할 일 —<br>27가지 중 다섯 개만 고르세요</h2>
+  <hr class="rule-double">
+  <div class="badge b-warn">단어 10개 · 다시 설명 · 완료 기준 · 증거 · 스킬 끄기</div>
+  <div class="blk">
+    <ul>
+      <li><strong>NOW · 단어 10개 물어보기</strong> — 지금 만드는 분야 전문가가 화면과 동작을 설명할 때 쓰는 단어 10개를 뜻과 예시와 함께 받아 적는다. 다음 작업부터 주문에 바로 쓴다.</li>
+      <li><strong>NOW · 다시 설명부터</strong> — 일을 맡기기 전에 아직 만들지 마라고 하고, 원하는 것과 이유를 네 말로 다시 설명하게 한다. 빠뜨린 부분이 있으면 그것도 알려 달라고 한다.</li>
+      <li><strong>TODAY · 완료 기준 적기</strong> — 목표, 완료 기준, 보고 싶은 증거, 이미 아는 것, 지켜야 할 제약 다섯 가지를 한 문장씩 적는다. 더 좋게 해 줘는 쓰지 않는다.</li>
+      <li><strong>MON · 증거와 스킬 점검</strong> — 다 됐습니다 보고에는 캡처와 숫자를 요구하고, 새 모델이 나오면 스킬을 모두 끄고 한 번 시켜 본 뒤, 결과를 비교해서 없어도 되는 스킬을 골라낸다.</li>
+    </ul>
+  </div>
+  <div class="src"><b>출처</b>Threads @choi.openai 타래 + 자사 분석</div>
+  <div class="notes"><p>오늘 할 일은 타래 27가지 중 실무 우선순위가 높은 다섯 가지로 압축한 것이다. 예시 지시문의 원문은 타래에 실린 문장을 따랐다.</p></div>
+</section>
+</div><script>
+(function(){'use strict';var d=document.querySelector('.deck');if(!d)return;var s=Array.prototype.slice.call(d.querySelectorAll('.slide'));if(!s.length)return;var W=1280,H=720;function f(){var vw=window.innerWidth||390,vh=window.innerHeight||844;d.style.setProperty('--mb-scale',Math.min(vw/W,vh/H).toFixed(4))}f();window.addEventListener('resize',f);window.addEventListener('orientationchange',function(){setTimeout(f,200)});var p=document.createElement('div');p.className='pbar';d.appendChild(p);var c=document.createElement('div');c.className='counter';d.appendChild(c);var h=document.createElement('div');h.className='hint';h.textContent='\u2190 \uc2a4\uc648\uc774\ud504 \u2192';d.appendChild(h);setTimeout(function(){h.classList.add('gone')},5000);var cur=0;function show(i){i=Math.max(0,Math.min(s.length-1,i));cur=i;s.forEach(function(sk,k){sk.classList.toggle('is-active',k===i)});p.style.width=((i+1)/s.length*100)+'%';c.textContent=(i+1)+' / '+s.length}show(0);var sx=0,sy=0,tr=false;document.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;tr=true},{passive:true});document.addEventListener('touchend',function(e){if(!tr)return;tr=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0)show(cur+1);else show(cur-1);return}if(Math.abs(dx)<12&&Math.abs(t.clientY-sy)<12){var w=window.innerWidth;if(t.clientX>w*0.65)show(cur+1);else if(t.clientX<w*0.35)show(cur-1)}},{passive:true});document.addEventListener('mousedown',function(e){mx=e.clientX});var mx=null;document.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>50){if(dx<0)show(cur+1);else show(cur-1)}});function fromHash(){var m=/^#\/(\d+)/.exec(location.hash);if(m)show(parseInt(m[1],10)-1)}window.addEventListener('hashchange',fromHash);fromHash();setInterval(function(){var h='#/'+(cur+1);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){}}},800)})();
+</script>
+<script>/*DESKTOP-FIT*/(function(){var s=document.querySelectorAll('.slide');var n=s.length;if(!n)return;var k=document.createElement('div');k.className='kbhint';k.textContent='\u2190 \u2192 \ud0a4 \ub610\ub294 \ub4dc\ub798\uadf8 \ub108\ube44\uac8c\uc774\uc158';document.querySelector('.deck').appendChild(k);function idx(){for(var i=0;i<n;i++)if(s[i].classList.contains('is-active'))return i;return 0}document.addEventListener('keydown',function(e){var i=idx();if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();if(i+2<=n)location.hash='#/'+(i+2)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();if(i>0)location.hash='#/'+i}});function autoFit(){for(var i=0;i<n;i++){var sl=s[i];var w=sl.querySelector(':scope > .s-wrap');if(!w){w=document.createElement('div');w.className='s-wrap';while(sl.firstChild)w.appendChild(sl.firstChild);sl.appendChild(w)}w.style.transform='';var cs=getComputedStyle(sl);var pt=parseFloat(cs.paddingTop),pb=parseFloat(cs.paddingBottom),ph=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight);var availH=sl.clientHeight-pt-pb,availW=sl.clientWidth-ph;w.style.width=availW+'px';w.style.height=availH+'px';if(w.scrollHeight>availH+2){var r=Math.max(0.6,(availH-4)/w.scrollHeight);w.style.transform='scale('+r.toFixed(4)+')'}}}autoFit();window.addEventListener('resize',function(){setTimeout(autoFit,150)});setTimeout(autoFit,300)})();</script>
+</body>
+</html>
